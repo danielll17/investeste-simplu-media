@@ -1,0 +1,11 @@
+{"account":"investeste-simplu","okx":true,"caption":"Mihai a primit prima de Crăciun. În 3 zile avea 0 lei 😬 Tu ce faci cu prima? Scrie A, B, C sau D 👇","ig_extra":"Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.","hashtags":["#craciun","#bani","#educatiefinanciara"],
+"cover":{"type":"story","narr":"Prima de Crăciun","mihai":"shrug","ana":"think","big":"3.000 lei → 0","big_color":"#d63b3b","big_at":0},
+"scenes":[
+{"type":"story","enter":true,"narr":"Prima de Crăciun","mihai":"arms_up","ana":"phone","say":[["mihai","Am primit prima! 3.000 de lei! 🎉"],["ana","Super. Și ce faci cu ei?"]],"d":5.5},
+{"type":"story","mihai":"wallet","ana":"think","prop":"box","prop_at":0.5,"say":[["mihai","Cadouri, telefon nou, ieșiri de sărbători…"],["ana","Pe toți? 😬"]],"d":5.5},
+{"type":"story","mihai":"shrug","ana":"wow","big":"0 lei","big_color":"#d63b3b","big_at":0.5,"say":[["mihai","…și în 3 zile au rămas 0."],["ana","Și în ianuarie vine factura la căldură."]],"d":6},
+{"type":"story","mihai":"think","ana":"point","big":"50 / 30 / 20","big_color":"#f08a00","big_at":0.8,"say":[["ana","Regula mea: *50%* cheltui, *30%* fond de urgență, *20%* investești."]],"d":6},
+{"type":"story","mihai":"wow","ana":"smirk","prop":"jar_full","prop_at":0.5,"big":"900 lei","big_color":"#2f9e5b","big_at":1,"say":[["ana","900 lei deoparte. Ianuarie nu te mai sperie."],["mihai","Și tot îmi rămân 1.500 de cheltuit?"]],"d":6},
+{"type":"story","mihai":"think","ana":"phone","say":[["ana","Iar 600 lei îi pun în crypto pe *OKX*, cu cumpărare recurentă. Mai mult risc, dar pe termen lung."]],"disc":["Colaborare cu OKX. Crypto e volatil, poți pierde bani.","Bonus de până la 400 € pentru conturi noi, se aplică condiții. Link-ul e în bio."],"d":6.5},
+{"type":"story","mihai":"arms_up","ana":"smirk","say":[["mihai","Anul ăsta fac și eu așa!"],["ana","Să te văd. 😏"]],"d":4.5},
+{"type":"question","char":"mihai/think","title":"Tu ce faci cu","title2":"prima de Crăciun?","options":["o cheltui toată","pun o parte deoparte","o investesc","n-am primă 😅"],"footer":"Scrie în comentarii 👇"}]}

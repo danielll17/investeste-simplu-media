@@ -1,0 +1,10 @@
+{"account":"investeste-simplu","okx":true,"caption":"Toată lumea zice că e complicat. Primii tăi 10 € în crypto, în 4 pași 👀 Link-ul e în bio. Ce te-a oprit până acum? Scrie A, B, C sau D 👇","ig_extra":"Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.","hashtags":["#crypto","#bitcoin","#educatiefinanciara"],
+"cover":{"type":"kinetic","kicker":"NU E COMPLICAT","words":["Primii tăi","*10 € în crypto*","în 4 pași."],"size":110,"sub":"Fără grafice. Fără stres 👇"},
+"scenes":[
+{"type":"hook","title":"Crezi că e complicat?","title2":"Durează 10 minute.","pose":"think"},
+{"type":"kinetic","kicker":"PASUL 1","words":["Îți faci cont","*pe OKX*"],"sub":"Link-ul e în bio. Ai nevoie de email și telefon.","d":4.5},
+{"type":"kinetic","kicker":"PASUL 2","words":["Verifici","*identitatea*"],"sub":"Buletinul și un selfie. Obligatoriu în UE, pentru siguranța ta.","d":4.5},
+{"type":"kinetic","kicker":"PASUL 3","words":["Depui euro","*prin bancă*"],"sub":"Transfer SEPA din contul tău. OKX nu ia comision la depunere.","d":4.5},
+{"type":"kinetic","kicker":"PASUL 4","words":["Setezi","*cumpărare*","*automată*"],"sub":"De exemplu, 10 € pe săptămână. Gata, nu te mai uiți zilnic.","d":5},
+{"type":"cta","lines":["Bonus de până la *400 €*","pentru conturi noi."],"cta":"Link-ul e în bio","disc":["Colaborare cu OKX. Se aplică condiții.","Crypto e volatil, poți pierde bani.","Nu e sfat financiar."]},
+{"type":"question","title":"Ce te-a oprit","title2":"până acum?","options":["mi-era frică","părea complicat","nu aveam bani","am deja cont"]}]}

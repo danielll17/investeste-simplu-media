@@ -1,0 +1,12 @@
+{"account":"investeste-simplu","okx":true,"caption":"E 5 ale lunii și contul e deja gol? Uite unde dispar banii 👀 La tine unde se duc? Scrie A, B, C sau D 👇","ig_extra":"Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.","hashtags":["#bani","#economii","#educatiefinanciara"],
+"cover":{"type":"kinetic","kicker":"SALARIU","words":["Ziua 5 după salariu","și ai *deja 0*?"],"size":105,"sub":"Uite unde dispar 👇"},
+"scenes":[
+{"type":"hook","title":"E 5 ale lunii","title2":"și contul e deja gol?","pose":"sad"},
+{"type":"counter","title":"Abonamente uitate","sub":"pe care nu le mai folosești","calc":"+265 lei / lună","add":265,"total_label":"Pierduți / lună","prop":"subs","items":[["Netflix","50"],["Spotify","30"],["HBO Max","35"],["Sala","150"]],"pose":"shrug","d":6},
+{"type":"counter","title":"Livrări „doar azi”","sub":"de 2 ori pe săptămână","calc":"+400 lei / lună","add":400,"total_label":"Pierduți / lună","prop":"pkg","pose":"phone"},
+{"type":"counter","title":"Cafeaua pe drum","sub":"15 lei, 20 de zile","calc":"+300 lei / lună","add":300,"total_label":"Pierduți / lună","prop":"cup","pose":"wow"},
+{"type":"text","title":"*965 lei* pe lună.","lines":["Adică *11.580 lei* pe an.","Fără să observi."],"pose":"wow"},
+{"type":"flow","title":"Regula care schimbă tot:","boxes":["Vine salariul","Mai întâi TU: 10% deoparte","Abia apoi restul"],"highlight":1,"jar":true},
+{"type":"text","title":"Nu tai tot. Tai *ce nu folosești*.","lines":["Banii salvați merg automat:","fond de urgență + investiții lunare."],"pose":"idea"},
+{"type":"cta","lines":["Partea de investiții eu o pun pe *OKX*,","cu cumpărare recurentă lunară."],"cta":"Link-ul e în bio","disc":["Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,","se aplică condiții. Crypto e volatil, poți pierde bani.","Nu e sfat financiar."]},
+{"type":"question","title":"La tine unde","title2":"dispar banii?","options":["livrări","abonamente","cafele și ieșiri","sincer, nu știu"]}]}
