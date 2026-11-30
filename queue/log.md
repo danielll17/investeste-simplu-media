@@ -1,0 +1,13 @@
+# Jurnal postări @investeste.simplu (temele deja folosite, nu le repeta în 30 de zile)
+Format: data ora | format | temă | fișier
+
+2026-11-24 | om-băț | nu-ți ajung banii de la o lună la alta | -
+2026-11-25 | om-băț | rate | queue/draft/rate.json
+2026-11-26 | om-băț | ți-a crescut salariul dar ești mai sărac (inflație) | queue/draft/salariu_crescut.json
+2026-11-26 | carusel Ion & Maria | dacă începeam să investesc la 30 de ani | series/ion_maria_30ani.json
+2026-11-27 | om-băț | 0 economii la 30 de ani | queue/draft/zero_economii.json
+2026-11-25..28 | serial Mihai & Ana | Mihai vrea mașină ep1-3 (ep4 final așteaptă votul din comentarii) | series/
+2026-11-28 21:00 | om-băț | 3 greșeli cu crypto + OKX | 2026-11-28/anim/greseli_crypto.mp4
+2026-11-29 12:00 | Mihai & Ana | prima de Crăciun 3.000 lei → 0, regula 50/30/20 | 2026-11-29/anim/prima_craciun.mp4
+2026-11-29 19:00 | om-băț | unde dispar banii (abonamente, livrări, cafea) | 2026-11-29/anim/bani_dispar.mp4
+2026-11-30 19:00 | om-băț (race) | Andrei vs Bogdan, timpul bate suma | 2026-11-30/anim/cine_castiga.mp4
