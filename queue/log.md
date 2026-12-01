@@ -11,3 +11,6 @@ Format: data ora | format | temă | fișier
 2026-11-29 12:00 | Mihai & Ana | prima de Crăciun 3.000 lei → 0, regula 50/30/20 | 2026-11-29/anim/prima_craciun.mp4
 2026-11-29 19:00 | om-băț | unde dispar banii (abonamente, livrări, cafea) | 2026-11-29/anim/bani_dispar.mp4
 2026-11-30 19:00 | om-băț (race) | Andrei vs Bogdan, timpul bate suma | 2026-11-30/anim/cine_castiga.mp4
+2026-12-01 08:00 | om-băț | în ianuarie o să fii pe minus (buget de sărbători, 3 pași) | 2026-12-01/anim/ianuarie_minus.mp4
+2026-12-01 12:00 | Mihai & Ana | țeapa „dublezi banii în 7 zile”, 3 semne + MiCA (OKX) | 2026-12-01/anim/teapa_trader.mp4
+2026-12-01 19:00 | carusel text | plata minimă la cardul de credit | 2026-12-01/tt/ + 2026-12-01/ig/ (card_minim.json)
