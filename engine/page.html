@@ -93,7 +93,8 @@ function T(txt,x,y,size,t0,t,o={}){
 function wrap(txt,max){const w=String(txt).split(" ");const out=[];let cur="";for(const x of w){if((cur+" "+x).trim().length>max&&cur){out.push(cur);cur=x}else cur=(cur+" "+x).trim()}if(cur)out.push(cur);return out}
 function block(lines,y,size,t0,t,o={}){const max=o.max||Math.floor(1700/size);let g="",k=0;for(const ln of lines){let open=false;for(let r of wrap(ln,max)){if(open)r="*"+r;const c=(r.match(/\*/g)||[]).length;if(c%2){r=r+"*";open=true}else open=false;g+=T(r,o.x||540,y+k*size*1.18,size,t0+k*.25,t,o);k++}}return {g,h:k*size*1.18}}
 const ground=(y=1300)=>`<line x1="120" y1="${y}" x2="960" y2="${y}" stroke="#d6d0c2" stroke-width="6" stroke-linecap="round"/>`;
-const handle=()=>`<text x="540" y="1450" font-family="Inter" font-weight="600" font-size="30" fill="#9a958a" text-anchor="middle">${esc(SPEC.handle||"@investeste.simplu")}</text>`;
+const brand=(dark=false)=>{const tc=dark?"#f3efe6":INK;return `<g transform="translate(540,1545)"><rect x="-200" y="-26" width="52" height="52" rx="14" fill="${OR}"/><text x="-174" y="12" font-family="Inter" font-weight="900" font-size="30" fill="#fff" text-anchor="middle" letter-spacing="-1">is</text><text x="-134" y="12" font-family="Inter" font-weight="700" font-size="34" fill="${tc}" letter-spacing="-1">investește <tspan font-weight="900" fill="${OR}">simplu</tspan></text></g>`};
+const handle=()=>"";
 function box(x,y,wd,txt,t0,t,hl){const p=back(prog(t,t0,.35));return `<g opacity="${cl(prog(t,t0,.2))}" transform="translate(${x},${y}) scale(${.5+.5*p})"><rect x="${-wd/2}" y="-55" width="${wd}" height="110" rx="26" fill="${hl?'#fff3dd':'#fff'}" stroke="${INK}" stroke-width="6"/><text x="0" y="17" font-family="Inter" font-weight="800" font-size="50" fill="${hl?OR:INK}" text-anchor="middle">${esc(txt)}</text></g>`}
 function arrow(x,y1,y2,t0,t){const p=ease(prog(t,t0,.3));if(p<=0)return"";const ye=y1+(y2-y1)*p;return L([x,y1],[x,ye],8)+(p>.95?`<path d="M${x-18},${y2-20} L${x},${y2} L${x+18},${y2-20}" stroke="${INK}" stroke-width="8" fill="none" stroke-linecap="round"/>`:"")}
 function pill(txt,color,t0,t){const p=cl(prog(t,t0,.3));return `<g opacity="${p}"><rect x="240" y="1360" width="600" height="80" rx="40" fill="#fff" stroke="${INK}" stroke-width="5"/><text x="540" y="1414" font-family="Inter" font-weight="900" font-size="46" fill="${color}" text-anchor="middle">${esc(txt)}</text></g>`}
@@ -204,7 +205,7 @@ Object.assign(SCENES,{
   else g+=`<text x="0" y="-60" font-family="Inter" font-weight="900" font-size="150" fill="#fff" text-anchor="middle">${esc(s.verdict)}</text>`+wrap(s.explain,22).map((l,i)=>`<text x="0" y="${60+i*62}" font-family="Inter" font-weight="700" font-size="50" fill="#fff" text-anchor="middle">${esc(l)}</text>`).join("");
   g+=`</g>`;return g+handle();},
  // {kicker, words[], sub} fundal inchis
- kinetic:(s,t)=>{let g=`<rect width="1080" height="1920" fill="#111"/>`;
+ kinetic:(s,t)=>{let g=`<rect width="1080" height="1920" fill="#141414"/>`;
   if(s.kicker)g+=`<text x="540" y="420" font-family="Inter" font-weight="800" font-size="52" fill="${OR}" text-anchor="middle" opacity="${cl(prog(t,.1,.3))}">${esc(s.kicker)}</text>`;
   const n=s.words.length,step=Math.min(.5,((s.d||5)-2)/n);
   s.words.forEach((w,i)=>{const t0=.4+i*step,p=back(prog(t,t0,.3));const y=600+i*130;g+=`<g opacity="${cl(prog(t,t0,.15))}" transform="translate(540,${y}) scale(${.4+.6*p}) translate(-540,${-y})"><text x="540" y="${y}" font-family="Inter" font-weight="900" font-size="${s.size||110}" fill="${w.startsWith("*")?OR:"#fff"}" text-anchor="middle" letter-spacing="-3">${esc(w.replace(/\*/g,""))}</text></g>`});
@@ -215,5 +216,5 @@ let SPEC=null;
 async function preload(list){await Promise.all(list.map(u=>new Promise(r=>{const i=new Image();i.onload=i.onerror=()=>r();i.src=u})));const svg=document.getElementById('s');svg.innerHTML=list.map(u=>`<image href="${u}" width="1" height="1"/>`).join('');await new Promise(r=>setTimeout(r,300));return list.length}
 function load(spec){SPEC=spec;let run=0;for(const s of spec.scenes){if(s.type=="counter"){s._from=run;run+=s.add||0}if(s.type=="grow")s.d=s.d||6.5}}
 function durs(){return SPEC.scenes.map(s=>s.d||{hook:4.5,text:5,counter:5.5,flow:6,grow:6.5,cta:7.5,question:6.5,doors:5,clock:6,race:8,myth:4,kinetic:5,story:6}[s.type])}
-function draw(i,t){const s=SPEC.scenes[i];document.getElementById("s").innerHTML=SCENES[s.type](s,t)}
+function draw(i,t){const s=SPEC.scenes[i];document.getElementById("s").innerHTML=SCENES[s.type](s,t)+(s.nobrand?"":brand(s.type=="kinetic"))}
 </script></body></html>

@@ -3,23 +3,24 @@ from playwright.sync_api import sync_playwright
 
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;font-family:'Inter',sans-serif;background:#0b0b0f;color:#f5f5f7;
+body{width:1080px;height:1350px;font-family:'Inter',sans-serif;background:#f3efe6;color:#141414;
  display:flex;flex-direction:column;padding:96px 88px;position:relative;overflow:hidden}
 .glow{position:absolute;width:900px;height:900px;border-radius:50%;
- background:radial-gradient(circle,rgba(247,147,26,.28),transparent 65%);top:-300px;right:-350px}
-.top{display:flex;justify-content:space-between;font-size:30px;color:#8e8e98;font-weight:500;z-index:1}
+ background:radial-gradient(circle,rgba(240,138,0,.18),transparent 65%);top:-300px;right:-350px}
+.top{display:flex;justify-content:space-between;font-size:30px;color:#9a958a;font-weight:500;z-index:1}
 .main{flex:1;display:flex;flex-direction:column;justify-content:center;z-index:1}
-.num{font-size:150px;font-weight:800;color:#f7931a;line-height:1;margin-bottom:28px}
+.num{font-size:150px;font-weight:800;color:#f08a00;line-height:1;margin-bottom:28px}
 h1{font-size:104px;font-weight:800;line-height:1.02;letter-spacing:-3px}
 h2{font-size:78px;font-weight:800;line-height:1.08;letter-spacing:-2px;margin-bottom:40px}
-p{font-size:44px;line-height:1.35;color:#c7c7cf;font-weight:400}
-.accent{color:#f7931a}
-.cta{margin-top:56px;display:inline-block;background:#f7931a;color:#0b0b0f;font-weight:800;
+p{font-size:44px;line-height:1.35;color:#5b574f;font-weight:400}
+.accent{color:#f08a00}
+.cta{margin-top:56px;display:inline-block;background:#f08a00;color:#fff;font-weight:800;
  font-size:46px;padding:30px 48px;border-radius:24px;align-self:flex-start}
-.bottom{display:flex;justify-content:space-between;align-items:center;font-size:28px;color:#6e6e78;z-index:1}
-.dots{display:flex;gap:12px}.dot{width:14px;height:14px;border-radius:50%;background:#33333b}
-.dot.on{background:#f7931a;width:40px;border-radius:7px}
-.disc{font-size:26px;color:#6e6e78;margin-top:40px}
+.bottom{display:flex;justify-content:space-between;align-items:center;font-size:28px;color:#9a958a;z-index:1}
+.dots{display:flex;gap:12px}.dot{width:14px;height:14px;border-radius:50%;background:#d6d0c2}
+.dot.on{background:#f08a00;width:40px;border-radius:7px}
+.brand{display:flex;align-items:center;gap:14px;color:inherit;font-weight:700;font-size:32px}.mk{display:inline-flex;width:48px;height:48px;border-radius:13px;background:#f08a00;color:#fff;font-weight:900;font-size:28px;align-items:center;justify-content:center}
+.disc{font-size:26px;color:#9a958a;margin-top:40px}
 """
 
 def slide_html(s, i, n, handle, css, swipe_on=True):
@@ -33,9 +34,10 @@ def slide_html(s, i, n, handle, css, swipe_on=True):
     else:
         body = (f'<h2>{s["title"]}</h2><p>{s["text"]}</p>'
                 f'<div class="cta">{s["cta"]}</div><div class="disc">{s["disc"]}</div>')
+    cover = ' style="background:#141414;color:#f3efe6"' if s["type"]=="cover" else ""
     swipe = "Glisează →" if (i < n-1 and swipe_on) else ""
-    return (f'<html><head><style>{css}</style></head><body><div class="glow"></div>'
-            f'<div class="top"><span>{handle}</span><span>{i+1}/{n}</span></div>'
+    return (f'<html><head><style>{css}</style></head><body{cover}><div class="glow"></div>'
+            f'<div class="top"><span class="brand"><b class="mk">is</b>investește <b style="color:#f08a00">simplu</b></span><span>{i+1}/{n}</span></div>'
             f'<div class="main">{body}</div>'
             f'<div class="bottom"><div class="dots">{dots}</div><span>{swipe}</span></div></body></html>')
 

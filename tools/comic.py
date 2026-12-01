@@ -42,7 +42,7 @@ def arms(who, pose):
     left = arm([(-78, -400), (-112, -300), (-108, -228)])
     if pose == "phone":
         right = arm([(78, -400), (112, -320), (46, -330)])
-        phone = '<rect x="18" y="-410" width="52" height="88" rx="10" fill="#111" stroke="#555" stroke-width="4"/><rect x="25" y="-400" width="38" height="62" rx="4" fill="#f7931a" opacity=".85"/>'
+        phone = '<rect x="18" y="-410" width="52" height="88" rx="10" fill="#111" stroke="#555" stroke-width="4"/><rect x="25" y="-400" width="38" height="62" rx="4" fill="#f08a00" opacity=".85"/>'
         return left + right + phone
     if pose == "point":
         right = arm([(78, -400), (150, -420), (215, -455)])
@@ -109,35 +109,36 @@ def tv(x, y):
 
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1920px;font-family:'Inter',sans-serif;background:#0b0b0f;color:#f5f5f7;
+body{width:1080px;height:1920px;font-family:'Inter',sans-serif;background:#f3efe6;color:#141414;
  display:flex;flex-direction:column;padding:180px 120px 420px 88px;position:relative;overflow:hidden}
 .glow{position:absolute;width:900px;height:900px;border-radius:50%;
- background:radial-gradient(circle,rgba(247,147,26,.22),transparent 65%);top:-300px;right:-350px}
-.top{display:flex;justify-content:space-between;font-size:30px;color:#8e8e98;font-weight:500;z-index:1}
-.ep{display:inline-block;margin-top:34px;background:#f7931a;color:#0b0b0f;font-weight:800;font-size:28px;
+ background:radial-gradient(circle,rgba(240,138,0,.16),transparent 65%);top:-300px;right:-350px}
+.top{display:flex;justify-content:space-between;font-size:30px;color:#9a958a;font-weight:500;z-index:1}
+.ep{display:inline-block;margin-top:34px;background:#f08a00;color:#fff;font-weight:800;font-size:28px;
  padding:10px 22px;border-radius:999px;align-self:flex-start;z-index:1}
-.narr{margin-top:22px;font-size:36px;color:#a8a8b2;line-height:1.3;z-index:1}
+.narr{margin-top:22px;font-size:36px;color:#5b574f;line-height:1.3;z-index:1}
 h1{margin-top:30px;font-size:84px;font-weight:800;line-height:1.04;letter-spacing:-2px;z-index:1}
-.accent{color:#f7931a}
+.brand{display:flex;align-items:center;gap:14px;color:#141414;font-weight:700;font-size:32px}.mk{display:inline-flex;width:48px;height:48px;border-radius:13px;background:#f08a00;color:#fff;font-weight:900;font-size:28px;align-items:center;justify-content:center}
+.accent{color:#f08a00}
 .talk{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:26px;z-index:1;padding-bottom:18px}
-.b{position:relative;max-width:640px;background:#f5f5f7;color:#111;font-size:40px;line-height:1.28;
+.b{position:relative;max-width:640px;background:#fff;color:#141414;border:3px solid #141414;font-size:40px;line-height:1.28;
  font-weight:600;padding:26px 32px;border-radius:30px}
 .b.l{align-self:flex-start}.b.r{align-self:flex-end;background:#ece6ff}
 .b:after{content:"";position:absolute;bottom:-22px;border:14px solid transparent}
-.b.l:after{left:70px;border-top:22px solid #f5f5f7;border-left:16px solid #f5f5f7}
+.b.l:after{left:70px;border-top:22px solid #141414;border-left:16px solid #141414}
 .b.r:after{right:70px;border-top:22px solid #ece6ff;border-right:16px solid #ece6ff}
 .who{display:block;font-size:26px;font-weight:800;margin-bottom:6px;opacity:.55}
-.card{align-self:center;width:500px;background:#16161c;border:3px solid #2c2c35;border-radius:30px;padding:24px 32px}
-.card .t{font-size:28px;color:#8e8e98;font-weight:600}.card .v{font-size:46px;font-weight:800;margin-top:6px}
-.card .row{display:flex;justify-content:space-between;margin-top:12px;font-size:30px;color:#c7c7cf}
-.card .ok{color:#22c55e;font-weight:800}
+.card{align-self:center;width:500px;background:#fff;border:4px solid #141414;border-radius:30px;padding:24px 32px}
+.card .t{font-size:28px;color:#9a958a;font-weight:600}.card .v{font-size:46px;font-weight:800;margin-top:6px}
+.card .row{display:flex;justify-content:space-between;margin-top:12px;font-size:30px;color:#5b574f}
+.card .ok{color:#2f9e5b;font-weight:800}
 .opts{font-size:46px;line-height:1.6;font-weight:600;margin-top:20px}
-.cta{display:inline-block;background:#f7931a;color:#0b0b0f;font-weight:800;font-size:40px;padding:22px 38px;border-radius:22px;align-self:flex-start;margin-top:26px;z-index:1}
-.disc{font-size:24px;color:#6e6e78;margin-top:18px;z-index:1}
+.cta{display:inline-block;background:#f08a00;color:#fff;font-weight:800;font-size:40px;padding:22px 38px;border-radius:22px;align-self:flex-start;margin-top:26px;z-index:1}
+.disc{font-size:24px;color:#9a958a;margin-top:18px;z-index:1}
 svg{z-index:1;display:block;flex-shrink:0}
-.bottom{display:flex;justify-content:space-between;align-items:center;font-size:28px;color:#6e6e78;z-index:1;margin-top:20px}
-.dots{display:flex;gap:12px}.dot{width:14px;height:14px;border-radius:50%;background:#33333b}
-.dot.on{background:#f7931a;width:40px;border-radius:7px}
+.bottom{display:flex;justify-content:space-between;align-items:center;font-size:28px;color:#9a958a;z-index:1;margin-top:20px}
+.dots{display:flex;gap:12px}.dot{width:14px;height:14px;border-radius:50%;background:#d6d0c2}
+.dot.on{background:#f08a00;width:40px;border-radius:7px}
 """
 
 CAST = ["mihai", "ana"]
@@ -157,7 +158,7 @@ def scene(s):
 
 def slide_html(s, i, n, spec, swipe_on):
     dots = "".join(f'<div class="dot{" on" if k==i else ""}"></div>' for k in range(n))
-    h = [f'<div class="top"><span>{spec["handle"]}</span><span>{i+1}/{n}</span></div>',
+    h = [f'<div class="top"><span class="brand"><b class="mk">is</b>investește <b style="color:#f08a00">simplu</b></span><span>{i+1}/{n}</span></div>',
          f'<div class="ep">{spec["episode"]}</div>']
     if s.get("title"): h.append(f'<h1>{s["title"]}</h1>')
     if s.get("narr"): h.append(f'<div class="narr">{s["narr"]}</div>')
