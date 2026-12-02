@@ -17,3 +17,4 @@ Format: data ora | format | temă | fișier
 2026-12-02 08:00 | om-băț | cum să nu mai cheltui impulsiv (regula 72 de ore) | 2026-12-02/anim/impuls.mp4
 2026-12-02 12:30 | Mihai & Ana | plan financiar 2027 în 4 pași (OKX + CTA link bio) | 2026-12-02/anim/plan_2027.mp4
 2026-12-02 19:00 | carusel Ion & Maria | cum scapi de datorii, metoda bulgărelui | 2026-12-02/tt/ + 2026-12-02/reel/datorii_reel.mp4 (datorii_comic.json)
+2026-12-02 12:08 | carusel text (extra) | moartea lui Warren Buffett, de ce a fost cel mai mare investitor + 3 lecții | 2026-12-02/buffett_tt/ + buffett_ig/ (buffett.json)
