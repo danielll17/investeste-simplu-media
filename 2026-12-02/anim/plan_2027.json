@@ -1,7 +1,7 @@
 {
  "account": "investeste-simplu",
  "okx": true,
- "caption": "Încă un an și n-ai strâns nimic? 😬\nCum îți faci un plan financiar pentru 2027 în 4 pași: buget pe o foaie, 10% deoparte în ziua salariului, fond de urgență, apoi investești puțin și regulat. Exemplu: 500 lei pe lună înseamnă 6.000 lei la final de an.\nCe vrei să faci diferit în 2027? Scrie A, B, C sau D 👇",
+ "caption": "Încă un an și n-ai strâns nimic? 😬\nCum îți faci un plan financiar pentru 2027 în 4 pași: buget pe o foaie, 10% deoparte în ziua salariului, fond de urgență, apoi investești puțin și regulat. Exemplu: 500 lei pe lună înseamnă 6.000 lei la final de an.\nLink-ul OKX cu bonus pentru conturi noi e în bio (se aplică condiții).\nCe vrei să faci diferit în 2027? Scrie A, B, C sau D 👇",
  "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
  "hashtags": [
   "#planfinanciar",
@@ -164,25 +164,33 @@
     "se aplică condiții. Crypto e volatil, poți pierde bani.",
     "Nu e sfat financiar."
    ],
-   "d": 7
+   "d": 6.5
   },
   {
    "type": "story",
    "mihai": "arms_up",
    "ana": "smirk",
-   "prop": "calendar",
-   "prop_at": 1.4,
    "say": [
     [
      "mihai",
-     "Plan pe 2027: gata! ✍️"
+     "Cum încep și eu?"
     ],
     [
      "ana",
-     "Pe 1 ianuarie verificăm. 😏"
+     "Link-ul e în bio. Conturile noi primesc bonus."
     ]
    ],
-   "d": 4.5
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 6,
+   "big": "Link-ul e în bio 👆",
+   "big_size": 80,
+   "big_color": "#F08A00",
+   "big_at": 2.6,
+   "nobrand": true
   },
   {
    "type": "question",
