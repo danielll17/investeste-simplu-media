@@ -1,0 +1,105 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Cumperi ceva și după 2 zile regreți? 😬\nCum să nu mai cheltui impulsiv: regula de 72 de ore. Pui produsul în coș, aștepți 3 zile, apoi decizi. Plus 2 pași pe care îi faci azi în 5 minute (exemplu: 600 lei pe lună înseamnă 7.200 lei pe an).\nCe cumperi cel mai des din impuls? Scrie A, B, C sau D 👇",
+ "hashtags": [
+  "#economii",
+  "#bugetpersonal",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "CUMPĂRĂTURI DIN IMPULS",
+  "words": [
+   "Cumperi ceva",
+   "și după 2 zile",
+   "*regreți?*"
+  ],
+  "size": 110,
+  "sub": "Regula care te oprește 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Cumperi ceva și după 2 zile",
+   "title2": "regreți?",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Nu ești *singurul*.",
+   "lines": [
+    "Aplicațiile sunt făcute",
+    "să cumperi acum.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "shrug"
+  },
+  {
+   "type": "counter",
+   "title": "O lună obișnuită",
+   "sub": "4 lucruri „din impuls” × 150 lei",
+   "calc": "+600 lei",
+   "add": 600,
+   "total_label": "Pe lună",
+   "prop": "pkg",
+   "pose": "phone"
+  },
+  {
+   "type": "grow",
+   "title": "Într-un an:",
+   "sub": "pe lucruri pe care le regreți",
+   "from": 0,
+   "to": 7200,
+   "steps": 12,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Exemplu: 600 lei × 12 luni.",
+   "d": 6
+  },
+  {
+   "type": "text",
+   "title": "Regula *72 de ore*",
+   "lines": [
+    "Nu-ți trebuie urgent?",
+    "Aștepți 3 zile.",
+    "De obicei, nu-l mai vrei."
+   ],
+   "pose": "idea"
+  },
+  {
+   "type": "flow",
+   "title": "Ce faci de azi:",
+   "boxes": [
+    "1. Regula 72 de ore",
+    "2. Șterge cardul salvat",
+    "3. Oprește notificările"
+   ],
+   "highlight": 0,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Ai rezistat? *Mută banii.*",
+   "lines": [
+    "Suma necheltuită",
+    "o pui imediat",
+    "la economii."
+   ],
+   "pose": "happy",
+   "prop": "jar"
+  },
+  {
+   "type": "question",
+   "title": "Ce cumperi cel mai des",
+   "title2": "din impuls?",
+   "options": [
+    "haine și pantofi",
+    "mâncare comandată",
+    "gadgeturi",
+    "cosmetice"
+   ]
+  }
+ ]
+}

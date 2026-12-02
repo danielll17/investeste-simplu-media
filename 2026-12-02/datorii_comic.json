@@ -1,0 +1,196 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria · Cum scapi de datorii",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Ai 3 datorii și nu știi <span class=\"accent\">pe care s-o plătești prima?</span>",
+   "narr": "Ion și Maria au fost exact aici. Uite cum au ieșit.",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "down"
+   ]
+  },
+  {
+   "narr": "Seara, la bucătărie. La final te întreb ceva 👀",
+   "say": [
+    [
+     "l",
+     "Maria, iar a venit extrasul. Cardul, telefonul, creditul…"
+    ],
+    [
+     "r",
+     "Și plătim minimul la toate. De un an."
+    ]
+   ],
+   "mihai": [
+    "worried",
+    "down"
+   ],
+   "ana": [
+    "worried",
+    "shrug"
+   ]
+  },
+  {
+   "card": {
+    "t": "Exemplu: datoriile lor",
+    "v": "12.700 lei",
+    "rows": [
+     [
+      "Telefon în rate",
+      "1.200 lei",
+      ""
+     ],
+     [
+      "Card de credit",
+      "2.500 lei",
+      ""
+     ],
+     [
+      "Credit bancar",
+      "9.000 lei",
+      ""
+     ]
+    ]
+   },
+   "say": [
+    [
+     "r",
+     "Le punem pe masă. De la mică la mare."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "De ce de la cea mică? Cardul are dobânda mai mare."
+    ],
+    [
+     "r",
+     "Aia e metoda avalanșă, și e bună. Noi alegem bulgărele: vezi rezultate repede."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "shrug"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "title": "Metoda bulgărelui, <span class=\"accent\">pas cu pas:</span>",
+   "narr": "Exemplu, cu 200 lei în plus pe lună:",
+   "mihai": [
+    "happy",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ],
+   "opts": "<span class=\"accent\">1.</span> Plătești minimul la toate.<br><span class=\"accent\">2.</span> Cei 200 lei merg la cea mai mică.<br><span class=\"accent\">3.</span> Gata una? Muți rata la următoarea."
+  },
+  {
+   "narr": "Ipotetic: card 30%, credit 14%, telefon 0%/an.",
+   "card": {
+    "t": "Cu 200 lei în plus pe lună",
+    "v": "21 de luni",
+    "rows": [
+     [
+      "Telefonul, gata în",
+      "luna 4",
+      "ok"
+     ],
+     [
+      "Cardul, gata în",
+      "luna 10",
+      "ok"
+     ],
+     [
+      "Tot, gata în",
+      "luna 21",
+      "ok"
+     ]
+    ]
+   },
+   "say": [
+    [
+     "l",
+     "Doar cu minimul: 38 de luni!"
+    ]
+   ],
+   "mihai": [
+    "surprised",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "down"
+   ]
+  },
+  {
+   "say": [
+    [
+     "r",
+     "Și plătim cu aproape 1.300 de lei mai puțin în total."
+    ],
+    [
+     "l",
+     "Atunci începem azi. Unde-i o foaie?"
+    ]
+   ],
+   "mihai": [
+    "excited",
+    "point"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  },
+  {
+   "title": "Ce faci azi: <span class=\"accent\">scrii toate datoriile pe o foaie.</span>",
+   "narr": "De la cea mai mică la cea mai mare. Apoi cauți primii 100-200 lei în plus pe lună.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "down"
+   ]
+  },
+  {
+   "title": "Tu câte datorii <span class=\"accent\">ai acum?</span>",
+   "narr": "Scrie litera în comentarii 👇",
+   "opts": "<span class=\"accent\">A</span> niciuna<br><span class=\"accent\">B</span> una<br><span class=\"accent\">C</span> 2 sau 3<br><span class=\"accent\">D</span> mai mult de 3",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "down"
+   ]
+  }
+ ]
+}

@@ -14,3 +14,6 @@ Format: data ora | format | temă | fișier
 2026-12-01 08:00 | om-băț | în ianuarie o să fii pe minus (buget de sărbători, 3 pași) | 2026-12-01/anim/ianuarie_minus.mp4
 2026-12-01 12:00 | Mihai & Ana | țeapa „dublezi banii în 7 zile”, 3 semne + MiCA (OKX) | 2026-12-01/anim/teapa_trader.mp4
 2026-12-01 19:00 | carusel text | plata minimă la cardul de credit | 2026-12-01/tt/ + 2026-12-01/ig/ (card_minim.json)
+2026-12-02 08:00 | om-băț | cum să nu mai cheltui impulsiv (regula 72 de ore) | 2026-12-02/anim/impuls.mp4
+2026-12-02 12:00 | Mihai & Ana | plan financiar 2027 în 4 pași (OKX) | 2026-12-02/anim/plan_2027.mp4
+2026-12-02 19:00 | carusel Ion & Maria | cum scapi de datorii, metoda bulgărelui | 2026-12-02/tt/ + 2026-12-02/reel/datorii_reel.mp4 (datorii_comic.json)

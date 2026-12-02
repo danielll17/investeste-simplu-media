@@ -1,0 +1,201 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Încă un an și n-ai strâns nimic? 😬\nCum îți faci un plan financiar pentru 2027 în 4 pași: buget pe o foaie, 10% deoparte în ziua salariului, fond de urgență, apoi investești puțin și regulat. Exemplu: 500 lei pe lună înseamnă 6.000 lei la final de an.\nCe vrei să faci diferit în 2027? Scrie A, B, C sau D 👇",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#planfinanciar",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana · Decembrie",
+  "mihai": "shrug",
+  "ana": "think",
+  "big": "2026: 0 lei strânși",
+  "big_size": 84,
+  "big_color": "#E23B3B",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "mihai": "shrug",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Încă un an și n-am strâns *nimic*."
+    ],
+    [
+     "ana",
+     "Pentru că n-ai avut un plan. Îl facem acum."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "prop": "receipts",
+   "prop_at": 1.5,
+   "say": [
+    [
+     "ana",
+     "Pasul 1: scrii cât intră și cât iese pe lună."
+    ],
+    [
+     "mihai",
+     "Intră 5.000. Ies… cam toți. 😅"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "point",
+   "big": "500 lei / lună",
+   "big_size": 90,
+   "big_color": "#2F9E5B",
+   "big_at": 2.6,
+   "say": [
+    [
+     "ana",
+     "Pasul 2: *10%* deoparte în ziua salariului."
+    ],
+    [
+     "ana",
+     "Automat. Nu ce rămâne la final."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "jar",
+   "prop": "jar_full",
+   "prop_at": 2.2,
+   "say": [
+    [
+     "ana",
+     "Pasul 3: strângi 3 luni de cheltuieli."
+    ],
+    [
+     "mihai",
+     "Fondul de urgență, gen?"
+    ],
+    [
+     "ana",
+     "Exact. Ăla nu se atinge."
+    ]
+   ],
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "prop": "coin",
+   "prop_at": 2.6,
+   "say": [
+    [
+     "ana",
+     "Pasul 4: abia apoi investești. Puțin și *regulat*."
+    ],
+    [
+     "mihai",
+     "Cât de puțin?"
+    ],
+    [
+     "ana",
+     "Și 100 de lei pe lună. Important e să nu te oprești."
+    ]
+   ],
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "smirk",
+   "big": "6.000 lei",
+   "big_size": 120,
+   "big_color": "#2F9E5B",
+   "big_at": 1.6,
+   "say": [
+    [
+     "mihai",
+     "500 pe lună… 6.000 de lei într-un an?!"
+    ],
+    [
+     "ana",
+     "Doar din ce pui deoparte. Fără să ghicești nimic."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "phone",
+   "prop": "phone_up",
+   "prop_at": 2.4,
+   "say": [
+    [
+     "ana",
+     "Eu folosesc *OKX*, licențiat MiCA."
+    ],
+    [
+     "ana",
+     "Cu cumpărare recurentă, lunar."
+    ],
+    [
+     "mihai",
+     "Deci se face singur."
+    ]
+   ],
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 7
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "prop": "calendar",
+   "prop_at": 1.4,
+   "say": [
+    [
+     "mihai",
+     "Plan pe 2027: gata! ✍️"
+    ],
+    [
+     "ana",
+     "Pe 1 ianuarie verificăm. 😏"
+    ]
+   ],
+   "d": 4.5
+  },
+  {
+   "type": "question",
+   "char": "mihai/think",
+   "title": "Ce vrei să faci diferit",
+   "title2": "în 2027?",
+   "options": [
+    "să pun deoparte lunar",
+    "să scap de datorii",
+    "să încep să investesc",
+    "să-mi fac un buget"
+   ],
+   "footer": "Scrie în comentarii 👇"
+  }
+ ]
+}
