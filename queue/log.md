@@ -21,3 +21,4 @@ Format: data ora | format | temă | fișier
 2026-12-03 08:00 | om-băț | cum economisești la cumpărăturile de la supermarket (meniu, sătul, preț pe kg) | 2026-12-03/anim/cumparaturi.mp4
 2026-12-03 12:00 | Mihai & Ana | impozit pe crypto 16% din 2026, Declarația unică 25 mai 2027 (OKX) | 2026-12-03/anim/taxa_crypto.mp4
 2026-12-03 19:00 | carusel text | Biroul de Credit: de ce te refuză banca, raport gratuit, 4 ani | 2026-12-03/tt/ + 2026-12-03/ig/ (biroul_credit.json)
+2026-12-03 13:20 | știre carusel | Bitcoin -11% într-o zi, frica de calculatoare cuantice (NSA), ce înseamnă pentru tine + OKX | 2026-12-03/stire_bitcoin_cuantic_tt/ + _ig/ (bitcoin_cuantic.json) | test: F-final

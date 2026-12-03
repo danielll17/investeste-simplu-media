@@ -1,0 +1,49 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Bitcoin a scăzut cu 11% într-o zi. <span class=\"accent\">Ce înseamnă pentru tine?</span>",
+   "sub": "Explicat simplu, fără panică."
+  },
+  {
+   "type": "text",
+   "title": "Ce s-a întâmplat",
+   "text": "Joi, 3 decembrie, Bitcoin a coborât sub <span class=\"accent\">53.000 $</span>, cel mai jos nivel din ultimii 2 ani. Ethereum și alte monede au scăzut&nbsp;și&nbsp;ele.<br><br>În 24 de ore, pariuri făcute cu bani împrumutați, de peste 1,4 miliarde $, au fost închise&nbsp;forțat."
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "De ce? Frică, nu un atac",
+   "text": "NSA (agenția de securitate a SUA) a cerut trecerea rapidă la o criptare nouă, după descoperiri ale unor companii de AI. Mulți s-au temut pentru Bitcoin.<br><br>Dar nu s-a furat nimic și nu s-a spart nicio rețea. Autoritățile SUA spun că <span class=\"accent\">nu există o amenințare&nbsp;imediată</span>."
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Ce înseamnă pentru&nbsp;tine",
+   "text": "Ai crypto? Valoarea a scăzut pe hârtie. Devine pierdere sigură abia dacă <span class=\"accent\">vinzi în panică</span>.<br><br>N-ai crypto? Pentru tine nu se schimbă nimic: salariul, ratele și economiile rămân la&nbsp;fel."
+  },
+  {
+   "type": "text",
+   "title": "3 lecții de azi",
+   "text": "1. Nu pune în crypto bani de care ai&nbsp;nevoie.<br>2. Nu cumpăra cu împrumut: acolo s-au pierdut cele 1,4 miliarde&nbsp;$.<br>3. Sume mici, lunar, ca să nu depinzi de <span class=\"accent\">o singură zi</span>."
+  },
+  {
+   "type": "cta",
+   "title": "Cum fac eu",
+   "text": "Eu cumpăr lunar, sume mici, pe <span class=\"accent\">OKX</span> (licențiat MiCA). Nu încerc să ghicesc ziua&nbsp;perfectă.",
+   "cta": "Link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Un lucru mic 🙂",
+   "text": "Explic în fiecare zi știrile despre bani <span class=\"accent\">pe înțelesul tuturor</span>.<br><br>Dă follow ca să nu ratezi&nbsp;următoarea."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce faci când scade Bitcoin?",
+   "text": "Vinzi, cumperi sau nu te uiți deloc?<br><br>Scrie în comentarii 👇 <span class=\"accent\">Citesc tot.</span>"
+  }
+ ]
+}
