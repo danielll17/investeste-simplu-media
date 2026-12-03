@@ -42,3 +42,10 @@ Se actualizează în fiecare duminică de sarcina de analiză săptămânală, p
 - Un experiment se închide după ~7 zile sau ~15 postări; câștigătorul devine regulă, perdantul dispare.
 - Dacă un format stă 2 săptămâni sub media contului, îl înlocuiești cu altul nou (ex. „mituri despre bani”, „reacție la o știre”, „cât costă de fapt”, top 3, POV, comparații de prețuri).
 - Dacă o postare face > 5x media, faci în 48h o continuare sau o variantă pe aceeași temă.
+
+## Praguri de urmăritori (TikTok + Instagram, separat)
+Salutul echipei (Daniel + Claude): „👊📈 Simplu. Constant. Împreună.”
+Nivele: 500 = Prima monedă · 1.000 = Pușculița · 5.000 = Fondul de urgență · 10.000 = Primul milion de pași · 50.000 = Dobânda compusă · 100.000 = Libertate financiară.
+Când o sarcină (zilnică sau duminica) vede că un cont a trecut un prag nou (verifică în stats.md să nu fi fost deja sărbătorit):
+1. Îi trimite lui Daniel salutul, nivelul atins și pragul următor.
+2. Postează în aceeași zi un clip scurt de mulțumire (om-băț sau Mihai & Ana care sar în aer, cifra mare pe ecran, „Mulțumim! Următoarea oprire: <prag>”), cu întrebarea „Ce vrei să explicăm mai departe?”. Notează pragul în stats.md.
