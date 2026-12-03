@@ -2,6 +2,19 @@
 Obiectiv: peste 100.000 de urmăritori și engagement real (like, comentarii, distribuiri, salvări). Daniel a dat mână liberă la tot.
 Se actualizează în fiecare duminică de sarcina de analiză săptămânală, pe baza queue/stats.md.
 
+## Reguli fixe de la Daniel
+- Fața lui Daniel NU apare niciodată (fără video cu el, fără poze). Orice altceva îl poate ajuta: cere-i clar ce îți trebuie.
+- Parteneriat OKX: conversiile pe link-ul din bio (https://my.okx.com/join/40388508) contează la fel de mult ca urmăritorii.
+
+## OKX: conversii (obiectiv egal cu creșterea)
+- Ritm: OKX apare în 1-2 postări pe zi, mereu după valoare (educație întâi, OKX la final), cu disclaimer.
+- O dată pe săptămână, o postare dedicată, educativă, cu OKX în centru, fără să sune a reclamă: ex. „Cum cumperi primul tău Bitcoin în siguranță (pas cu pas)”, „Cumpărare recurentă: cum pui 50 lei pe lună automat”, „Cum verifici dacă o platformă crypto e legală în UE (MiCA)”, „Ce e un portofel și de ce contează 2FA”. Formatul cu cele mai multe views din săptămâna anterioară.
+- La știrile crypto (Bitcoin sus/jos), slide-ul OKX e obligatoriu: atunci oamenii vor să cumpere.
+- Pe Instagram, la postările cu OKX: firstCommentText include „Link-ul OKX (bonus pentru conturi noi, se aplică condiții) e în bio 👆”.
+- Niciodată: promisiuni de câștig, „îmbogățește-te”, presiune de cumpărare, sfaturi de tranzacționare.
+- Măsurare: în raportul de duminică, cere-i lui Daniel numărul de înscrieri și depuneri din panoul de referral OKX pentru săptămâna aceea și notează-l în stats.md, ca să vedem ce postări aduc conversii.
+- Lucruri pe care doar Daniel le poate face (cere-i-le o singură dată, în primul raport): story evidențiat „Bonus OKX” pe Instagram cu sticker de link (Metricool nu poate pune sticker), bio scurt pe ambele conturi cu beneficiul clar (ex. „Bani explicați simplu. Un sfat pe zi. 👇 Bonus OKX pentru conturi noi”).
+
 ## Ce știm (3 dec 2026)
 - Știrile mari explicate rapid = cea mai mare pârghie (Buffett: 10.8k views TT vs media ~200).
 - Clipuri animate: 170-260 views TT. Hook-urile despre banii omului iau cele mai multe like-uri.
