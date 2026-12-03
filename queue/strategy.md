@@ -6,8 +6,30 @@ Se actualizează în fiecare duminică de sarcina de analiză săptămânală, p
 - Fața lui Daniel NU apare niciodată (fără video cu el, fără poze). Orice altceva îl poate ajuta: cere-i clar ce îți trebuie.
 - Parteneriat OKX: conversiile pe link-ul din bio (https://my.okx.com/join/40388508) contează la fel de mult ca urmăritorii.
 
+## Direcție nouă de la Daniel (4 dec 2026), are prioritate peste restul fișierului
+Problema: postările zilnice (08:00, 12:00, 19:00) nu prind. Cerința lui Daniel: hook mai puternic, din durerea reală „nu-mi ajung banii”, și drumul dus până la investiții, crypto ȘI acțiuni, toate pe OKX, prin link-ul nostru.
+
+1. HOOK (primele 2 secunde / slide 1): o situație în care omul se recunoaște, cu o cifră concretă. Fără „Știai că…”, fără teorie.
+   - „Pe 20 ale lunii ai deja 0 lei în cont?”
+   - „Câștigi 4.500 lei și tot nu-ți rămâne nimic. Uite de ce.”
+   - „Ai 30 de ani și 0 lei puși deoparte. Nu e vina ta, dar e problema ta.”
+   - „Salariul ți-a crescut, dar la final de lună ești la fel de pe minus.”
+   - „Banca îți dă 0,5% pe economii. Inflația îți ia 6%.” (cifrele se verifică la zi)
+   Variază; nu repeta același hook de 2 ori în 7 zile.
+2. DRUMUL (în fiecare postare zilnică, nu doar în una): durere → de ce se întâmplă → un pas mic concret (găsești 100-200 lei pe lună) → „și banii ăștia îi pui la treabă” → investiție lunară, sume mici, crypto sau acțiuni/ETF → OKX, link în bio.
+   - Mesajul OKX: „Eu pun lunar sume mici pe OKX: puțin Bitcoin și acțiuni (Nvidia, Google) sau ETF-ul pe S&P 500, totul din aceeași aplicație. Link în bio.” Variază formularea.
+   - OKX apare în toate cele 3 postări zilnice, mereu după valoare. Excepție: tema e despre datorii scumpe sau lipsă totală de economii; acolo pasul spre investiții vine după „întâi fondul de urgență / scapi de datoria cu dobândă mare”, cu „partea a doua mâine”.
+3. ACȚIUNI PE OKX, cum le prezinți cinstit: OKX Europe are ~100 de acțiuni și ETF-uri tokenizate (ex. Nvidia, Google, Palantir, SPY, QQQ), tranzacționabile 24/7. Sunt tokenuri care urmăresc prețul acțiunii, NU ești acționar direct, fără drept de vot. Spune asta pe slide-ul/scena cu acțiuni, pe scurt („urmăresc prețul acțiunii”).
+   - „Licențiat MiCA” se spune doar despre partea de crypto, nu despre acțiuni.
+   - NICIODATĂ: pre-IPO (OpenAI, Anthropic), futures, perpetuals, levier, trading. Doar cumpărare lunară, sume mici, pe termen lung.
+   - Disclaimer când apar acțiunile: „Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Acțiunile tokenizate urmăresc prețul acțiunii, nu oferă drepturi de acționar. Crypto și acțiunile pot pierde valoare. Nu e sfat financiar.”
+   - Mereu: „doar bani de care nu ai nevoie luna asta”. Fără promisiuni de câștig, fără randamente garantate (exemple marcate „ipotetic”).
+4. ȘTIRI: la știrile cu acțiuni sau burse (Nvidia, Apple, S&P 500 ±3%, Buffett etc.), slide-ul OKX e acum natural și obligatoriu, în varianta cu acțiuni tokenizate și disclaimerul de mai sus.
+5. TEST NOU „H” (notează în log: test: H-durere / H-vechi): toate postările zilnice folosesc hook-ul de durere cu cifră; compară views și follow cu media 170-240 de pe TikTok. Dacă după 7 zile media nu crește, schimbă formatul (nu doar hook-ul).
+6. De verificat o singură dată cu Daniel: că acțiunile tokenizate apar în aplicația OKX pentru un cont din România.
+
 ## OKX: conversii (obiectiv egal cu creșterea)
-- Ritm: OKX apare în 1-2 postări pe zi, mereu după valoare (educație întâi, OKX la final), cu disclaimer.
+- Ritm (înlocuit, vezi „Direcție nouă”): OKX apare în 1-2 postări pe zi, mereu după valoare (educație întâi, OKX la final), cu disclaimer.
 - O dată pe săptămână, o postare dedicată, educativă, cu OKX în centru, fără să sune a reclamă: ex. „Cum cumperi primul tău Bitcoin în siguranță (pas cu pas)”, „Cumpărare recurentă: cum pui 50 lei pe lună automat”, „Cum verifici dacă o platformă crypto e legală în UE (MiCA)”, „Ce e un portofel și de ce contează 2FA”. Formatul cu cele mai multe views din săptămâna anterioară.
 - La știrile crypto (Bitcoin sus/jos), slide-ul OKX e obligatoriu: atunci oamenii vor să cumpere.
 - Pe Instagram, la postările cu OKX: firstCommentText include „Link-ul OKX (bonus pentru conturi noi, se aplică condiții) e în bio 👆”.
