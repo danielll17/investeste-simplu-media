@@ -22,3 +22,17 @@ Format: data | postare | format | views | shares | comentarii (TT = TikTok, IG =
 Concluzii:
 - TikTok: clipurile stau toate la 190-260 views; cele mai multe like-uri/comentarii le iau hook-urile despre banii proprii („ianuarie pe minus” 16 like + 2 comentarii, „0 economii la 30” 14 like). Caruselele foto pe TikTok aproape 0 views.
 - Instagram: doar Mihai & Ana trece de 100 views (ep2-3 mașină, prima de Crăciun); om-băț pe IG rămâne sub 10. Mihai & Ana merită păstrat zilnic la 12:00.
+
+## Citire 2026-12-03 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+2026-11-29 | prima de Crăciun (OKX) | Mihai & Ana | TT 236 | 2 | 0 · IG 121
+2026-12-01 | ianuarie pe minus | om-băț | TT 237 (16 like) | 1 | 2 · IG 6
+2026-12-01 | țeapa trader (OKX) | Mihai & Ana | TT 218 | 1 | 0 · IG 10
+2026-12-01 | card credit plata minimă | carusel text | TT 0 | 0 | 0
+2026-12-02 | cheltuieli impulsive 72h | om-băț | TT 180 (8 like) | 0 | 0 · IG 12
+2026-12-02 | plan 2027 (OKX) | Mihai & Ana | TT 169 | 1 | 0 · IG 7
+2026-12-02 | Warren Buffett, 3 lecții | carusel text (actualitate) | TT 10.836 (288 like) | 11 | 0 · IG (postare, nu reel)
+2026-12-02 | datorii, metoda bulgărelui | carusel Ion & Maria | TT 204 | 1 | 0 · IG 2
+
+Concluzii:
+- Caruselul text despre o știre mare (moartea lui Buffett) a făcut 10.8k views pe TikTok, de ~50 de ori peste media clipurilor (170-240). Subiectele de actualitate pe care oamenii le caută chiar atunci bat orice hook evergreen; caruselul text e formatul potrivit pentru ele.
+- Clipurile animate stagnează la ~200 views pe TT; pe IG Mihai & Ana a scăzut la sub 15 views în ultimele 3 zile (după vârfurile de 110-120).

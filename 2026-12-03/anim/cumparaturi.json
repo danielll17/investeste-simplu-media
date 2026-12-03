@@ -1,0 +1,115 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Lași 1.500 de lei pe lună la supermarket? 😬\nCum economisești bani la cumpărături în 3 pași: meniu pe 7 zile cu listă, mergi sătul și cu coș mic, compari prețul pe kg, nu prețul mare. Exemplu: tai 20% din 1.500 lei și rămân 300 lei pe lună, adică 3.600 lei pe an.\nCât lași tu lunar? Scrie A, B, C sau D 👇",
+ "hashtags": [
+  "#economii",
+  "#cumparaturi",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "CUMPĂRĂTURI",
+  "words": [
+   "Lași 1.500 lei",
+   "pe lună",
+   "la *supermarket?*"
+  ],
+  "size": 110,
+  "sub": "Cum tai 300 lei din coș 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Intri după pâine și",
+   "title2": "ieși cu 200 lei?",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Nu ești *singurul*.",
+   "lines": [
+    "Magazinul e făcut",
+    "să cumperi mai mult.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "shrug"
+  },
+  {
+   "type": "counter",
+   "title": "Coșul unei luni",
+   "sub": "exemplu: 5 drumuri × 300 lei",
+   "calc": "+1.500 lei",
+   "add": 1500,
+   "total_label": "Pe lună",
+   "prop": "pkg",
+   "pose": "wallet"
+  },
+  {
+   "type": "text",
+   "title": "Unde scapă *banii*",
+   "lines": [
+    "oferte inutile",
+    "cumpărături flămând",
+    "mâncare aruncată"
+   ],
+   "pose": "think"
+  },
+  {
+   "type": "flow",
+   "title": "Ce faci de azi:",
+   "boxes": [
+    "1. Meniu pe 7 zile + listă",
+    "2. Mergi sătul, cu coș mic",
+    "3. Compară prețul pe kg"
+   ],
+   "highlight": 2,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Eticheta *mică* contează",
+   "lines": [
+    "Uită-te la lei pe kg,",
+    "nu la prețul mare.",
+    "Și la marca magazinului."
+   ],
+   "pose": "point"
+  },
+  {
+   "type": "grow",
+   "title": "Tai 20% din coș:",
+   "sub": "300 lei pe lună rămân la tine",
+   "from": 0,
+   "to": 3600,
+   "steps": 12,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Exemplu: 300 lei × 12 luni.",
+   "d": 6
+  },
+  {
+   "type": "text",
+   "title": "Banii rămași: *mută-i*",
+   "lines": [
+    "în aceeași zi,",
+    "direct în contul",
+    "de economii."
+   ],
+   "pose": "happy",
+   "prop": "jar"
+  },
+  {
+   "type": "question",
+   "title": "Cât lași pe lună",
+   "title2": "la supermarket?",
+   "options": [
+    "sub 800 lei",
+    "800-1.500 lei",
+    "1.500-2.500 lei",
+    "peste 2.500 lei"
+   ]
+  }
+ ]
+}

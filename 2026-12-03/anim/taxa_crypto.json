@@ -1,0 +1,193 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Mihai a vândut Bitcoin cu profit și n-a știut că trebuie să-l declare 😬\nCe impozit plătești pe crypto în 2026: 16% doar pe câștig (vânzare minus cumpărare), declarat în Declarația unică până pe 25 mai 2027. Exemplu: 1.000 lei câștig înseamnă 160 lei impozit. Nu e sfat fiscal, la sume mari întreabă un contabil.\nTu ai vândut crypto anul ăsta? Scrie A, B, C sau D 👇",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#impozitcrypto",
+  "#anaf",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana · Taxa pe crypto",
+  "mihai": "wow",
+  "ana": "think",
+  "big": "Impozit 16%?",
+  "big_size": 110,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Am vândut Bitcoin cu *profit*! 🎉"
+    ],
+    [
+     "ana",
+     "Și l-ai declarat la ANAF?"
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Trebuie? Credeam că crypto nu se vede."
+    ],
+    [
+     "ana",
+     "Trebuie. Și din 2026 impozitul e *16%*."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "big": "3.000 − 2.000 = 1.000 lei",
+   "big_size": 76,
+   "big_color": "#2F9E5B",
+   "big_at": 2.6,
+   "say": [
+    [
+     "ana",
+     "Dar doar pe *câștig*: vânzare minus cumpărare."
+    ],
+    [
+     "mihai",
+     "Am cumpărat cu 2.000, am vândut cu 3.000."
+    ]
+   ],
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "smirk",
+   "big": "16% × 1.000 = 160 lei",
+   "big_size": 80,
+   "big_color": "#F08A00",
+   "big_at": 1.4,
+   "say": [
+    [
+     "ana",
+     "Deci datorezi *160 lei*. Nu din toată suma."
+    ],
+    [
+     "mihai",
+     "Aaa, doar atât? 😅"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "prop": "calendar",
+   "prop_at": 1.2,
+   "say": [
+    [
+     "ana",
+     "Îl treci în Declarația unică până pe *25 mai 2027*."
+    ],
+    [
+     "mihai",
+     "Pentru ce am vândut în 2026?"
+    ],
+    [
+     "ana",
+     "Exact."
+    ]
+   ],
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "prop": "receipts",
+   "prop_at": 1.5,
+   "say": [
+    [
+     "ana",
+     "Ce faci de azi: 1. notezi cu cât ai cumpărat."
+    ],
+    [
+     "ana",
+     "2. păstrezi istoricul tranzacțiilor."
+    ],
+    [
+     "ana",
+     "3. pui deoparte *16%* din câștig când vinzi."
+    ]
+   ],
+   "d": 7
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "phone",
+   "prop": "phone_up",
+   "prop_at": 2.4,
+   "say": [
+    [
+     "ana",
+     "Eu folosesc *OKX*, licențiat MiCA."
+    ],
+    [
+     "ana",
+     "Cu cumpărare recurentă lunară."
+    ]
+   ],
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Gata, declar tot! 😅"
+    ],
+    [
+     "ana",
+     "Și la sume mari, întrebi un contabil. 😏"
+    ]
+   ],
+   "d": 4.5
+  },
+  {
+   "type": "question",
+   "char": "mihai/think",
+   "title": "Ai vândut crypto",
+   "title2": "anul ăsta?",
+   "options": [
+    "da, cu profit",
+    "da, pe pierdere",
+    "nu, doar țin",
+    "n-am crypto"
+   ],
+   "footer": "Scrie în comentarii 👇"
+  }
+ ]
+}

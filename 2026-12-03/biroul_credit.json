@@ -1,0 +1,56 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Te-a refuzat banca la credit? <span class=\"accent\">Uite ce vede ea despre tine.</span>",
+   "sub": "Biroul de Credit, explicat simplu."
+  },
+  {
+   "type": "text",
+   "title": "Ce e Biroul de Credit",
+   "text": "O bază de date unde băncile și IFN-urile raportează creditele tale: ce rate ai și dacă le plătești la timp.<br><br>Înainte să-ți dea un credit, banca se uită <span class=\"accent\">acolo</span>.<br><br>La final te întreb ceva 👀"
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "Verifică-te gratuit",
+   "text": "Ai dreptul la raportul tău <span class=\"accent\">gratuit o dată pe an</span>, online pe birouldecredit.ro.<br><br>O cerere în plus în același an costă 6 lei."
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Ce te trage în jos",
+   "text": "Întârzierile de peste <span class=\"accent\">30 de zile</span> la plata ratelor.<br><br>Banca trebuie să te anunțe prin SMS sau email cu cel puțin 15 zile înainte să te raporteze."
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Cât rămâi acolo",
+   "text": "Datele rămân <span class=\"accent\">4 ani</span>, socotiți de la plata restanței sau de la ultima actualizare.<br><br>Deci cu cât plătești mai repede, cu atât scapi mai repede."
+  },
+  {
+   "type": "step",
+   "num": "4",
+   "title": "Date greșite?",
+   "text": "Ceri corectarea la banca sau IFN-ul care le-a raportat, nu la Biroul de Credit.<br><br>Instituția are <span class=\"accent\">30 de zile</span> să-ți răspundă."
+  },
+  {
+   "type": "step",
+   "num": "5",
+   "title": "Ce faci de azi",
+   "text": "1. Ceri raportul gratuit.<br>2. Pui ratele pe <span class=\"accent\">plată automată</span>, cu 2-3 zile înainte de scadență.<br>3. Nu aplici la 5 bănci în aceeași lună, doar ca să vezi."
+  },
+  {
+   "type": "step",
+   "num": "6",
+   "title": "Ai deja o restanță?",
+   "text": "Plătește-o cât de repede poți: cei 4 ani încep să curgă abia de la plată.<br><br>Și sună la bancă <span class=\"accent\">înainte</span> să întârzii, nu după. Des se găsește o soluție."
+  },
+  {
+   "type": "text",
+   "title": "Ți-ai verificat vreodată raportul?",
+   "text": "Scrie litera în comentarii 👇<br><br><span class=\"accent\">A</span> da, e curat<br><span class=\"accent\">B</span> da, am o restanță<br><span class=\"accent\">C</span> nu, mi-e frică să mă uit<br><span class=\"accent\">D</span> nu știam că se poate"
+  }
+ ]
+}

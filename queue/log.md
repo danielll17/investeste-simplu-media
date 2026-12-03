@@ -18,3 +18,6 @@ Format: data ora | format | temă | fișier
 2026-12-02 12:30 | Mihai & Ana | plan financiar 2027 în 4 pași (OKX + CTA link bio) | 2026-12-02/anim/plan_2027.mp4
 2026-12-02 19:00 | carusel Ion & Maria | cum scapi de datorii, metoda bulgărelui | 2026-12-02/tt/ + 2026-12-02/reel/datorii_reel.mp4 (datorii_comic.json)
 2026-12-02 12:08 | carusel text (extra) | moartea lui Warren Buffett, de ce a fost cel mai mare investitor + 3 lecții | 2026-12-02/buffett_tt/ + buffett_ig/ (buffett.json)
+2026-12-03 08:00 | om-băț | cum economisești la cumpărăturile de la supermarket (meniu, sătul, preț pe kg) | 2026-12-03/anim/cumparaturi.mp4
+2026-12-03 12:00 | Mihai & Ana | impozit pe crypto 16% din 2026, Declarația unică 25 mai 2027 (OKX) | 2026-12-03/anim/taxa_crypto.mp4
+2026-12-03 19:00 | carusel text | Biroul de Credit: de ce te refuză banca, raport gratuit, 4 ani | 2026-12-03/tt/ + 2026-12-03/ig/ (biroul_credit.json)
