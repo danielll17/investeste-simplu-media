@@ -28,7 +28,13 @@ Problema: postările zilnice (08:00, 12:00, 19:00) nu prind. Cerința lui Daniel
 5. TEST NOU „H” (notează în log: test: H-durere / H-vechi): toate postările zilnice folosesc hook-ul de durere cu cifră; compară views și follow cu media 170-240 de pe TikTok. Dacă după 7 zile media nu crește, schimbă formatul (nu doar hook-ul).
 6. De verificat o singură dată cu Daniel: că acțiunile tokenizate apar în aplicația OKX pentru un cont din România.
 
-## OKX: conversii (obiectiv egal cu creșterea)
+## REGULĂ NOUĂ (4 dec 2026): OKX DOAR PE INSTAGRAM, TIKTOK CURAT
+Politica TikTok de conținut sponsorizat (Branded Content Policy) interzice global promovarea serviciilor financiare, inclusiv crypto și platformele de tranzacționare. Postările noastre cu OKX + eticheta comercială pe TikTok riscă limitarea distribuției (pe 3 dec, 3 postări au rămas la 7-8 views) sau chiar ștergerea și penalizarea contului.
+- TikTok: ZERO OKX. Fără scena/slide-ul cta cu OKX, fără „OKX” în text sau caption, fără „link în bio” spre OKX, commercialContentThirdParty false. Postările de TikTok sunt 100% educative. Pentru clipurile cu OKX randezi DOUĂ variante: una fără scena cta (TikTok) și una completă (Instagram). Pentru carusel: tt fără slide-ul OKX, ig cu el.
+- Instagram: OKX rămâne ca până acum (la final, cu disclaimer, firstCommentText spre bio).
+- Nu ascunde niciodată o colaborare: unde apare OKX, apare și disclaimer-ul. Soluția e să nu apară OKX pe TikTok, nu să lipsească eticheta.
+
+## OKX: conversii (obiectiv egal cu creșterea; DOAR Instagram, vezi regula de mai sus)
 - Ritm (înlocuit, vezi „Direcție nouă”): OKX apare în 1-2 postări pe zi, mereu după valoare (educație întâi, OKX la final), cu disclaimer.
 - O dată pe săptămână, o postare dedicată, educativă, cu OKX în centru, fără să sune a reclamă: ex. „Cum cumperi primul tău Bitcoin în siguranță (pas cu pas)”, „Cumpărare recurentă: cum pui 50 lei pe lună automat”, „Cum verifici dacă o platformă crypto e legală în UE (MiCA)”, „Ce e un portofel și de ce contează 2FA”. Formatul cu cele mai multe views din săptămâna anterioară.
 - La știrile crypto (Bitcoin sus/jos), slide-ul OKX e obligatoriu: atunci oamenii vor să cumpere.
