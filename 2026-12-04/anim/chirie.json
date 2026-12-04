@@ -1,0 +1,123 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Dai 2.000 lei chirie din 4.500? 😬\nCât din salariu ar trebui să dai pe chirie: ideal sub 30% (chirie + utilități). Ce faci de azi: calculezi procentul, negociezi la reînnoire sau iei un coleg, și muți 200 lei în ziua salariului. Banii ăștia îi poți pune la treabă lunar, în sume mici (exemplu ipotetic, nu e garantat nimic).\nTu cât dai pe chirie din salariu? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Acțiunile/ETF-urile tokenizate urmăresc prețul, nu oferă drepturi de acționar. Crypto și acțiunile pot pierde valoare. Nu e sfat financiar.",
+ "hashtags": [
+  "#chirie",
+  "#bugetpersonal",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "CHIRIE",
+  "words": [
+   "Dai *jumătate*",
+   "din salariu",
+   "pe chirie?"
+  ],
+  "size": 120,
+  "sub": "Uite ce faci de azi 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Salariu: 4.500 lei.",
+   "title2": "Chirie: 2.000 lei.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Îți rămân *2.500*",
+   "lines": [
+    "pentru mâncare, facturi,",
+    "transport. Pe 20: zero.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "shrug",
+   "prop": "house"
+  },
+  {
+   "type": "text",
+   "title": "Regula de *30%*",
+   "lines": [
+    "Chirie + utilități:",
+    "ideal sub 30% din venit.",
+    "La 4.500 lei: ~1.350 lei."
+   ],
+   "pose": "point"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Fac asta zilnic, *gratis*.",
+    "Un follow înseamnă",
+    "enorm pentru mine 🙂"
+   ],
+   "size": 84,
+   "d": 3.4
+  },
+  {
+   "type": "flow",
+   "title": "Ce faci de azi:",
+   "boxes": [
+    "1. Calculezi % din salariu",
+    "2. Negociezi sau iei un coleg",
+    "3. Muți 200 lei la salariu"
+   ],
+   "highlight": 2,
+   "d": 7
+  },
+  {
+   "type": "grow",
+   "title": "200 lei pe lună:",
+   "sub": "puși deoparte automat",
+   "from": 0,
+   "to": 2400,
+   "steps": 12,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Exemplu: 200 lei × 12 luni, fără dobândă.",
+   "d": 6
+  },
+  {
+   "type": "text",
+   "title": "Apoi îi pui la *treabă*",
+   "lines": [
+    "sume mici, lunar,",
+    "doar bani de care",
+    "nu ai nevoie acum."
+   ],
+   "pose": "idea"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Eu pun lunar puțin",
+    "în Bitcoin și în ETF-ul",
+    "pe S&P 500, pe *OKX*."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. ETF-ul tokenizat urmărește prețul,",
+    "nu oferă drepturi de acționar. Crypto și acțiunile",
+    "pot pierde valoare. Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu cât dai pe chirie",
+    "din *salariu*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

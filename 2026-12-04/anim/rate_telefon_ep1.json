@@ -1,0 +1,163 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai își ia iPhone în 24 de rate „fără dobândă” 📱😬\nRate fără dobândă la telefon: merită? 0% e ok doar dacă plătești fiecare rată la timp și citești DAE și comisioanele din contract. Înainte să semnezi: calculezi câte ore muncești pentru el și te întrebi dacă îl vrei sau îți trebuie. Exemplu: 250 lei × 24 luni = 6.000 lei, 2 ani legat.\nAi luat ceva în rate anul ăsta? Scrie A, B, C sau D 👇 Continuarea mâine.\nFollow pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#rate",
+  "#iphone",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana · Rate la telefon, ep. 1",
+  "mihai": "phone",
+  "ana": "wow",
+  "big": "6.000 lei în rate?",
+  "big_size": 100,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Îmi iau iPhone nou cu *0%* dobândă! 🎉"
+    ],
+    [
+     "ana",
+     "Și cât e rata?"
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Doar 250 lei pe lună. 😎"
+    ],
+    [
+     "ana",
+     "Pe câte luni?"
+    ],
+    [
+     "mihai",
+     "24...",
+     "shrug"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "point",
+   "big": "250 × 24 = 6.000 lei",
+   "big_size": 80,
+   "big_color": "#E23B3B",
+   "big_at": 0.8,
+   "say": [
+    [
+     "ana",
+     "Deci *2 ani* legat de un telefon."
+    ],
+    [
+     "mihai",
+     "Pus așa, sună mai rău."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "prop": "tag",
+   "prop_at": 1.2,
+   "say": [
+    [
+     "ana",
+     "0% e ok doar dacă plătești *la timp*."
+    ],
+    [
+     "ana",
+     "O rată întârziată și vin penalitățile."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "prop": "receipts",
+   "prop_at": 1.5,
+   "say": [
+    [
+     "ana",
+     "Ce faci înainte de rate: 1. citești DAE și comisioanele."
+    ],
+    [
+     "ana",
+     "2. calculezi câte ore muncești pentru el."
+    ],
+    [
+     "ana",
+     "3. te întrebi: îl *vreau* sau îmi trebuie?"
+    ]
+   ],
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "smirk",
+   "prop": "jar_full",
+   "prop_at": 2.6,
+   "say": [
+    [
+     "mihai",
+     "Și tu ce-ai face cu 250 lei pe lună?"
+    ],
+    [
+     "ana",
+     "Ceva care lucrează pentru *mine*, nu invers."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CONTINUAREA MÂINE",
+   "words": [
+    "Dacă ți-a fost util,",
+    "dă follow. Așa nu ratezi",
+    "*partea a doua* 🙂"
+   ],
+   "size": 80,
+   "d": 3.4
+  },
+  {
+   "type": "question",
+   "char": "mihai/think",
+   "title": "Ai luat ceva în rate",
+   "title2": "anul ăsta?",
+   "options": [
+    "da, telefon",
+    "da, electrocasnice",
+    "da, altceva",
+    "nu, plătesc cash"
+   ],
+   "footer": "Scrie litera 👇"
+  }
+ ]
+}

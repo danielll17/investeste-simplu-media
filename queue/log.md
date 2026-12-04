@@ -22,3 +22,6 @@ Format: data ora | format | temă | fișier
 2026-12-03 12:00 | Mihai & Ana | impozit pe crypto 16% din 2026, Declarația unică 25 mai 2027 (OKX) | 2026-12-03/anim/taxa_crypto.mp4
 2026-12-03 19:00 | carusel text | Biroul de Credit: de ce te refuză banca, raport gratuit, 4 ani | 2026-12-03/tt/ + 2026-12-03/ig/ (biroul_credit.json)
 2026-12-03 13:20 | știre carusel | Bitcoin -11% într-o zi, frica de calculatoare cuantice (NSA), ce înseamnă pentru tine + OKX | 2026-12-03/stire_bitcoin_cuantic_tt/ + _ig/ (bitcoin_cuantic.json) | test: F-final
+2026-12-04 08:00 | om-băț | chiria îți ia jumătate din salariu, regula 30%, 3 pași + OKX (Bitcoin + ETF S&P 500) | 2026-12-04/anim/chirie.mp4 | test: H-durere, F-mijloc, Q-deschisă, IG-trial
+2026-12-04 12:00 | Mihai & Ana | serie „rate la telefon” ep1: iPhone în 24 rate 0%, 3 verificări înainte (fără OKX, ep2 mâine cu OKX) | 2026-12-04/anim/rate_telefon_ep1.mp4 | test: H-durere, F-final, Q-ABCD, mini-serie ep1
+2026-12-04 19:00 | carusel text (actualitate) | pensii +7,3% din ianuarie 2027 (Manole, 2 dec) vs inflația 6,9%, ce faci tu + OKX | 2026-12-04/tt/ + 2026-12-04/ig/ (pensii_2027.json) | test: H-durere, F-niciuna, Q-ABCD

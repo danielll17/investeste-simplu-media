@@ -36,3 +36,20 @@ Concluzii:
 Concluzii:
 - Caruselul text despre o știre mare (moartea lui Buffett) a făcut 10.8k views pe TikTok, de ~50 de ori peste media clipurilor (170-240). Subiectele de actualitate pe care oamenii le caută chiar atunci bat orice hook evergreen; caruselul text e formatul potrivit pentru ele.
 - Clipurile animate stagnează la ~200 views pe TT; pe IG Mihai & Ana a scăzut la sub 15 views în ultimele 3 zile (după vârfurile de 110-120).
+
+## Citire 2026-12-04 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-02 | datorii, metoda bulgărelui | carusel Ion & Maria | - | TT 347 (8 like) · IG 5 | 1 | 0 | TT +4
+2026-12-02 | plan 2027 (OKX) | Mihai & Ana | - | TT 169 · IG 7 | 1 | 0 | TT +4
+2026-12-02 | cheltuieli impulsive 72h | om-băț | - | TT 181 (8 like) · IG 12 | 0 | 0 | TT +4
+2026-12-02 | Warren Buffett | carusel text (știre) | - | TT 10.843 (288 like) | 11 | 0 | TT +4
+2026-12-03 | cumpărături supermarket | om-băț | - | TT 8 (la ~24h!) · IG 40 | 0 | 0 | TT 0
+2026-12-03 | impozit crypto 16% (OKX) | Mihai & Ana | - | TT 7 (la ~20h!) · IG 100 | 0 | 0 | TT 0
+2026-12-03 | Bitcoin -11%, cuantic (OKX) | carusel știre | F-final | TT 7 · IG 0 | 0 | 0 | TT 0
+2026-12-03 | Biroul de Credit | carusel text | - | TT 275 · IG 0 | 0 | 0 | TT 0
+Urmăritori: TikTok 28 (+6 în 7 zile, din care +4 pe 2 dec, ziua cu Buffett). Instagram: Metricool raportează 1.
+
+Concluzii:
+- Pe 3 dec, cele 3 postări de dimineață/prânz au rămas la 7-8 views pe TikTok (de obicei ~200). Posibilă limitare de distribuție după vârful Buffett sau după 3 postări cu OKX/crypto în 2 zile; de urmărit mâine dacă revin la ~200.
+- Caruselele text pe teme practice revin: Biroul de Credit 275 views și datorii (bulgăre) 347, peste media clipurilor. Caruselul la 19:00 rămâne.
+- IG: Mihai & Ana iar la 100 (impozit crypto), om-băț 40 (cel mai bun om-băț pe IG până acum).
