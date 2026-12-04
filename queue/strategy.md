@@ -28,6 +28,20 @@ Problema: postările zilnice (08:00, 12:00, 19:00) nu prind. Cerința lui Daniel
 5. TEST NOU „H” (notează în log: test: H-durere / H-vechi): toate postările zilnice folosesc hook-ul de durere cu cifră; compară views și follow cu media 170-240 de pe TikTok. Dacă după 7 zile media nu crește, schimbă formatul (nu doar hook-ul).
 6. De verificat o singură dată cu Daniel: că acțiunile tokenizate apar în aplicația OKX pentru un cont din România.
 
+## HOOK-URI MAI PUTERNICE (Daniel, 4 dec 2026, seara): „hook-urile nu sunt destul de puternice, sunt puține views”
+Se aplică la TOATE postările (știri, caruseluri, clipuri). Singurul hook care a mers: „A murit Warren Buffett, la 96 de ani.” (10.8k). A mers pentru că e un FAPT șocant, cu nume și cifră, spus direct, fără întrebare.
+Hook-uri slabe de evitat: „Impozitul pe casă și mașină crește din 2027. Cu cât?”, „Bitcoin a scăzut 11%. Ce înseamnă pentru tine?”. Sună a titlu de presă, coada „Ce înseamnă pentru tine? / Cu cât? / explicat simplu” nu creează curiozitate.
+
+Reguli pentru slide 1 / primele 2 secunde:
+1. Primele 3-4 cuvinte poartă tot: TU + bani pierduți/câștigați, sau un nume mare, sau o cifră mare. Max ~12 cuvinte pe titlu.
+2. Miza personală în LEI, nu procente abstracte: „Din ianuarie dai mai mulți bani la primărie” bate „taxele locale cresc cu 7,3%”.
+3. Contradicție sau dușman: „Guvernul zice că nu crește taxele. Din ianuarie plătești mai mult.” / „Banca îți dă 0,5%. Inflația îți ia 7%.” (doar dacă e adevărat și verificat).
+4. Buclă deschisă concretă în subtitlu, nu „explicat simplu”: „Slide 5: cât plătești tu în plus” / „Și un truc legal prin care plătești cu 10% mai puțin”.
+5. Fără întrebări de tip „Ce înseamnă pentru tine?”, „Știai că…”. Fără clickbait mincinos: hook-ul se verifică în slide-urile următoare.
+6. Același hook (sau aproape) apare și în prima linie din caption și în titlul TikTok.
+7. Proces: scrie 5 variante de hook, notează-le în log la „hook-uri respinse”, alege-o pe cea care trece regulile 1-3 și ar opri degetul unui om care dă scroll. Notează în log: test: H-forte.
+Exemple pentru știri (cifrele din exemple sunt ilustrative; se folosesc doar cifre verificate la zi): „Primăria îți ia mai mulți bani din 1 ianuarie. Guvernul a decis azi.” · „Bitcoin a pierdut 30.000 $ în 2 luni. Cine a cumpărat la vârf e pe minus 40%.” · „Nvidia a pierdut 8% azi. 300 de miliarde $ evaporate într-o zi.”
+
 ## REGULĂ NOUĂ (4 dec 2026): OKX DOAR PE INSTAGRAM, TIKTOK CURAT
 Politica TikTok de conținut sponsorizat (Branded Content Policy) interzice global promovarea serviciilor financiare, inclusiv crypto și platformele de tranzacționare. Postările noastre cu OKX + eticheta comercială pe TikTok riscă limitarea distribuției (pe 3 dec, 3 postări au rămas la 7-8 views) sau chiar ștergerea și penalizarea contului.
 - TikTok: ZERO OKX. Fără scena/slide-ul cta cu OKX, fără „OKX” în text sau caption, fără „link în bio” spre OKX, commercialContentThirdParty false. Postările de TikTok sunt 100% educative. Pentru clipurile cu OKX randezi DOUĂ variante: una fără scena cta (TikTok) și una completă (Instagram). Pentru carusel: tt fără slide-ul OKX, ig cu el.
