@@ -6,6 +6,25 @@ Se actualizează în fiecare duminică de sarcina de analiză săptămânală, p
 - Fața lui Daniel NU apare niciodată (fără video cu el, fără poze). Orice altceva îl poate ajuta: cere-i clar ce îți trebuie.
 - Parteneriat OKX: conversiile pe link-ul din bio (https://my.okx.com/join/40388508) contează la fel de mult ca urmăritorii.
 
+## REGULI NOI (Daniel, 5 dec 2026): ritm de postare + ce am învățat din postările care au rupt
+Se aplică tuturor sarcinilor (zilnică, știri, analiză). Au prioritate peste restul fișierului.
+
+1. MINIM 1 ORĂ ÎNTRE POSTĂRI (pe aceeași rețea). Înainte de orice programare, citește getScheduledPosts pentru ziua respectivă. Dacă există o postare la mai puțin de 60 de minute, muți postarea ta după ea (sau înainte), nu o pui lângă. Story-urile de +5 minute nu contează.
+   Excepție doar pentru ceva care chiar merită: o știre mare care se întâmplă ACUM (nume uriaș sau mișcare istorică, gen moartea lui Buffett, Bitcoin -20% într-o zi). Atunci iese imediat, iar postarea programată care ar fi prea aproape se mută cu 1 oră mai târziu.
+   Exemplu greșit (5 dec): știrea Bitcoin la 07:15 și clipul de la 08:00, la 45 de minute una de alta.
+2. NU DUBLA SUBIECTUL ÎN ACEEAȘI ZI. O temă care a rupt primește O continuare în 24-48h (nu două în aceeași dimineață). Pe 5 dec: Bitcoin 42k la 02:20 + Bitcoin 84k la 07:15 = două postări pe aceeași temă la 5 ore distanță.
+3. CE A MERS (Buffett 10,8k, Bitcoin 42k pe 5 dec):
+   - Viteză: ies în 1-2 ore de la eveniment, chiar și noaptea. Oamenii caută subiectul exact atunci.
+   - Hook = fapt șocant cu nume mare și cifră, spus direct. Fără „Ce înseamnă pentru tine?”.
+   - Buclă deschisă concretă în carusel: „cele 4 căderi istorice și ce a urmat”, „3 lecții”.
+   - Subiect pe care îl știe toată lumea (Bitcoin, Buffett), TikTok fără OKX.
+   Șablon pentru știri mari: fapt șocant → context istoric/cifre → buclă deschisă → 3 lecții / ce faci tu → întrebare.
+4. CE N-A MERS: carusele cu știri „de hârtie” (pensii +7,3%, taxe locale +7,3%) la ore după știre: 0-2 views. Testul înainte de o știre: are nume mare sau cifră uriașă ȘI o caută oamenii azi? Dacă nu, tema intră într-un clip despre banii omului, nu într-un carusel separat.
+
+## Instagram: limite descoperite pe 5 dec
+- TRIAL_REEL dă eroare: „the instagram account does not meet the trial reel follower requirement”. Până când contul are urmăritorii ceruți, toate clipurile pe IG ies ca REEL (experimentul IG-trial e suspendat).
+- Contul are o restricție de activitate („Instagram restricted activity on the account”) apărută la postările cu primul comentariu automat cu link OKX (02:20 și 07:15). Până confirmă Daniel că restricția a dispărut: firstCommentText gol pe Instagram. Link-ul rămâne doar în bio și în textul „Link în bio” din postare.
+
 ## Direcție nouă de la Daniel (4 dec 2026), are prioritate peste restul fișierului
 Problema: postările zilnice (08:00, 12:00, 19:00) nu prind. Cerința lui Daniel: hook mai puternic, din durerea reală „nu-mi ajung banii”, și drumul dus până la investiții, crypto ȘI acțiuni, toate pe OKX, prin link-ul nostru.
 
