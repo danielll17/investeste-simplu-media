@@ -1,0 +1,43 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Rata ta în euro a crescut cu <span class=\"accent\">78 de lei pe lună.</span> Fără să semnezi nimic.",
+   "sub": "Euro: 5,09 → 5,35 lei în 2026.<br>Slide 3: cât plătești tu în&nbsp;plus&nbsp;👇"
+  },
+  {
+   "type": "text",
+   "title": "Ce s-a întâmplat",
+   "text": "Vineri, 4 decembrie, BNR a anunțat euro la <span class=\"accent\">5,3489 lei</span>, la un pas de recordul istoric (5,3527, pe 6 octombrie).<br><br>Pe 5 ianuarie era 5,0905. Dolarul a urcat și mai mult: 4,9545 lei, cu 13,7% peste ianuarie.<br><br>La final te întreb ceva 👀"
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "Cât plătești tu în plus",
+   "text": "Rată de 300 € pe lună: în ianuarie ~1.527 lei, acum ~1.605 lei. Adică <span class=\"accent\">+78 lei pe lună</span>, cam 930 lei pe an.<br><br>Vacanță de 1.000 €: +258 lei față de ianuarie.<br><br><small style='font-size:30px;color:#9a958a'>Calcul la cursul BNR. Banca folosește cursul ei, de obicei mai&nbsp;mare.</small>"
+  },
+  {
+   "type": "text",
+   "title": "O secundă 🙂",
+   "text": "Fac asta zilnic, gratis, ca să știi mai mult despre bani decât te-a învățat școala.<br><br>Un <span class=\"accent\">follow</span> înseamnă enorm pentru mine."
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "De ce scade leul",
+   "text": "Analiștii CFA România dau trei motive: <span class=\"accent\">inflație mare</span>, deficit bugetar mare și creștere economică slabă.<br><br>Ei se așteaptă ca leul să se deprecieze treptat în continuare. Nimeni nu știe sigur cursul de&nbsp;mâine."
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Ce faci de azi",
+   "text": "1. Ai rata în euro? Cere băncii o ofertă de conversie în lei și compară <span class=\"accent\">costul total</span>.<br>2. Ai de plătit în euro? Cumpără treptat și compară cursul băncii cu cel BNR.<br>3. Nu ține toate economiile în lei, în contul&nbsp;curent."
+  },
+  {
+   "type": "text",
+   "title": "Plătești ceva în euro?",
+   "text": "Rată, chirie, vacanță, cumpărături online?<br><br><span class=\"accent\">Scrie în comentarii 👇</span>"
+  }
+ ]
+}

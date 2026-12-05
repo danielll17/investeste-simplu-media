@@ -53,3 +53,19 @@ Concluzii:
 - Pe 3 dec, cele 3 postări de dimineață/prânz au rămas la 7-8 views pe TikTok (de obicei ~200). Posibilă limitare de distribuție după vârful Buffett sau după 3 postări cu OKX/crypto în 2 zile; de urmărit mâine dacă revin la ~200.
 - Caruselele text pe teme practice revin: Biroul de Credit 275 views și datorii (bulgăre) 347, peste media clipurilor. Caruselul la 19:00 rămâne.
 - IG: Mihai & Ana iar la 100 (impozit crypto), om-băț 40 (cel mai bun om-băț pe IG până acum).
+
+## Citire 2026-12-05 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-03 | Biroul de Credit | carusel text | - | TT 641 (5 like) · IG 0 | 0 | 0 | TT 0
+2026-12-03 | cumpărături supermarket | om-băț | - | TT 9 · IG 40 | 0 | 0 | TT 0
+2026-12-03 | impozit crypto 16% (OKX) | Mihai & Ana | - | TT 7 · IG 102 | 0 | 0 | TT 0
+2026-12-04 | chirie jumătate din salariu | om-băț | H-durere, F-mijloc, Q-deschisă, IG-trial | TT 237 (3 like) · IG trial nu apare în Metricool | 0 | 0 | TT +3
+2026-12-04 | rate la telefon ep1 | Mihai & Ana | H-durere, F-final, Q-ABCD | TT 69 · IG 28 (1 comentariu) | 0 | 0/1 | TT +3
+2026-12-04 | pensii +7,3% | carusel text (știre) | F-niciuna, Q-ABCD | TT 0 · IG 0 | 0 | 0 | TT +3
+2026-12-04 | taxe locale +7,3% | carusel știre | F-mijloc | TT 2 · IG 0 | 0 | 0 | TT +3
+Urmăritori: TikTok 31 (+3 pe 4 dec, +9 în 7 zile). Instagram: Metricool raportează tot 1.
+Alertă: la postarea IG Bitcoin 42k (5 dec, 02:20) Metricool a primit „Instagram restricted activity on the account”. Postarea a ieșit, dar contul are o restricție de activitate (probabil la primul comentariu automat cu link). Azi fără firstCommentText pe IG până confirmă Daniel.
+
+Concluzii:
+- TikTok și-a revenit după limitarea din 3 dec: clipul om-băț cu durere (chirie) iar la 237, Biroul de Credit a urcat la 641 (cel mai bun carusel evergreen). Postările de pe TT fără OKX nu mai rămân la 7-8 views.
+- Caruselele cu știri seara (pensii, taxe locale) au 0-2 views pe ambele rețele: știrea „pe hârtie” fără miză personală în primul ecran nu prinde. Azi caruselul pornește de la suma în lei pe care o plătești tu (H-forte).

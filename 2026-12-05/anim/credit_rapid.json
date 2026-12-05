@@ -1,0 +1,108 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Pe 25 ai 0 lei și iei credit rapid până la salariu? 😬\nCum scapi de creditele rapide: nu mai iei unul nou ca să-l plătești pe cel vechi, suni și ceri eșalonare, și pui 50 lei pe săptămână deoparte ca să-ți faci propriul „până la salariu”. Uită-te mereu la DAE, nu la rata lunară. Exemplu ipotetic: împrumuți 1.000 lei, dai înapoi 1.300.\nAi luat vreodată credit rapid? Scrie A, B, C sau D 👇",
+ "hashtags": [
+  "#creditrapid",
+  "#datorii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "CREDIT RAPID",
+  "words": [
+   "Pe 25 ai *0 lei*",
+   "și iei credit",
+   "până la salariu?"
+  ],
+  "size": 116,
+  "sub": "Împrumuți 1.000, dai 1.300 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Ai luat 1.000 lei.",
+   "title2": "Dai înapoi 1.300.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Și luna viitoare *iar*",
+   "lines": [
+    "Salariul vine ciuntit,",
+    "mai iei un credit. Cerc.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "shrug"
+  },
+  {
+   "type": "counter",
+   "title": "Doar pe dobânzi",
+   "sub": "exemplu ipotetic",
+   "calc": "300 lei / lună",
+   "add": 300,
+   "total_label": "Dobânzi",
+   "pose": "wow",
+   "stamp": [
+    "300 lei / lună",
+    "= 3.600 lei / an"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Uită-te la *DAE*",
+   "lines": [
+    "nu la rata lunară.",
+    "DAE = cât te costă",
+    "de fapt creditul, pe an."
+   ],
+   "pose": "point"
+  },
+  {
+   "type": "flow",
+   "title": "Ce faci de azi:",
+   "boxes": [
+    "1. Nu mai iei unul nou",
+    "2. Suni și ceri eșalonare",
+    "3. 50 lei pe săpt. deoparte"
+   ],
+   "highlight": 2,
+   "d": 7
+  },
+  {
+   "type": "grow",
+   "title": "50 lei pe săptămână:",
+   "sub": "fondul tău „până la salariu”",
+   "from": 0,
+   "to": 1200,
+   "steps": 6,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Exemplu: 200 lei pe lună × 6 luni, fără dobândă.",
+   "d": 6
+  },
+  {
+   "type": "text",
+   "title": "Împrumuți de la *tine*",
+   "lines": [
+    "fără dobândă,",
+    "fără telefoane",
+    "de la recuperatori."
+   ],
+   "pose": "happy"
+  },
+  {
+   "type": "question",
+   "title": "Ai luat vreodată",
+   "title2": "credit rapid?",
+   "options": [
+    "da, am unul acum",
+    "da, l-am terminat",
+    "nu, dar m-am gândit",
+    "nu, niciodată"
+   ],
+   "footer": "Scrie litera 👇"
+  }
+ ]
+}

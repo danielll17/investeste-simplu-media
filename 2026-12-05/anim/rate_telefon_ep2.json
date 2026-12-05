@@ -1,0 +1,179 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Ana nu-și ia iPhone în rate. Uite ce face cu cei 250 lei pe lună 👀\nCe faci cu banii în loc de rate: întâi fondul de urgență (3 salarii puse deoparte), apoi pui lunar o sumă mică la treabă, pe termen lung, doar din bani de care nu ai nevoie luna asta. Rate la telefon, episodul 2. Finalul mâine: ce alege Mihai.\nTu ce-ai face cu 250 lei pe lună? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. ETF-urile tokenizate urmăresc prețul, nu oferă drepturi de acționar. Crypto și acțiunile pot pierde valoare. Nu e sfat financiar.",
+ "hashtags": [
+  "#rate",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana · Rate la telefon, ep. 2",
+  "mihai": "think",
+  "ana": "smirk",
+  "big": "250 lei pe lună. Unde?",
+  "big_size": 92,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "mihai": "think",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Bine, ce faci TU cu 250 lei pe lună?"
+    ],
+    [
+     "ana",
+     "Întâi: *fondul* de urgență."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "prop": "jar_full",
+   "prop_at": 1.0,
+   "say": [
+    [
+     "ana",
+     "3 salarii puse deoparte, pentru belele."
+    ],
+    [
+     "mihai",
+     "Și după ce-l ai?"
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "point",
+   "big": "250 × 24 = 6.000 lei",
+   "big_size": 80,
+   "big_color": "#2F9E5B",
+   "big_at": 0.6,
+   "say": [
+    [
+     "ana",
+     "Atât strâng eu în 2 ani."
+    ],
+    [
+     "ana",
+     "Nu atât dau pe un *telefon*."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "prop": "calendar",
+   "prop_at": 1.2,
+   "say": [
+    [
+     "ana",
+     "Apoi pun lunar o sumă mică la *treabă*."
+    ],
+    [
+     "ana",
+     "Puțin Bitcoin și ETF pe S&P 500, automat."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Și dacă scade? Bitcoin a picat mult acum."
+    ],
+    [
+     "ana",
+     "Poate scădea. De-asta pun *puțin*, lunar,"
+    ],
+    [
+     "ana",
+     "doar bani de care nu am nevoie luna asta."
+    ]
+   ],
+   "d": 7
+  },
+  {
+   "type": "story",
+   "cta_okx": true,
+   "mihai": "think",
+   "ana": "phone",
+   "say": [
+    [
+     "ana",
+     "Eu folosesc *OKX*: cumpărare recurentă lunară."
+    ],
+    [
+     "ana",
+     "Crypto licențiat MiCA. Link în bio 👆"
+    ]
+   ],
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. ETF-ul tokenizat urmărește prețul, nu oferă",
+    "drepturi de acționar. Crypto și acțiunile pot pierde valoare.",
+    "Nu e sfat financiar."
+   ],
+   "d": 7
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Și eu cu telefonul ce fac?"
+    ],
+    [
+     "ana",
+     "Mâine vedem ce alegi. 😏"
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "FINALUL MÂINE",
+   "words": [
+    "Probabil n-o să mai",
+    "dai de noi fără *follow*.",
+    "Și mâine e finalul 🙂"
+   ],
+   "size": 80,
+   "d": 3.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu ce-ai face",
+    "cu *250 lei*",
+    "pe lună?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}
