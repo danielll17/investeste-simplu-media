@@ -26,3 +26,4 @@ Format: data ora | format | temă | fișier
 2026-12-04 12:00 | Mihai & Ana | serie „rate la telefon” ep1: iPhone în 24 rate 0%, 3 verificări înainte (fără OKX, ep2 mâine cu OKX) | 2026-12-04/anim/rate_telefon_ep1.mp4 | test: H-durere, F-final, Q-ABCD, mini-serie ep1
 2026-12-04 19:00 | carusel text (actualitate) | pensii +7,3% din ianuarie 2027 (Manole, 2 dec) vs inflația 6,9%, ce faci tu + OKX | 2026-12-04/tt/ + 2026-12-04/ig/ (pensii_2027.json) | test: H-durere, F-niciuna, Q-ABCD
 2026-12-04 21:30 | știre carusel | taxe locale indexate cu 7,3% din 2027 (OUG 4 dec), fără impozit la valoarea de piață, ce faci tu (fără OKX) | 2026-12-04/stire_taxe_locale_tt/ + _ig/ (taxe_locale_2027.json) | test: F-mijloc
+2026-12-05 02:20 | știre carusel (update, cerut de Daniel) | Bitcoin la ~42.000 $ (-20% într-o zi, -67% din maxim), cele 4 căderi istorice și ce a urmat; OKX doar IG | 2026-12-05/stire_bitcoin_42k_tt/ + _ig/ | test: H-forte (hook 3 „4 căderi, ce a urmat”), F-final
