@@ -99,6 +99,6 @@ Top IG (REEL): impozit crypto (Mihai & Ana) 103 · supermarket (om-băț) 40 · 
 Mediană TT pe format (fără cele 2 vârfuri): bandă desenată 466 (n=1) · știre 211 · om-băț 192 · Mihai & Ana 104 · carusel text 31.
 Mediană TT pe oră (fără vârfuri): 06-09 246 · 10-13 100 · 17-23 70. Metricool best time: TT 10, 12, 18; IG 10-12, 18.
 Teste: F-final 104 (dar include +440) / F-mijloc 176 / F-niciuna 78 → follow mereu. Q-deschisă 124 comentarii / Q-ABCD 2 → doar întrebare deschisă. IG TRIAL_REEL imposibil (prag de urmăritori).
-OKX: înscrieri/depuneri din panoul de referral cerute lui Daniel (încă necompletat).
+OKX (de la Daniel, 6 dec): 0 înscrieri din postări până acum. Instagram: 1 urmăritor real (confirmat). Link OKX evidențiat în bio.
 Decizii: vezi queue/strategy.md, „Istoric decizii” 2026-12-06 (Mihai & Ana scos de pe TT, seara la 18:00, E1 Cât costă de fapt, E2 Mituri despre bani, E3 Bitcoin în 60 de secunde).
 Postările din 6 dec (descoperit de cont, rate ep3, lichidări) nu apar încă în Metricool; intră în citirea de mâine.
