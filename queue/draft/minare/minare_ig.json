@@ -1,0 +1,28 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {"type": "cover",
+   "title": "Tu știi cât costă să creezi <span class=\"accent\">un Bitcoin</span>?",
+   "sub": "Mai mult decât valorează azi.<br>Slide 4: calculul, pas cu&nbsp;pas&nbsp;👇"},
+  {"type": "text", "title": "Cum apare un Bitcoin nou",
+   "text": "Prin <span class=\"accent\">minare</span>: aparate speciale rezolvă non-stop un fel de loterie matematică.<br><br>Câștigătorul unui bloc primește 3,125 BTC. Se întâmplă cam o dată la 10 minute, adică ~450 BTC noi pe&nbsp;zi.<br><br>La final te întreb ceva 👀"},
+  {"type": "text", "title": "Cât curent consumă",
+   "text": "Toate aparatele de minare din lume consumă cam <span class=\"accent\">18 GW</span>, non-stop, zi și noapte.<br><br>Împărțit la Bitcoinii noi din fiecare zi: aproape <span class=\"accent\">1 milion de kWh</span> pentru un singur&nbsp;Bitcoin."},
+  {"type": "text", "title": "Cât costă",
+   "text": "Doar curentul, la 6 cenți/kWh (preț industrial, ieftin): ~<span class=\"accent\">59.000&nbsp;$</span>, cam 293.000&nbsp;lei.<br><br>Cu tot cu aparate, clădiri și oameni, JPMorgan estima în noiembrie ~86.000&nbsp;$ pe&nbsp;Bitcoin.<br><br><small style='font-size:30px;color:#9a958a'>Calcul aproximativ cu datele rețelei din 5 dec 2026 (ASIC Miner Value).</small>"},
+  {"type": "text", "title": "Problema",
+   "text": "Vineri seara, un Bitcoin valora cam <span style=\"color:#E23B3B;font-weight:800\">43.000&nbsp;$</span>.<br><br>Adică mai puțin decât îi costă pe mineri <span class=\"accent\">doar curentul</span>.<br><br>Mulți mineri pierd bani la fiecare Bitcoin pe care îl&nbsp;scot."},
+  {"type": "text", "title": "Ce fac minerii acum",
+   "text": "Opresc aparatele vechi: un Antminer S19K Pro pierde ~1 $ pe zi doar la curent (la 5 cenți/kWh).<br><br>Când se opresc destui, rețeaua scade dificultatea (estimare: <span class=\"accent\">-6,6%</span> în decembrie) și costul pe Bitcoin&nbsp;scade."},
+  {"type": "text", "title": "Și dacă minezi acasă?",
+   "text": "La ~1 leu/kWh (ofertele casnice din 2026 sunt între 0,8 și 1,2 lei): aproape <span style=\"color:#E23B3B;font-weight:800\">1 milion de lei</span> de curent pentru un&nbsp;Bitcoin.<br><br>Bitcoinul valora vineri ~214.000 lei.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic, cu aparate moderne. Acasă ar fi și mai scump.</small>"},
+  {"type": "step", "num": "3", "title": "Ce iei tu de aici",
+   "text": "1. Costul de producție nu e un preț minim garantat: Bitcoin e acum <span class=\"accent\">sub el</span>.<br>2. Nu cumpăra aparate de minat ca să faci bani de acasă.<br>3. Vrei Bitcoin? E mai ieftin să-l cumperi decât să-l minezi: sume mici, lunar, doar bani de care n-ai&nbsp;nevoie."},
+  {"type": "cta", "title": "Cum fac eu",
+   "text": "Cumpăr lunar sume mici de Bitcoin pe <span class=\"accent\">OKX</span> (licențiat MiCA), cu cumpărare recurentă. Fără aparate, fără factură la&nbsp;curent.",
+   "cta": "Link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."},
+  {"type": "text", "title": "Tu?",
+   "text": "Te-ai gândit vreodată să minezi crypto acasă?<br><br><span class=\"accent\">Scrie în comentarii 👇</span>"}
+ ]
+}
