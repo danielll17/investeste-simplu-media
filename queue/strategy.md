@@ -1,10 +1,20 @@
 # Strategie @investeste.simplu (citește-o la fiecare rulare; are prioritate peste prompt când se contrazic)
 Obiectiv: peste 100.000 de urmăritori și engagement real (like, comentarii, distribuiri, salvări). Daniel a dat mână liberă la tot.
 Se actualizează în fiecare duminică de sarcina de analiză săptămânală, pe baza queue/stats.md.
+Ultima analiză: 2026-12-06 (vezi „Program de postare”, „Ce știm”, „Experimente active”, „Istoric decizii”).
 
 ## Reguli fixe de la Daniel
 - Fața lui Daniel NU apare niciodată (fără video cu el, fără poze). Orice altceva îl poate ajuta: cere-i clar ce îți trebuie.
 - Parteneriat OKX: conversiile pe link-ul din bio (https://my.okx.com/join/40388508) contează la fel de mult ca urmăritorii.
+
+## PROGRAM DE POSTARE (analiza din 6 dec 2026, valabil de pe 7 dec; are prioritate peste orele 08:00/12:00/19:00 de mai jos)
+Ore (Europe/Bucharest). Minim 1 oră între postări pe aceeași rețea (regula 1 de mai jos rămâne).
+- 08:00 · om-băț (TikTok + Instagram REEL). Hook de durere cu cifră. Slotul cu cea mai bună mediană a noastră fără știri: 246 views TT.
+- 12:00 · TikTok: carusel „MITURI DESPRE BANI” (experiment E2, înlocuiește Mihai & Ana pe TikTok). Instagram: Mihai & Ana REEL zilnic, episoade de sine stătătoare (pe IG e formatul nostru cel mai bun: 103 și 34 views; caruselele pe IG fac 0-6 views, deci miturile nu merg pe IG ca carusel).
+- 18:00 (mutat de la 19:00) · carusel „CÂT COSTĂ DE FAPT” (experiment E1) miercuri, vineri, duminică; bandă desenată Ion & Maria marți, joi, sâmbătă. Metricool dă 18:00 ca vârf de seară pe TikTok în toate zilele (1.096-1.386 vs 804-1.039 la 19:00).
+- ȘTIRE MARE: oricând, inclusiv noaptea, în 1-2 ore de la eveniment, după testul „nume mare sau cifră uriașă ȘI o caută oamenii azi”. Fără plafon zilnic, dar fără știri „de hârtie”. Dacă nu e nicio știre care trece testul, nu forța una.
+- Luni 18:00 se înlocuiește cu „BITCOIN ÎN 60 DE SECUNDE” (experiment E3), pentru cei +440 veniți din Bitcoin.
+- Nu trecem la 4 postări fixe pe zi: pe 5 dec (6 postări) creșterea a venit dintr-una singură; restul au stat la 16-352. Volumul în plus vine din știri reale, nu din sloturi noi.
 
 ## REGULI NOI (Daniel, 5 dec 2026): ritm de postare + ce am învățat din postările care au rupt
 Se aplică tuturor sarcinilor (zilnică, știri, analiză). Au prioritate peste restul fișierului.
@@ -76,33 +86,39 @@ Politica TikTok de conținut sponsorizat (Branded Content Policy) interzice glob
 - Măsurare: în raportul de duminică, cere-i lui Daniel numărul de înscrieri și depuneri din panoul de referral OKX pentru săptămâna aceea și notează-l în stats.md, ca să vedem ce postări aduc conversii.
 - Lucruri pe care doar Daniel le poate face (cere-i-le o singură dată, în primul raport): story evidențiat „Bonus OKX” pe Instagram cu sticker de link (Metricool nu poate pune sticker), bio scurt pe ambele conturi cu beneficiul clar (ex. „Bani explicați simplu. Un sfat pe zi. 👇 Bonus OKX pentru conturi noi”).
 
-## Ce știm (3 dec 2026)
-- Știrile mari explicate rapid = cea mai mare pârghie (Buffett: 10.8k views TT vs media ~200).
-- Clipuri animate: 170-260 views TT. Hook-urile despre banii omului iau cele mai multe like-uri.
-- Carusele evergreen pe TT: ~0 views. Caruselul merge legat de actualitate.
-- IG: doar Mihai & Ana > 100 views (serial + prima de Crăciun). Om-băț < 10.
-- Comentarii ~0 cu A/B/C/D.
-- TikTok dă boost „helpful post” la conținut găsit prin căutare și distribuit.
+## Ce știm (analiza 6 dec 2026, 30 nov - 5 dec, 22 de postări, sursa Metricool)
+- Urmăritori TikTok: 23 → 471 (+448 în 7 zile). Pe zile: +1, +4, 0, +3, +440 (5 dec). 98% din creștere a venit dintr-o singură postare. Sub 500 încă.
+- Urmăritori Instagram: Metricool arată 1 toată săptămâna (date nefiabile, de verificat cu Daniel). IG views totale pe zi: 13-115.
+- Știrea mare rapidă e singurul motor: Bitcoin ~42k (02:20) 49.909 views, 533 like, 122 comentarii, 118 distribuiri, +440 urmăritori; Buffett 10.868 views, 288 like, 11 distribuiri. Știrile mici/la ore după (Bitcoin cuantic 41, taxe locale 70) nu prind.
+- Mediană TT pe format (fără Buffett și Bitcoin 42k): bandă desenată Ion & Maria 466 (1 postare) · știre 211 (Nvidia 352, Bitcoin -84k 897) · om-băț 192 · Mihai & Ana 104 (ep1 104, ep2 95, impozit crypto 28) · carusel text evergreen/actualitate mică 31 (Biroul de Credit 703, dar card credit 0, pensii 46, euro 16).
+- Pe oră (TT, fără cele 2 vârfuri): 06-09 mediana 246 · 10-13 mediana 100 · 17-23 mediana 70. Metricool best time TT: vârfuri la 10, 12 și 18 (miercuri-joi cele mai bune, weekend ~40% mai slab). IG: vârf 10-12, apoi 18.
+- Instagram: doar REEL-urile trec de 10 views (impozit crypto Mihai & Ana 103, supermarket om-băț 40, rate ep1 34). Caruselele pe IG: 0-6 views, inclusiv Bitcoin 42k (0). Pe IG caruselul nu funcționează acum.
+- Comentarii: 124 din 126 au venit la întrebări deschise de pronostic pe subiect fierbinte („Tu ce crezi, revine sau mai scade?”). A/B/C/D: 2 comentarii în 14 postări.
+- Mini-seria Mihai & Ana „rate la telefon” pe TT scade: ep1 104 → ep2 95. Seria nu ține oamenii pe TikTok.
+- Hook H-durere (chirie 282, rate ep1 104, ep2 95) și H-forte pe clipuri (credit rapid 110) n-au ridicat media clipurilor peste 170-240. Hook-ul singur nu schimbă un format slab; subiectul și momentul contează mai mult.
 
-## Experimente active (notează rezultatul în stats.md, coloana „test”)
-1. CERERE DE FOLLOW. Rotește pe postări, câte o variantă pe zi, ca să compari:
-   - F-mijloc: după scena 3-4 (sau slide 3 la carusel), o scenă scurtă kinetic (~3 s).
-   - F-final: înainte de întrebarea de la final.
-   - F-niciuna: control.
-   Ton cald, sincer, nu cerșit. Formulări (variază-le):
-   - „Algoritmul probabil nu-ți mai arată postările mele dacă nu dai follow. Și mâine vine una care chiar te ajută. 🙂”
-   - „Fac asta zilnic, gratis, ca să știi mai mult despre bani decât te-a învățat școala. Un follow înseamnă enorm pentru mine.”
-   - „Dacă ți-a fost util, dă follow. Așa nu ratezi partea a doua.”
-   - „Probabil n-o să mai dai de mine dacă nu apeși pe follow. Și ar fi păcat, mâine e și mai bună.”
-   În caption, la final: „Follow pentru un sfat de bani pe zi 👊”. Metrică: urmăritori câștigați în ziua respectivă (Metricool, evoluție followers) + views.
-2. ÎNTREBAREA DE FINAL: alternează A/B/C/D cu întrebare deschisă, personală („Tu cât ai pus deoparte luna asta?”). Pe Instagram pune întrebarea și ca firstCommentText. Metrică: comentarii.
-3. INSTAGRAM TRIAL REEL: clipul cu om-băț pe Instagram ca "TRIAL_REEL" (arătat întâi celor care nu te urmăresc), restul ca REEL. Metrică: views IG.
-4. MINI-SERII Mihai & Ana: 2-3 episoade, „continuarea mâine”. Metrică: views ep2/ep3 față de ep1, follow.
+## Experimente închise pe 6 dec (devin reguli)
+- F (cererea de follow): F-niciuna e ultimul (mediana 78). Regulă: cerere de follow în FIECARE postare. La carusele pe ultimul slide (F-final, varianta de pe Bitcoin 42k, +440), la clipuri la mijloc (F-mijloc, mediana 176 vs 100 F-final). Plus linia de follow din caption, mereu.
+- Q (întrebarea de final): câștigă întrebarea deschisă de opinie sau pronostic, pe care o poți contrazice („Revine sau mai scade?”, „Mai ții Nvidia după asta?”, „Mit sau adevăr?”). A/B/C/D se oprește complet. Pe IG întrebarea rămâne în caption (firstCommentText gol până confirmă Daniel restricția).
+- IG TRIAL_REEL: închis (contul nu are urmăritorii ceruți). Toate clipurile ies ca REEL. Se redeschide doar la peste 1.000 urmăritori IG.
+- Mini-serii Mihai & Ana pe TikTok: oprite. Pe Instagram continuă zilnic la 12:00, episoade de sine stătătoare (fără „continuarea mâine”).
+- Caruselul evergreen de seară (19:00): înlocuit de E1 și de banda desenată Ion & Maria, la 18:00.
+
+## Experimente active (pornite 7 dec, se închid pe 13 dec; notează în log „test: E1/E2/E3” + F/Q)
+- E1 „CÂT COSTĂ DE FAPT” (carusel 6-7 slide-uri, 18:00 Mi/V/D). Un lucru pe care îl vrea toată lumea, costul real total în lei, cu tot ce nu se vede: „Un iPhone de 7.000 lei în rate te costă de fapt…”, „Mașina de 10.000 € te costă de fapt X lei pe lună (asigurare, ITP, rovinietă, benzină, depreciere)”, „Un câine te costă de fapt…”, „Nunta medie în România…”, „Fumatul, un pachet pe zi, în 10 ani…”. Hook: obiectul + cifra totală șocantă pe slide 1. Cifre doar verificate la zi, exemplele marcate „ipotetic”. Titlu căutabil (oamenii caută „cât costă…”). Țintă: mediana > 200 views TT și > 3 distribuiri pe postare. Dacă ia sub 70 după 4 postări, se oprește.
+- E2 „MITURI DESPRE BANI” (carusel 5 slide-uri, 12:00 zilnic pe TT). Slide 1 = afirmație pe care o crede multă lume + „FALS” sau „ADEVĂRAT?” („Chiria e bani aruncați.”, „Bitcoinul e doar pentru hackeri.”, „Ai nevoie de mulți bani ca să investești.”, „Banii la bancă sunt în siguranță, nu pierzi nimic.”). Apoi cifra care îl contrazice, nuanța cinstită, ce faci tu. Întrebare de final de opinie („Tu ce credeai?”). Țintă: > 3 comentarii pe postare și mediana > 150. Comparație cu Mihai & Ana pe același slot (mediana 104).
+- E3 „BITCOIN ÎN 60 DE SECUNDE” (carusel, luni 18:00): unde e Bitcoin față de săptămâna trecută, 3 lucruri care s-au întâmplat, o lecție, întrebare de pronostic. Pentru cei veniți din Bitcoin 42k. TT fără OKX, IG cu OKX și disclaimer. Țintă: > 500 views TT. Dacă trece, devine serie fixă de luni.
+- Continuă H (hook): toate hook-urile după regulile H-forte. Nu mai rotim H-durere/H-forte ca test separat.
 
 ## Reguli de decizie
-- Un experiment se închide după ~7 zile sau ~15 postări; câștigătorul devine regulă, perdantul dispare.
-- Dacă un format stă 2 săptămâni sub media contului, îl înlocuiești cu altul nou (ex. „mituri despre bani”, „reacție la o știre”, „cât costă de fapt”, top 3, POV, comparații de prețuri).
-- Dacă o postare face > 5x media, faci în 48h o continuare sau o variantă pe aceeași temă.
+- Un experiment se închide după 7 zile sau ~15 postări; câștigătorul devine regulă, perdantul dispare. Fii ferm, pe mediană (nu pe medie, un vârf o strică).
+- Dacă un format stă 2 săptămâni sub mediana contului (acum ~185 TT), îl înlocuiești cu altul nou (top 3, POV, reacție la știre, comparații de prețuri, trend/sunet popular).
+- Dacă o postare face > 5x mediana, faci în 24-48h O SINGURĂ continuare cu unghi nou (ex. Bitcoin 42k → lichidări 6 dec, nu încă o postare în aceeași dimineață).
+- Știrea mare are prioritate peste orice slot fix: dacă iese la sub 60 de minute de o postare programată, mută postarea programată cu 1 oră.
+- Ora: dacă un slot are mediana sub 70 timp de 7 zile, îl muți pe următorul vârf Metricool (10, 12, 18).
+
+## Istoric decizii
+- 2026-12-06 (analiza săptămânală): închise F (follow mereu: F-final la carusel, F-mijloc la clip), Q (doar întrebare deschisă de opinie/pronostic, A/B/C/D oprit), IG-trial, mini-seriile Mihai & Ana pe TikTok. Mihai & Ana rămâne doar pe IG, zilnic 12:00. Slotul de seară mutat 19:00 → 18:00. Pornite E1 „Cât costă de fapt”, E2 „Mituri despre bani” (TT 12:00), E3 „Bitcoin în 60 de secunde” (luni 18:00). Fără al 4-lea slot fix; știrile mari rămân nelimitate.
 
 ## Praguri de urmăritori (TikTok + Instagram, separat)
 Salutul echipei (Daniel + Claude): „👊📈 Simplu. Constant. Împreună.”

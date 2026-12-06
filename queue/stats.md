@@ -90,3 +90,15 @@ Concluzii:
 - Bitcoin 42k (postat la 02:20, la ~1 oră de la cădere) a făcut 49.9k views, 122 comentarii, 118 distribuiri și +440 urmăritori: de 250 de ori media. Confirmă: viteză + nume mare + cifră + buclă deschisă („cele 4 căderi și ce a urmat”). Comentariile au venit la întrebarea A/B/C/D despre ce urmează („revine sau mai scade?”), deci întrebarea de pronostic pe un subiect fierbinte merge.
 - A doua postare pe aceeași temă la 5 ore distanță (84k) doar 897: confirmă regula „o singură continuare, la 24-48h, cu unghi nou”. Azi la 19:00: continuarea cu unghi nou (590.000 de lichidați, de ce levierul i-a ruinat).
 - Clipurile zilnice de pe TT au scăzut la ~100 (credit rapid 110, rate ep2 95) față de ~230 înainte. Mihai & Ana pe TT scade de la ep1 la ep2 (104 → 95); pe IG ep2 doar 6 (vs ep1 34).
+
+## Rezumat săptămâna 30 nov - 6 dec 2026 (analiza de duminică)
+Urmăritori: TikTok 23 → 471 (+448; pe zile +1, +4, 0, +3, +440). Instagram: Metricool arată 1 (nefiabil, de verificat cu Daniel).
+22 de postări TT, 65.048 views în total, mediana 185. Comentarii 126, distribuiri 136 (aproape toate pe 2 postări).
+Top 3 TT: Bitcoin ~42k (5 dec 02:20) 49.909 views, 122 comentarii, 118 distribuiri, +440 urmăritori · Buffett (2 dec) 10.868, 11 distribuiri · Bitcoin -84k (5 dec 07:15) 897.
+Top IG (REEL): impozit crypto (Mihai & Ana) 103 · supermarket (om-băț) 40 · rate la telefon ep1 34. Caruselele IG: 0-6.
+Mediană TT pe format (fără cele 2 vârfuri): bandă desenată 466 (n=1) · știre 211 · om-băț 192 · Mihai & Ana 104 · carusel text 31.
+Mediană TT pe oră (fără vârfuri): 06-09 246 · 10-13 100 · 17-23 70. Metricool best time: TT 10, 12, 18; IG 10-12, 18.
+Teste: F-final 104 (dar include +440) / F-mijloc 176 / F-niciuna 78 → follow mereu. Q-deschisă 124 comentarii / Q-ABCD 2 → doar întrebare deschisă. IG TRIAL_REEL imposibil (prag de urmăritori).
+OKX: înscrieri/depuneri din panoul de referral cerute lui Daniel (încă necompletat).
+Decizii: vezi queue/strategy.md, „Istoric decizii” 2026-12-06 (Mihai & Ana scos de pe TT, seara la 18:00, E1 Cât costă de fapt, E2 Mituri despre bani, E3 Bitcoin în 60 de secunde).
+Postările din 6 dec (descoperit de cont, rate ep3, lichidări) nu apar încă în Metricool; intră în citirea de mâine.
