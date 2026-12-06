@@ -69,3 +69,24 @@ Alertă: la postarea IG Bitcoin 42k (5 dec, 02:20) Metricool a primit „Instagr
 Concluzii:
 - TikTok și-a revenit după limitarea din 3 dec: clipul om-băț cu durere (chirie) iar la 237, Biroul de Credit a urcat la 641 (cel mai bun carusel evergreen). Postările de pe TT fără OKX nu mai rămân la 7-8 views.
 - Caruselele cu știri seara (pensii, taxe locale) au 0-2 views pe ambele rețele: știrea „pe hârtie” fără miză personală în primul ecran nu prinde. Azi caruselul pornește de la suma în lei pe care o plătești tu (H-forte).
+
+## Citire 2026-12-06 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-03 | Biroul de Credit | carusel text | - | TT 703 (6 like) | 0 | 0 | TT 0
+2026-12-04 | chirie jumătate din salariu | om-băț | H-durere, F-mijloc, Q-deschisă | TT 282 (5 like) | 0 | 0 | TT +3
+2026-12-04 | rate la telefon ep1 | Mihai & Ana | H-durere, F-final, Q-ABCD | TT 104 · IG 34 (1 comentariu) | 0 | 0/1 | TT +3
+2026-12-04 | pensii +7,3% | carusel text (știre) | F-niciuna, Q-ABCD | TT 46 | 0 | 0 | TT +3
+2026-12-04 | taxe locale +7,3% | carusel știre | F-mijloc | TT 70 | 0 | 0 | TT +3
+2026-12-05 | Bitcoin ~42.000 $, 4 căderi istorice | carusel știre (02:20) | H-forte, F-final | TT 49.909 (533 like) | 118 | 122 | TT +440
+2026-12-05 | Bitcoin -84.000 $ din maxim | carusel știre (07:15) | H-forte, F-mijloc | TT 897 (7 like) | 0 | 2 | TT +440
+2026-12-05 | credit rapid | om-băț | H-forte, F-niciuna, Q-ABCD | TT 110 · IG 6 | 0 | 0 | TT +440
+2026-12-05 | Nvidia -7,8% | carusel știre | H-forte, F-final, Q-deschisă | TT 352 (6 like) | 0 | 0 | TT +440
+2026-12-05 | rate la telefon ep2 (OKX doar IG) | Mihai & Ana | H-durere, F-final, Q-deschisă | TT 95 · IG 6 | 0 | 0 | TT +440
+2026-12-05 | euro 5,35, rata +78 lei | carusel text | H-forte, F-mijloc, Q-deschisă | TT 16 (la ~12h) | 0 | 0 | TT +440
+Urmăritori: TikTok 471 (+440 pe 5 dec, +447 în 7 zile). Instagram: Metricool raportează tot 1 (date nefiabile).
+PRAG: TikTok 471, sub 500. Azi doar clip de bun venit pentru cei +440 (fără sărbătoare de prag până nu trece efectiv de 500).
+
+Concluzii:
+- Bitcoin 42k (postat la 02:20, la ~1 oră de la cădere) a făcut 49.9k views, 122 comentarii, 118 distribuiri și +440 urmăritori: de 250 de ori media. Confirmă: viteză + nume mare + cifră + buclă deschisă („cele 4 căderi și ce a urmat”). Comentariile au venit la întrebarea A/B/C/D despre ce urmează („revine sau mai scade?”), deci întrebarea de pronostic pe un subiect fierbinte merge.
+- A doua postare pe aceeași temă la 5 ore distanță (84k) doar 897: confirmă regula „o singură continuare, la 24-48h, cu unghi nou”. Azi la 19:00: continuarea cu unghi nou (590.000 de lichidați, de ce levierul i-a ruinat).
+- Clipurile zilnice de pe TT au scăzut la ~100 (credit rapid 110, rate ep2 95) față de ~230 înainte. Mihai & Ana pe TT scade de la ep1 la ep2 (104 → 95); pe IG ep2 doar 6 (vs ep1 34).

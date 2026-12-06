@@ -1,0 +1,159 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Mihai renunță la iPhone-ul în 24 de rate. Uite ce face cu cei 250 lei pe lună 😎\nAlternativă la telefon în rate: repari telefonul vechi, iar rata pe care n-o mai iei o muți automat într-un cont separat. Exemplu: 250 lei × 12 luni = 3.000 lei, și peste un an îl iei cash, fără 2 ani legat. Rate la telefon, finalul seriei.\nTu ce-ai fi ales în locul lui Mihai? Scrie A, B, C sau D 👇",
+ "ig_extra": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#rate",
+  "#iphone",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana · Rate la telefon, finalul",
+  "mihai": "think",
+  "ana": "smirk",
+  "big": "6.000 lei în rate? Nu.",
+  "big_size": 88,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "mihai": "point",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "Am decis. Nu iau iPhone-ul în rate."
+    ],
+    [
+     "ana",
+     "Serios?! 😮"
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Îmi repar telefonul vechi: 300 lei."
+    ],
+    [
+     "ana",
+     "Și mai ține un an. *Bravo*."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "point",
+   "big": "Rata: 250 lei → 0 lei",
+   "big_size": 80,
+   "big_color": "#2F9E5B",
+   "big_at": 0.6,
+   "say": [
+    [
+     "mihai",
+     "Iar cei 250 lei îi mut deoparte, automat."
+    ],
+    [
+     "ana",
+     "Adică *3.000 lei* pe an."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Repari, nu înlocuiești",
+    "2. Rata pe care n-o iei:",
+    "*transfer automat*",
+    "3. Cumperi cash, mai târziu"
+   ],
+   "size": 72,
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Și dacă vreau totuși iPhone peste un an?"
+    ],
+    [
+     "ana",
+     "Îl iei *cash*. Fără 2 ani legat."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "cta_okx": true,
+   "mihai": "think",
+   "ana": "phone",
+   "say": [
+    [
+     "ana",
+     "Ce-mi rămâne pun lunar pe *OKX*, sume mici."
+    ],
+    [
+     "mihai",
+     "Și dacă Bitcoin scade iar?"
+    ],
+    [
+     "ana",
+     "Poate scădea. Pun doar bani de care n-am nevoie."
+    ]
+   ],
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 7
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Primul lucru plătit fără rate. 😎"
+    ],
+    [
+     "ana",
+     "Asta e *libertate*."
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "question",
+   "title": "Tu ce-ai fi ales",
+   "title2": "în locul lui Mihai?",
+   "options": [
+    "iPhone în 24 de rate",
+    "repar telefonul vechi",
+    "unul mai ieftin, cash",
+    "strâng și iau cash"
+   ],
+   "footer": "Scrie litera 👇"
+  }
+ ]
+}

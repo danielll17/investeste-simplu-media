@@ -1,0 +1,119 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Salariul intră și în 2 zile ești iar pe descoperit de cont? 😬\nCum scapi de descoperitul de cont: afli de pe extras cât plătești pe minus, tai 200 lei din cheltuieli și îi dai lunar pe minus. Exemplu ipotetic: 2.000 lei minus, 200 lei pe lună, ieși în 10 luni. Apoi păstrezi ritmul și faci din ei fondul de urgență.\nPe ce zi a lunii ajungi pe minus? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#descoperitdecont",
+  "#datorii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "DESCOPERIT DE CONT",
+  "words": [
+   "Salariul intră",
+   "și în 2 zile",
+   "ești iar pe *minus*?"
+  ],
+  "size": 112,
+  "sub": "Uite de ce nu mai ieși de acolo 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Nu e salariul tău.",
+   "title2": "E banul băncii.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Minusul *mănâncă* salariul",
+   "lines": [
+    "Intră 4.500 lei,",
+    "pleacă 2.000 pe minus.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "shrug"
+  },
+  {
+   "type": "counter",
+   "title": "Cât te costă minusul",
+   "sub": "exemplu ipotetic: 2.000 lei, 15% pe an",
+   "calc": "~25 lei / lună",
+   "add": 25,
+   "total_label": "Dobândă",
+   "pose": "wow",
+   "stamp": [
+    "~25 lei / lună",
+    "= 300 lei / an"
+   ]
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Fac asta zilnic, gratis.",
+    "Un *follow* mă ajută",
+    "enorm. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "Capcana *reală*",
+   "lines": [
+    "Nu dobânda e problema,",
+    "ci că trăiești mereu",
+    "cu o lună în urmă."
+   ],
+   "pose": "think"
+  },
+  {
+   "type": "flow",
+   "title": "Ce faci de azi:",
+   "boxes": [
+    "1. Vezi pe extras cât plătești",
+    "2. Tai 200 lei din cheltuieli",
+    "3. Îi dai lunar pe minus"
+   ],
+   "highlight": 2,
+   "d": 7
+  },
+  {
+   "type": "grow",
+   "title": "200 lei pe lună:",
+   "sub": "minusul plătit, lună de lună",
+   "from": 0,
+   "to": 2000,
+   "steps": 10,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Exemplu ipotetic: 2.000 lei minus, 200 lei/lună, fără dobândă.",
+   "d": 6
+  },
+  {
+   "type": "text",
+   "title": "Apoi *păstrezi* ritmul",
+   "lines": [
+    "aceiași 200 lei pe lună",
+    "devin fondul tău",
+    "de urgență."
+   ],
+   "pose": "happy"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Pe ce zi",
+    "a lunii ajungi",
+    "pe *minus*?"
+   ],
+   "size": 100,
+   "sub": "Scrie ziua în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Aproape <span class=\"accent\">600.000 de oameni</span> și-au pierdut pariul pe crypto într-o singură zi.",
+   "sub": "4,3 miliarde $ închise forțat.<br>Slide 4: greșeala lor, ca s-o eviți&nbsp;tu&nbsp;👇"
+  },
+  {
+   "type": "text",
+   "title": "Ce s-a întâmplat",
+   "text": "Vineri, 5 decembrie, Bitcoin a coborât până la <span class=\"accent\">40.782 $</span> (Bitstamp).<br><br>În 24 de ore, 591.214 oameni au fost lichidați: 4,34 miliarde $. Peste 85% pariaseră că prețul&nbsp;urcă.<br><br>La final te întreb ceva 👀"
+  },
+  {
+   "type": "text",
+   "title": "Ce înseamnă „lichidat”",
+   "text": "Au cumpărat cu <span class=\"accent\">bani împrumutați</span> (levier).<br><br>Cu levier 10x, o scădere de 10% le șterge toți banii puși. Platforma închide poziția automat.<br><br>Nu mai aștepți să revină prețul. Banii sunt&nbsp;pierduți."
+  },
+  {
+   "type": "text",
+   "title": "Greșeala lor",
+   "text": "Nu Bitcoin i-a ruinat, ci <span class=\"accent\">împrumutul</span>.<br><br>Cine a cumpărat fără levier are acum o scădere, dar are încă Bitcoinul.<br><br>Cine a cumpărat cu levier 10x are&nbsp;zero."
+  },
+  {
+   "type": "text",
+   "title": "Exemplu pe 1.000 lei",
+   "text": "Bitcoin scade 15% într-o zi:<br><br>Fără levier: îți rămân <span style=\"color:#2F9E5B;font-weight:800\">850 lei</span>.<br>Cu levier 10x: <span style=\"color:#E23B3B;font-weight:800\">0 lei</span>. Lichidat încă de la&nbsp;-10%.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic, fără comisioane.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "1. <span class=\"accent\">Niciodată</span> levier, futures sau „x10”, oricât de sigur pare.<br>2. Doar bani de care n-ai nevoie ani de zile.<br>3. Sume mici, lunar, fără să încerci să ghicești&nbsp;fundul."
+  },
+  {
+   "type": "cta",
+   "title": "Cum fac eu",
+   "text": "Cumpăr lunar sume mici de Bitcoin pe <span class=\"accent\">OKX</span> (licențiat MiCA), fără levier. Cumpărare recurentă, automat.",
+   "cta": "Link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Un lucru mic 🙂",
+   "text": "Fac asta zilnic, gratis, ca să știi mai mult despre bani decât te-a învățat școala.<br><br>Un <span class=\"accent\">follow</span> înseamnă enorm pentru&nbsp;mine."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce faci?",
+   "text": "Când Bitcoin scade 15% într-o zi, tu ce faci?<br><br><span class=\"accent\">Scrie în comentarii 👇</span>"
+  }
+ ]
+}

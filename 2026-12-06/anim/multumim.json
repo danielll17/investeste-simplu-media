@@ -1,0 +1,75 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Peste 400 de oameni noi într-o singură zi. Mulțumim! 🙏\nAți venit după explicația despre căderea Bitcoin. Bine ați venit: aici explicăm banii simplu, un sfat pe zi, fără promisiuni de îmbogățire și fără cifre inventate. Următoarea oprire: 500 de urmăritori.\nCe vrei să explicăm mai departe? Scrie în comentarii 👇",
+ "hashtags": [
+  "#educatiefinanciara",
+  "#bani",
+  "#multumesc"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "MULȚUMIM",
+  "words": [
+   "*+440*",
+   "de oameni noi",
+   "într-o zi! 🙏"
+  ],
+  "size": 124,
+  "sub": "Bine ați venit 👊"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Peste 400 de voi",
+   "title2": "într-o zi. Mulțumim!",
+   "pose": "arms_up",
+   "d": 4.5
+  },
+  {
+   "type": "text",
+   "title": "Ce găsești *aici*",
+   "lines": [
+    "Un sfat de bani pe zi,",
+    "simplu și cinstit,",
+    "fără promisiuni."
+   ],
+   "pose": "happy",
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "URMĂTOAREA OPRIRE",
+   "words": [
+    "*500*",
+    "Nivelul 1:",
+    "Prima monedă 🪙"
+   ],
+   "size": 110,
+   "d": 3.8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "👊📈",
+   "words": [
+    "Simplu.",
+    "Constant.",
+    "*Împreună.*"
+   ],
+   "size": 120,
+   "d": 3.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ce vrei să",
+    "explicăm",
+    "mai *departe*?"
+   ],
+   "size": 104,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}
