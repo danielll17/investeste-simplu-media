@@ -82,7 +82,7 @@ Politica TikTok de conținut sponsorizat (Branded Content Policy) interzice glob
 - Concluzia: tot publicul (471 pe TikTok) e acolo unde OKX nu are voie să apară, iar pe Instagram, unde OKX are voie, nu e nimeni. Pâlnia spre OKX nu poate merge până nu crește Instagramul. De acum, CREȘTEREA INSTAGRAMULUI e prioritatea pentru conversii.
 - REGULĂ IG 1: pe Instagram NU mai publicăm carusele foto (fac 0-6 views; Bitcoin 42k, cu 49.9k pe TikTok, a făcut 0 pe IG). Orice carusel (știre, mituri, cât costă de fapt, Ion & Maria) iese pe IG ca REEL: slide-urile transformate în video cu tools/reel/make_reel.py (cd tools && python3 reel/make_reel.py <folder_ig_cu_slide_N.png> <out.mp4>), tip REEL, cu OKX + disclaimer ca înainte. Știrile mari ies pe IG la fel de repede ca pe TikTok.
 - REGULĂ IG 2: postările IG au primul rând din caption = hook-ul, iar la final „Follow @investeste.simplu pentru un sfat de bani pe zi”. Fără firstCommentText până confirmă Daniel că restricția de activitate a dispărut.
-- PUNTE TIKTOK → INSTAGRAM (fără OKX pe TikTok): Daniel leagă contul de Instagram în profilul TikTok (Editează profilul → Instagram). Pe TikTok NU scriem nimic despre OKX și NU trimitem explicit oamenii pe Instagram în postări; doar profilul are butonul IG.
+- PUNTE TIKTOK → INSTAGRAM (fără OKX pe TikTok): contul TikTok NU are opțiunea de a lega Instagram în profil (verificat de Daniel, 6 dec). Puntea e textul din bio-ul TikTok: „📸 IG: @investeste.simplu” (fără OKX). Pe TikTok NU scriem nimic despre OKX și NU trimitem explicit oamenii pe Instagram în postări; doar bio-ul.
 - Bio TikTok: fără OKX (regula TikTok curat rămâne). Link în bio pe TikTok apare oricum abia de la 1.000 de urmăritori, și nici atunci nu punem OKX direct.
 - Măsurare: în fiecare duminică, înscrieri/depuneri OKX de la Daniel + urmăritori IG reali (de la Daniel, nu din Metricool). Țintă pe 13 dec: IG peste 50 urmăritori reali și reel-urile IG cu mediana peste 50 views.
 
@@ -128,7 +128,7 @@ Politica TikTok de conținut sponsorizat (Branded Content Policy) interzice glob
 
 ## Istoric decizii
 - 2026-12-06 (analiza săptămânală): închise F (follow mereu: F-final la carusel, F-mijloc la clip), Q (doar întrebare deschisă de opinie/pronostic, A/B/C/D oprit), IG-trial, mini-seriile Mihai & Ana pe TikTok. Mihai & Ana rămâne doar pe IG, zilnic 12:00. Slotul de seară mutat 19:00 → 18:00. Pornite E1 „Cât costă de fapt”, E2 „Mituri despre bani” (TT 12:00), E3 „Bitcoin în 60 de secunde” (luni 18:00). Fără al 4-lea slot fix; știrile mari rămân nelimitate.
-- 2026-12-06 seara (după răspunsul lui Daniel: 0 conversii OKX, IG 1 urmăritor, OKX deja în bio): prioritate pe creșterea Instagramului; pe IG caruselele ies doar ca REEL (make_reel.py); Daniel leagă IG în profilul TikTok; OKX pe TikTok rămâne zero.
+- 2026-12-06 seara (după răspunsul lui Daniel: 0 conversii OKX, IG 1 urmăritor, OKX deja în bio): prioritate pe creșterea Instagramului; pe IG caruselele ies doar ca REEL (make_reel.py); Instagram scris în bio-ul TikTok (opțiunea de legare nu există pe cont); OKX pe TikTok rămâne zero.
 
 ## Praguri de urmăritori (TikTok + Instagram, separat)
 Salutul echipei (Daniel + Claude): „👊📈 Simplu. Constant. Împreună.”
