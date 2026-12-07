@@ -102,3 +102,21 @@ Teste: F-final 104 (dar include +440) / F-mijloc 176 / F-niciuna 78 → follow m
 OKX (de la Daniel, 6 dec): 0 înscrieri din postări până acum. Instagram: 1 urmăritor real (confirmat). Link OKX evidențiat în bio.
 Decizii: vezi queue/strategy.md, „Istoric decizii” 2026-12-06 (Mihai & Ana scos de pe TT, seara la 18:00, E1 Cât costă de fapt, E2 Mituri despre bani, E3 Bitcoin în 60 de secunde).
 Postările din 6 dec (descoperit de cont, rate ep3, lichidări) nu apar încă în Metricool; intră în citirea de mâine.
+
+## Citire 2026-12-07 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-03 | Biroul de Credit | carusel text | - | TT 751 (6 like) | 0 | 0 | TT 0
+2026-12-05 | Bitcoin ~42.000 $, 4 căderi istorice | carusel știre (02:20) | H-forte, F-final | TT 59.880 (634 like) | 138 | 149 | TT +440
+2026-12-05 | Bitcoin -84.000 $ din maxim | carusel știre | H-forte, F-mijloc | TT 932 | 0 | 3 | TT +440
+2026-12-05 | Nvidia -7,8% | carusel știre | H-forte, F-final, Q-deschisă | TT 366 | 0 | 0 | TT +440
+2026-12-05 | euro 5,35 | carusel text | H-forte, F-mijloc, Q-deschisă | TT 30 | 0 | 0 | TT +440
+2026-12-06 | descoperit de cont | om-băț | H-durere, F-mijloc, Q-deschisă | TT 242 (2 like) · IG 4 | 0 | 0 | TT +106
+2026-12-06 | minare Bitcoin (11:40) | carusel text | hook întrebare, F-niciuna, Q-deschisă | TT 118 | 1 | 0 | TT +106
+2026-12-06 | rate la telefon ep3 (14:00) | Mihai & Ana | H-durere, F-niciuna, Q-ABCD | TT 284 (4 like) · IG 23 | 0 | 0 | TT +106
+2026-12-06 | lichidări 591.214 (18:00) | carusel text | H-forte, F-final, Q-deschisă | TT 121 (la ~12h) | 0 | 0 | TT +106
+Urmăritori: TikTok 577 (+106 pe 6 dec, 471 → 577). Instagram: date Metricool nefiabile (1).
+PRAG: TikTok a trecut de 500 = Nivelul 1 „Prima monedă” (sărbătorit pe 7 dec: clip prag_500 la 15:00, doar TT). Următorul: 1.000 „Pușculița”.
+
+Concluzii:
+- Bitcoin 42k încă aduce oameni: 49,9k → 59,9k views și +106 urmăritori într-o zi fără vreo postare nouă mare. Un vârf viral lucrează 2-3 zile; continuarea de luni (E3 „Bitcoin în 60 de secunde”) îl folosește.
+- Ieri cel mai bun a fost finalul Mihai & Ana pe TT (284), apoi om-băț descoperit (242). Continuarea „lichidări” la 18:00 doar 121, minare 118: a doua și a treia postare Bitcoin în aceeași zi după vârf nu mai prind. Pe IG reel-urile scad (23, 4), contul IG rămâne blocat sub 50 views.

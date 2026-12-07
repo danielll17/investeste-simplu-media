@@ -1,0 +1,85 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Am trecut de 500 de urmăritori. Mulțumim! 🙏\nAcum o săptămână eram 23. Aici explicăm banii simplu, un sfat pe zi, fără promisiuni de îmbogățire și fără cifre inventate. Primul nivel: Prima monedă 🪙. Următoarea oprire: 1.000.\nCe vrei să explicăm mai departe? Scrie în comentarii 👇",
+ "hashtags": [
+  "#educatiefinanciara",
+  "#bani",
+  "#multumesc"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "PRIMA MONEDĂ 🪙",
+  "words": [
+   "Am trecut",
+   "de *500*",
+   "de oameni! 🙏"
+  ],
+  "size": 124,
+  "sub": "Mulțumim 👊"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Acum 7 zile: 23.",
+   "title2": "Azi: 577. Mulțumim!",
+   "pose": "arms_up",
+   "d": 4.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "NIVELUL 1 ATINS",
+   "words": [
+    "*500*",
+    "Prima monedă 🪙"
+   ],
+   "size": 120,
+   "d": 3.5
+  },
+  {
+   "type": "text",
+   "title": "Ce găsești *aici*",
+   "lines": [
+    "Un sfat de bani pe zi,",
+    "simplu și cinstit,",
+    "fără promisiuni."
+   ],
+   "pose": "happy",
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "URMĂTOAREA OPRIRE",
+   "words": [
+    "*1.000*",
+    "Nivelul 2:",
+    "Pușculița 🐷"
+   ],
+   "size": 110,
+   "d": 3.8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "👊📈",
+   "words": [
+    "Simplu.",
+    "Constant.",
+    "*Împreună.*"
+   ],
+   "size": 120,
+   "d": 3.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ce vrei să",
+    "explicăm",
+    "mai *departe*?"
+   ],
+   "size": 104,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}
