@@ -1,0 +1,164 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Prietenul îți cere 2.000 lei „până la salariu”. Îi dai? 🤔\nCum împrumuți bani unui prieten fără să-i pierzi: dai doar suma pe care ți-ai permite s-o pierzi, scrii pe WhatsApp suma și data, și nu te împrumuți tu ca să-l ajuți pe el. Așa nu pierzi nici banii, nici prietenul.\nTu ai mai împrumuta bani unui prieten? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#bani",
+  "#prieteni",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "think",
+  "ana": "smirk",
+  "big": "Mi-a cerut 2.000 lei. Îi dau?",
+  "big_size": 84,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "Andrei îmi cere 2.000 lei. Până la salariu."
+    ],
+    [
+     "ana",
+     "Și cei 500 de anul trecut? 🤨"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Mi-i dă... cândva."
+    ],
+    [
+     "ana",
+     "Atunci nu e împrumut. E *cadou*."
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "say": [
+    [
+     "ana",
+     "Dai doar suma pe care ai putea s-o pierzi."
+    ],
+    [
+     "mihai",
+     "Și dacă nu mi-i mai dă?"
+    ],
+    [
+     "ana",
+     "Nu pierzi și banii, și *prietenul*."
+    ]
+   ],
+   "d": 7
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* ne ajută",
+    "enorm. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Dai doar cât poți pierde",
+    "2. Scrii pe WhatsApp",
+    "*suma și data*",
+    "3. Nu te împrumuți tu",
+    "ca să-l ajuți"
+   ],
+   "size": 70,
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Îi dau 500. Și-i scriu data pe WhatsApp."
+    ],
+    [
+     "ana",
+     "Iar 1.500 rămân *deoparte*."
+    ]
+   ],
+   "big": "2.000 → 500 lei",
+   "big_size": 80,
+   "big_color": "#2F9E5B",
+   "big_at": 0.6,
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Și dacă se supără?"
+    ],
+    [
+     "ana",
+     "Un prieten adevărat *înțelege*."
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Prietenul rămâne, banii la fel. 😎"
+    ],
+    [
+     "ana",
+     "Asta e *înțelept*."
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu ai mai",
+    "împrumuta bani",
+    "unui *prieten*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

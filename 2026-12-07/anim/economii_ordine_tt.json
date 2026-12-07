@@ -1,0 +1,107 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Economisești din ce rămâne la final de lună? De aia ai 0 lei. 😬\nCum să economisești bani din salariu: inversezi ordinea. A doua zi după salariu, un transfer automat de 10% într-un cont separat, fără card. Cheltuiești doar ce rămâne. Exemplu ipotetic: 10% din 4.500 lei = 450 lei pe lună, 5.400 lei într-un an.\nTu economisești la început de lună sau la final? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#economii",
+  "#bani",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "ECONOMII",
+  "words": [
+   "Economisești",
+   "din ce rămâne?",
+   "De aia ai *0 lei*."
+  ],
+  "size": 112,
+  "sub": "Uite ce fac cei care chiar strâng 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Pe 25 ai 0 lei.",
+   "title2": "Și luna viitoare.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Ordinea e *greșită*",
+   "lines": [
+    "Salariu, cheltuieli,",
+    "apoi ce rămâne. Nu rămâne.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "shrug"
+  },
+  {
+   "type": "flow",
+   "title": "Ordinea *corectă*:",
+   "boxes": [
+    "Salariul intră",
+    "10% pleacă automat",
+    "Cheltuiești restul"
+   ],
+   "highlight": 1,
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Îți e util?",
+    "Un *follow* mă ajută",
+    "să fac mai multe. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "flow",
+   "title": "Ce faci de azi:",
+   "boxes": [
+    "1. Cont separat, fără card",
+    "2. Transfer automat",
+    "3. Începi cu 10%, chiar 5%"
+   ],
+   "highlight": 1,
+   "d": 7
+  },
+  {
+   "type": "grow",
+   "title": "450 lei pe lună:",
+   "sub": "10% din 4.500 lei, neatinși",
+   "from": 0,
+   "to": 5400,
+   "steps": 12,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Exemplu ipotetic, fără dobândă.",
+   "d": 6
+  },
+  {
+   "type": "text",
+   "title": "Întâi *fondul*",
+   "lines": [
+    "de urgență: 3-6 luni",
+    "de cheltuieli. Abia apoi",
+    "pui banii la treabă."
+   ],
+   "pose": "happy"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu economisești",
+    "la început de lună",
+    "sau la *final*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

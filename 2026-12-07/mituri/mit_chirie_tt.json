@@ -1,0 +1,31 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Chiria e <span class=\"accent\">bani aruncați</span>.”",
+   "sub": "MIT SAU ADEVĂR?<br>Slide 2: cât arunci de fapt pe un&nbsp;credit 👇"
+  },
+  {
+   "type": "text",
+   "title": "Cifrele",
+   "text": "Apartament de 500.000 lei, avans 15%, credit de 425.000 lei pe 30 de ani, dobândă 6%/an.<br><br>Rata: ~2.548 lei/lună. În primul an, <span class=\"accent\">~2.113 lei</span> din ea sunt doar dobândă. Doar ~435 lei plătesc din&nbsp;apartament.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic, fără asigurări și comisioane.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "Și creditul are „bani aruncați”: dobânda (~492.000 lei în 30 de ani, mai mult decât apartamentul), asigurări, reparații, impozit.<br><br>Dar după 30 de ani casa e a ta. <span class=\"accent\">Chiria nu e greșeala.</span> Greșeala e să nu pui nimic&nbsp;deoparte."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "1. Compari chiria cu <span class=\"accent\">dobânda + costurile</span>, nu cu toată rata.<br>2. Dacă stai cu chirie, pui lunar deoparte diferența.<br>3. Cumperi când rata e sub 40% din venitul net și ai fond de&nbsp;urgență."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce credeai?",
+   "text": "Chiria e bani aruncați: <span class=\"accent\">mit sau adevăr?</span><br><br>Scrie MIT sau ADEVĂR și de ce 👇<br><br>Dacă ți-a fost util, un follow mă ajută enorm. În fiecare zi, un mit despre&nbsp;bani 🙂"
+  }
+ ]
+}

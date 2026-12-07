@@ -1,7 +1,9 @@
 import subprocess, sys
 src, out = sys.argv[1], sys.argv[2]
 dur=float(sys.argv[3]) if len(sys.argv)>3 else 4.5
-d=[3]+[dur]*7; X=0.4
+import glob
+N=len(glob.glob(f'{src}/slide_*.png'))
+d=[3]+[dur]*(N-1); X=0.4
 inp=[]
 for i,dd in enumerate(d): inp+=['-loop','1','-t',str(dd),'-i',f'{src}/slide_{i+1}.png']
 total=sum(d)-X*(len(d)-1)
