@@ -1,0 +1,141 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Banca îți ia 360 lei pe an și tu nici nu știi. 😬\nComisioane bancare ascunse: administrare cont, card, alerte SMS, retrageri de la alt ATM. Exemplu ipotetic: 30 lei pe lună = 360 lei pe an. Le găsești pe extras, ceri un pachet fără comisioane sau muți salariul la o bancă care nu le are.\nTu cât plătești pe lună la bancă? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#comisioanebancare",
+  "#bani",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "BANCA TA",
+  "words": [
+   "Banca îți ia",
+   "*360 lei* pe an.",
+   "Și nici nu știi."
+  ],
+  "size": 112,
+  "sub": "Uite unde se ascund 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "30 lei pe lună.",
+   "title2": "Pentru un cont aproape gol.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "counter",
+   "title": "Pe extras, lunar:",
+   "sub": "exemplu ipotetic",
+   "calc": "30 lei / lună",
+   "add": 30,
+   "total_label": "Comisioane",
+   "prop": "subs",
+   "items": [
+    [
+     "Cont",
+     "15"
+    ],
+    [
+     "Card",
+     "5"
+    ],
+    [
+     "SMS",
+     "3"
+    ],
+    [
+     "ATM",
+     "7"
+    ]
+   ],
+   "pose": "shrug",
+   "d": 6
+  },
+  {
+   "type": "text",
+   "title": "Nu pare *mult*",
+   "lines": [
+    "Dar e 360 lei pe an.",
+    "3.600 lei în 10 ani.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "wow"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Îți e util?",
+    "Un *follow* mă ajută",
+    "să fac mai multe. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "flow",
+   "title": "Ce faci de azi:",
+   "boxes": [
+    "1. Cauți „comision” pe extras",
+    "2. Ceri pachet fără comision",
+    "3. Nu vor? Muți salariul"
+   ],
+   "highlight": 1,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Și *ATM-ul*",
+   "lines": [
+    "Scoți bani doar de la",
+    "bancomatul băncii tale.",
+    "Sau plătești cu cardul."
+   ],
+   "pose": "idea"
+  },
+  {
+   "type": "grow",
+   "title": "30 lei pe lună, salvați:",
+   "sub": "în loc să plece la bancă",
+   "from": 0,
+   "to": 360,
+   "steps": 12,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Exemplu ipotetic.",
+   "d": 5.5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Întâi fondul de urgență.",
+    "Apoi pun lunar sume mici",
+    "în Bitcoin pe *OKX*, licențiat MiCA."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu cât plătești",
+    "pe lună",
+    "la *bancă*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

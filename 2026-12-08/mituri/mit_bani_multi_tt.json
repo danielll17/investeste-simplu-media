@@ -1,0 +1,31 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Ca să investești îți trebuie <span class=\"accent\">mulți bani</span>.”",
+   "sub": "MIT SAU ADEVĂR?<br>Slide 2: cu cât începi de&nbsp;fapt 👇"
+  },
+  {
+   "type": "text",
+   "title": "Cifrele",
+   "text": "100 lei pe lună, 20 de ani. Pui din buzunar 24.000 lei.<br><br>La un randament de 7%/an, ar ajunge la <span class=\"accent\">~52.000 lei</span>. Mai mult de jumătate vine din câștigul pe câștig.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic, randament de 7%/an nu e garantat, fără taxe și&nbsp;comisioane.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "Cu 100 lei pe lună nu te îmbogățești. Dar nu suma de start contează, ci <span class=\"accent\">timpul și ritmul</span>.<br><br>Și sunt ani pe minus. Investești doar bani de care nu ai nevoie, după ce ai fond de urgență și n-ai datorii&nbsp;scumpe."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "1. Întâi fondul de urgență.<br>2. Alegi o sumă pe care <span class=\"accent\">n-o simți</span>: între 50 și 100&nbsp;lei.<br>3. O pui automat, în fiecare lună, în ceva diversificat, nu într-o singură&nbsp;acțiune."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce credeai?",
+   "text": "Ca să investești îți trebuie mulți bani: <span class=\"accent\">mit sau adevăr?</span><br><br>Scrie MIT sau ADEVĂR și de ce 👇<br><br>Dacă ți-a fost util, un follow mă ajută enorm. În fiecare zi, un mit despre&nbsp;bani 🙂"
+  }
+ ]
+}

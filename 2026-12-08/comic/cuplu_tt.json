@@ -1,0 +1,194 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria · Bani împreună sau separat",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Ea câștigă 4.000, el 6.000. <span class=\"accent\">Cine plătește facturile?</span>",
+   "narr": "Ion și Maria s-au certat exact pe asta. Uite ce au găsit.",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "hips"
+   ]
+  },
+  {
+   "narr": "Seara, la bucătărie. La final te întreb ceva 👀",
+   "say": [
+    [
+     "r",
+     "Pe jumătate, ca să fie corect."
+    ],
+    [
+     "l",
+     "Dar ție îți rămân 1.500 lei, mie 3.500..."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "shrug"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Exemplu ipotetic, venituri nete",
+    "v": "10.000 lei",
+    "rows": [
+     [
+      "Ion",
+      "6.000 lei",
+      ""
+     ],
+     [
+      "Maria",
+      "4.000 lei",
+      ""
+     ],
+     [
+      "Cheltuieli comune",
+      "5.000 lei",
+      ""
+     ]
+    ]
+   },
+   "say": [
+    [
+     "r",
+     "Pe jumătate, eu nu mai pot pune nimic deoparte."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "worried",
+    "down"
+   ]
+  },
+  {
+   "say": [
+    [
+     "r",
+     "Și dacă punem tot la comun?"
+    ],
+    [
+     "l",
+     "Atunci mă simt vinovat la fiecare cafea. 😅"
+    ]
+   ],
+   "mihai": [
+    "smirk",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "title": "Soluția: <span class=\"accent\">3 conturi</span>",
+   "narr": "Ce au ales până la urmă:",
+   "opts": "<span class=\"accent\">1.</span> Cont comun: fiecare pune proporțional cu venitul.<br><span class=\"accent\">2.</span> Economii comune, automat.<br><span class=\"accent\">3.</span> Restul e al fiecăruia, fără socoteli.",
+   "mihai": [
+    "happy",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Proporțional: 60% / 40%",
+    "v": "5.000 lei",
+    "rows": [
+     [
+      "Ion pune",
+      "3.000 lei",
+      ""
+     ],
+     [
+      "Maria pune",
+      "2.000 lei",
+      ""
+     ],
+     [
+      "Economii comune",
+      "1.000 lei",
+      ""
+     ]
+    ]
+   },
+   "say": [
+    [
+     "l",
+     "Economiile: 10% din venit, fiecare."
+    ]
+   ],
+   "mihai": [
+    "happy",
+    "point"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  },
+  {
+   "say": [
+    [
+     "r",
+     "Îmi rămân 1.600 lei ai mei și nu mă cert cu nimeni."
+    ],
+    [
+     "l",
+     "Iar fondul nostru crește cu 1.000 lei pe lună."
+    ]
+   ],
+   "mihai": [
+    "excited",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "hips"
+   ]
+  },
+  {
+   "title": "Ce faceți azi: <span class=\"accent\">15 minute despre bani.</span>",
+   "narr": "Scrieți veniturile, cheltuielile comune și cât pune fiecare. Fără reproșuri.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "down"
+   ]
+  },
+  {
+   "title": "Voi aveți banii <span class=\"accent\">împreună sau separat?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ]
+}

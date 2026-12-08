@@ -120,3 +120,23 @@ PRAG: TikTok a trecut de 500 = Nivelul 1 „Prima monedă” (sărbătorit pe 7 
 Concluzii:
 - Bitcoin 42k încă aduce oameni: 49,9k → 59,9k views și +106 urmăritori într-o zi fără vreo postare nouă mare. Un vârf viral lucrează 2-3 zile; continuarea de luni (E3 „Bitcoin în 60 de secunde”) îl folosește.
 - Ieri cel mai bun a fost finalul Mihai & Ana pe TT (284), apoi om-băț descoperit (242). Continuarea „lichidări” la 18:00 doar 121, minare 118: a doua și a treia postare Bitcoin în aceeași zi după vârf nu mai prind. Pe IG reel-urile scad (23, 4), contul IG rămâne blocat sub 50 views.
+
+## Citire 2026-12-08 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-06 | descoperit de cont | om-băț | H-durere, F-mijloc, Q-deschisă | TT 292 (3 like) · IG 4 | 0 | 0 | TT +106
+2026-12-06 | minare Bitcoin | carusel text | F-niciuna, Q-deschisă | TT 219 | 3 | 0 | TT +106
+2026-12-06 | rate la telefon ep3 | Mihai & Ana | F-niciuna, Q-ABCD | TT 300 (4 like) · IG 23 | 0 | 0 | TT +106
+2026-12-06 | lichidări 591.214 | carusel text | H-forte, F-final, Q-deschisă | TT 222 (5 like) | 0 | 0 | TT +106
+2026-12-07 | economisești din ce rămâne | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 250 · IG 16 | 0 | 0 | TT +59
+2026-12-07 | mit: chiria e bani aruncați | carusel E2 | E2, F-final, Q-deschisă | TT 379 (2 like) | 0 | 0 | TT +59
+2026-12-07 | împrumut unui prieten | Mihai & Ana (doar IG, fără OKX) | F-mijloc, Q-deschisă | IG 58 | 0 | 0 | TT +59
+2026-12-07 | Tezaur 7,5% | carusel știre | H-forte, F-final, Q-deschisă | TT 204 · IG 2 | 0 | 0 | TT +59
+2026-12-07 | prag 500 | om-băț (doar TT) | Q-deschisă | TT 255 (4 like) | 0 | 0 | TT +59
+2026-12-07 | Bitcoin în 60 de secunde | carusel E3 | E3, F-final, Q-deschisă | TT 151 (la ~12h) · IG 2 | 1 | 0 | TT +59
+2026-12-07 | Tesla -150 mld $ | carusel știre | H-forte, F-final, Q-deschisă | TT 175 (la ~12h) · IG 2 | 1 | 0 | TT +59
+Urmăritori: TikTok 636 (+59 pe 7 dec; 577 → 636). Instagram: Metricool tot nefiabil.
+
+Concluzii:
+- Primul mit (E2, chiria) e cea mai bună postare de ieri pe TT: 379, peste mediana contului (~185) și peste Mihai & Ana pe același slot (104). Azi al doilea mit, la 12:00.
+- Pe IG, reel-ul fără OKX (Mihai & Ana, împrumut) a făcut 58; toate cele 4 reel-uri IG cu OKX de ieri au 2-16. Posibil ca Instagram să limiteze postările cu colaborare/link financiar la un cont mic. Azi test: Mihai & Ana pe IG fără OKX, om-băț și Ion & Maria cu OKX; dacă diferența se păstrează 3 zile, OKX pe IG doar în 1 postare pe zi.
+- Comentariile au rămas 0 la toate postările din 6-7 dec, inclusiv la întrebările deschise: întrebarea de opinie singură nu ajunge fără subiect fierbinte.

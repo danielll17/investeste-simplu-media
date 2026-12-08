@@ -1,0 +1,160 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "„Coletul tău e blocat. Plătește 2,99 lei taxă.” Mihai aproape a dat click. 😬\nSMS fals de la curier: e o țeapă prin care ți se fură datele cardului. Nu dai click pe link, verifici coletul doar în aplicația oficială a curierului, iar dacă ai introdus cardul, suni imediat la bancă la numărul de pe spatele cardului și îl blochezi.\nȚie ți-a venit vreodată un SMS de-ăsta? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#frauda",
+  "#sms",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "phone",
+  "ana": "wow",
+  "big": "„Plătește 2,99 lei pentru colet.”",
+  "big_size": 56,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Mi-a venit SMS: coletul e blocat, 2,99 lei taxă."
+    ],
+    [
+     "ana",
+     "Ce colet? N-ai comandat nimic. 🤨"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Sunt doar 2,99 lei..."
+    ],
+    [
+     "ana",
+     "Nu vor 2,99 lei. Vor *cardul* tău."
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "point",
+   "say": [
+    [
+     "ana",
+     "Bagi datele cardului și îți golesc contul."
+    ],
+    [
+     "mihai",
+     "Pe bune? Arată exact ca la curier!"
+    ],
+    [
+     "ana",
+     "Exact de-aia *merge*."
+    ]
+   ],
+   "d": 7
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* ne ajută",
+    "enorm. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Nu dai click pe link",
+    "2. Verifici coletul doar",
+    "în *aplicația curierului*",
+    "3. Ai băgat cardul?",
+    "Suni la bancă imediat"
+   ],
+   "size": 70,
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "L-am șters. Și i-am zis și lui mama."
+    ],
+    [
+     "ana",
+     "Asta da *protecție*."
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Și dacă dădeam click?"
+    ],
+    [
+     "ana",
+     "Suni la numărul de pe spatele cardului și îl *blochezi*."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "2,99 lei era să mă coste tot salariul. 😅"
+    ],
+    [
+     "ana",
+     "Trimite-le și alor tăi."
+    ]
+   ],
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ție ți-a venit",
+    "vreodată un",
+    "*SMS de-ăsta*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}
