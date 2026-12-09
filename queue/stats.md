@@ -140,3 +140,23 @@ Concluzii:
 - Primul mit (E2, chiria) e cea mai bună postare de ieri pe TT: 379, peste mediana contului (~185) și peste Mihai & Ana pe același slot (104). Azi al doilea mit, la 12:00.
 - Pe IG, reel-ul fără OKX (Mihai & Ana, împrumut) a făcut 58; toate cele 4 reel-uri IG cu OKX de ieri au 2-16. Posibil ca Instagram să limiteze postările cu colaborare/link financiar la un cont mic. Azi test: Mihai & Ana pe IG fără OKX, om-băț și Ion & Maria cu OKX; dacă diferența se păstrează 3 zile, OKX pe IG doar în 1 postare pe zi.
 - Comentariile au rămas 0 la toate postările din 6-7 dec, inclusiv la întrebările deschise: întrebarea de opinie singură nu ajunge fără subiect fierbinte.
+
+## Citire 2026-12-09 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-07 | mit: chiria e bani aruncați | carusel E2 | E2, F-final, Q-deschisă | TT 533 (3 like) | 0 | 0 | TT +59
+2026-12-07 | economisești din ce rămâne | om-băț | H-forte, F-mijloc, Q-deschisă | TT 252 · IG 16 | 0 | 0 | TT +59
+2026-12-07 | Bitcoin în 60 de secunde | carusel E3 | E3, F-final, Q-deschisă | TT 424 · IG 3 | 1 | 0 | TT +59
+2026-12-07 | Tesla -150 mld $ | carusel știre | H-forte, F-final, Q-deschisă | TT 337 · IG 3 | 1 | 0 | TT +59
+2026-12-07 | prag 500 | om-băț (doar TT) | Q-deschisă | TT 389 | 0 | 0 | TT +59
+2026-12-07 | Tezaur 7,5% | carusel știre | H-forte, F-final | TT 271 · IG 3 | 0 | 0 | TT +59
+2026-12-07 | împrumut unui prieten | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 60 | 0 | 0 | -
+2026-12-08 | comisioane bancare 360 lei | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 61 (1 like) · IG 2 | 0 | 0 | TT +12
+2026-12-08 | mit: îți trebuie mulți bani | carusel E2 | E2, F-final, Q-deschisă | TT 31 (1 like) | 0 | 0 | TT +12
+2026-12-08 | SMS fals de la curier | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 97 (2 like) | 0 | 0 | -
+2026-12-08 | Ion & Maria, bani în cuplu | bandă desenată (OKX doar IG) | F-final, Q-deschisă | TT 258 (2 like) · IG 7 | 0 | 0 | TT +12
+Urmăritori: TikTok 648 (+12 pe 8 dec; 636 → 648). Instagram: Metricool tot nefiabil.
+
+Concluzii:
+- Pe IG, a doua zi la rând: reel-urile fără OKX fac 60 și 97 views, toate cele cu OKX 2-16 (comisioane 2, Ion & Maria 7). Azi OKX pe IG doar în clipul de la 08:00 (plicuri); Mihai & Ana și E1 fără OKX. Dacă și azi se păstrează, de mâine OKX pe IG doar 1 postare pe zi, iar duminică de discutat dacă OKX trebuie mutat doar în story-uri / postarea săptămânală dedicată.
+- Pe TT, ziua de 8 dec a fost cea mai slabă de la începutul lui decembrie (+12): comisioane 61 și mitul 2 doar 31 (primul mit 533). Formatul E2 are acum 533 și 31: prea devreme pentru verdict, dar hook-ul cu citat abstract („mulți bani”) pare mai slab decât cel care atinge o cheltuială concretă (chiria). Azi mitul e despre banii din cont + inflație, cu cifră.
+- Banda desenată Ion & Maria rămâne cel mai stabil format pe TT (470 pe 2 dec, 258 ieri la ~14h).

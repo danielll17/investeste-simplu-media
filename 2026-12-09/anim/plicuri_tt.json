@@ -1,0 +1,138 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Pe 15 ai cheltuit deja banii de mâncare pe toată luna? 😬\nMetoda plicurilor pentru buget: împarți salariul pe 4 categorii (facturi, mâncare, ieșiri, economii) în sub-conturi din aplicația băncii, pui economiile primele, iar când un plic e gol, te oprești. Exemplu ipotetic: 400 lei pe lună = 4.800 lei pe an.\nTu ai banii pe categorii sau totul într-un singur cont? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#buget",
+  "#metodaplicurilor",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "SALARIUL TĂU",
+  "words": [
+   "Pe 15 ai cheltuit",
+   "*banii de mâncare*",
+   "pe toată luna."
+  ],
+  "size": 104,
+  "sub": "Și mai sunt 15 zile 😬"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Pe 1: 4.500 lei.",
+   "title2": "Pe 15: doar 600.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Nu e doar *salariul*",
+   "lines": [
+    "Totul e într-un cont.",
+    "Nu vezi ce s-a dus.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "think"
+  },
+  {
+   "type": "flow",
+   "title": "Metoda plicurilor:",
+   "boxes": [
+    "Salariu: 4.500 lei",
+    "4 plicuri separate",
+    "Plic gol = stop"
+   ],
+   "highlight": 2,
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Îți e util?",
+    "Un *follow* mă ajută",
+    "să fac mai multe. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "counter",
+   "title": "Pe 1, împarți așa:",
+   "sub": "exemplu ipotetic",
+   "calc": "4.500 lei",
+   "add": 4500,
+   "total_label": "Salariu",
+   "prop": "subs",
+   "items": [
+    [
+     "Facturi",
+     "2100"
+    ],
+    [
+     "Mâncare",
+     "1200"
+    ],
+    [
+     "Ieșiri",
+     "800"
+    ],
+    [
+     "Economii",
+     "400"
+    ]
+   ],
+   "pose": "point",
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Faci 4 *sub-conturi*",
+    "în aplicația băncii",
+    "2. Pe 1, muți banii în ele",
+    "3. Plicul e gol? Gata,",
+    "până luna viitoare"
+   ],
+   "size": 70,
+   "d": 6.5
+  },
+  {
+   "type": "text",
+   "title": "Economiile *primele*",
+   "lines": [
+    "Nu din ce rămâne.",
+    "Le muți pe 1.",
+    "Și nu le atingi."
+   ],
+   "pose": "idea"
+  },
+  {
+   "type": "grow",
+   "title": "Plicul de economii:",
+   "sub": "400 lei pe lună",
+   "from": 0,
+   "to": 4800,
+   "steps": 12,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Exemplu ipotetic.",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu ai banii",
+    "pe categorii sau",
+    "*într-un singur cont?*"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

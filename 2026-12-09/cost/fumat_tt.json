@@ -1,0 +1,41 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Un pachet pe zi te costă <span class=\"accent\">102.200 lei</span> în 10&nbsp;ani.",
+   "sub": "CÂT COSTĂ DE FAPT<br>Slide 5: cât ar fi ajuns banii&nbsp;ăștia 👇"
+  },
+  {
+   "type": "text",
+   "title": "Calculul",
+   "text": "Un pachet premium costă 28-30 lei în 2026. Luăm 28&nbsp;lei.<br><br>28 lei × 365 de zile = <span class=\"accent\">10.220 lei pe an</span>. Adică ~850 lei pe&nbsp;lună.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Preț: bugetul.ro, septembrie 2026.</small>"
+  },
+  {
+   "type": "text",
+   "title": "În 10 ani",
+   "text": "10.220 × 10 = <span class=\"accent\">102.200 lei</span>.<br><br>Și asta la preț constant. Doar în 2026, țigările s-au scumpit de 3 ori, din&nbsp;accize.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic, la prețul de azi.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Ce nu se vede",
+   "text": "Pachetul nu e tot:<br>• țigara „de lângă cafea”<br>• pachetul în plus în weekend<br>• scumpirea de la fiecare acciză nouă<br><br>Toate <span class=\"accent\">urcă</span> suma, niciuna n-o&nbsp;coboară."
+  },
+  {
+   "type": "text",
+   "title": "Dacă i-ai fi pus deoparte",
+   "text": "850 lei pe lună, investiți lunar 10 ani, la 7% pe an, ar ajunge la <span class=\"accent\">~147.000 lei</span>.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic, randamentul de 7%/an nu e garantat, fără taxe și comisioane.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "Nu-ți țin predici. Dacă vrei să tai:<br>1. Calculezi cât dai <span class=\"accent\">tu</span> pe lună.<br>2. Fiecare pachet nefumat = 28 lei mutați automat într-un cont&nbsp;separat.<br>3. După o lună, te uiți la&nbsp;sumă."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce crezi?",
+   "text": "Ce te-ar face să renunți: <span class=\"accent\">banii sau sănătatea?</span><br><br>Scrie în comentarii 👇<br><br>Vrei să afli cât costă de fapt și alte lucruri? Un follow mă ajută enorm&nbsp;🙂"
+  }
+ ]
+}

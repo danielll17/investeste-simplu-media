@@ -1,0 +1,144 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Vlad îl roagă pe Mihai să-i fie girant la credit. „E doar o formalitate.” 😬\nCe înseamnă să fii girant (codebitor) la un credit: dacă el nu mai plătește, banca îți cere ție rata. Înainte să semnezi, citești contractul și te întrebi sincer dacă ai putea plăti tu toată rata. Dacă nu, spui nu, frumos și direct.\nTu ai semna ca girant pentru un prieten? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#girant",
+  "#credit",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "phone",
+  "ana": "wow",
+  "big": "„Semnezi și tu? E doar o formalitate.”",
+  "big_size": 56,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Vlad ia credit și mă roagă să-i fiu girant."
+    ],
+    [
+     "ana",
+     "Știi ce semnezi acolo? 🤨"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Zice că e doar o formalitate."
+    ],
+    [
+     "ana",
+     "Dacă el nu plătește, banca vine la *tine*."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "point",
+   "say": [
+    [
+     "ana",
+     "Ești codebitor. Rata lui e și a ta."
+    ],
+    [
+     "mihai",
+     "Și dacă rămâne fără job?"
+    ],
+    [
+     "ana",
+     "Atunci o plătești *tu*."
+    ]
+   ],
+   "d": 7
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* ne ajută",
+    "enorm. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNAINTE SĂ SEMNEZI",
+   "words": [
+    "1. Citești contractul",
+    "2. Te întrebi: pot plăti",
+    "eu *toată rata*?",
+    "3. Nu poți? Spui nu,",
+    "frumos și direct"
+   ],
+   "size": 70,
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Și dacă se supără pe mine?"
+    ],
+    [
+     "ana",
+     "Mai repede vă certați dacă plătești tu în locul lui."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "arms_up",
+   "say": [
+    [
+     "mihai",
+     "Îi zic nu. Dar îl ajut să-și facă un buget."
+    ],
+    [
+     "ana",
+     "Asta da *prieten*."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu ai semna",
+    "ca girant pentru",
+    "*un prieten?*"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

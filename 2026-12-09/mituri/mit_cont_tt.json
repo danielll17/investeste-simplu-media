@@ -1,0 +1,31 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Banii ținuți în cont nu pierd <span class=\"accent\">nimic</span>.”",
+   "sub": "MIT SAU ADEVĂR?<br>Slide 2: cât pierzi de&nbsp;fapt 👇"
+  },
+  {
+   "type": "text",
+   "title": "Cifrele",
+   "text": "Prețurile au crescut cu 6,94% într-un an (INS, octombrie&nbsp;2026).<br><br>10.000 lei ținuți un an în cont curent, fără dobândă, cumpără azi cât cumpărau <span class=\"accent\">~9.350 lei</span> acum un&nbsp;an.<br><br><small style='font-size:30px;color:#9a958a'>Calcul: 10.000 / 1,0694. E inflația medie, coșul tău poate fi&nbsp;diferit.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "Suma din cont nu scade. Scade <span class=\"accent\">ce poți cumpăra</span> cu&nbsp;ea.<br><br>Și fondul de urgență trebuie să fie la îndemână. Nu-l bagi în ceva riscant doar ca să bați&nbsp;inflația."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "1. În contul curent ții doar banii&nbsp;lunii.<br>2. Fondul de urgență: cont de economii sau depozit, de unde îl scoți&nbsp;repede.<br>3. Banii de care nu ai nevoie 1-5 ani: compari dobânzile, ex. titlurile de stat Tezaur, <span class=\"accent\">6,5-7,5%</span> pe an în&nbsp;decembrie."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce credeai?",
+   "text": "Banii din cont nu pierd nimic: <span class=\"accent\">mit sau adevăr?</span><br><br>Scrie MIT sau ADEVĂR și de ce 👇<br><br>Dacă ți-a fost util, un follow mă ajută enorm. În fiecare zi, un mit despre&nbsp;bani&nbsp;🙂"
+  }
+ ]
+}
