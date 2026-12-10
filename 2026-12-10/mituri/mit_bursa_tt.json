@@ -1,0 +1,10 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {"type": "cover", "title": "„Bursa e un <span class=\"accent\">cazinou</span>.”", "sub": "MIT SAU ADEVĂR?<br>Slide 2: ce arată 100 de ani de&nbsp;date 👇"},
+  {"type": "text", "title": "Cifrele", "text": "La ruleta europeană (37 de numere), cazinoul păstrează în medie <span class=\"accent\">2,7%</span> din fiecare pariu. Cu cât joci mai mult, cu atât pierzi mai&nbsp;sigur.<br><br>Indicele S&P 500 (500 de firme mari din SUA): în nicio perioadă de 20 de ani dintre 1919 și 2024 nu a fost pe minus. Cea mai slabă: <span class=\"accent\">+3,1%</span> pe&nbsp;an.<br><br><small style='font-size:30px;color:#9a958a'>Sursa: Crestmont Research, cu dividende reinvestite. Trecutul nu garantează&nbsp;viitorul.</small>"},
+  {"type": "text", "title": "Nuanța cinstită", "text": "Pe termen scurt seamănă: în 2008, S&P 500 a pierdut <span class=\"accent\">37%</span> într-un&nbsp;an.<br><br>Și dacă faci trading zilnic, cu bani împrumutați sau totul pe o singură acțiune, <span class=\"accent\">chiar e cazinou</span>."},
+  {"type": "step", "num": "✓", "title": "Ce faci tu", "text": "1. Întâi fondul de urgență.<br>2. Doar bani de care nu ai nevoie 10 ani sau&nbsp;mai&nbsp;mult.<br>3. Lunar, sume mici, în multe firme deodată (un ETF pe indice), <span class=\"accent\">fără levier</span>."},
+  {"type": "text", "title": "Tu ce credeai?", "text": "Bursa e un cazinou: <span class=\"accent\">mit sau adevăr?</span><br><br>Scrie MIT sau ADEVĂR și de ce 👇<br><br>Dacă ți-a fost util, un follow mă ajută enorm. În fiecare zi, un mit despre&nbsp;bani&nbsp;🙂"}
+ ]
+}

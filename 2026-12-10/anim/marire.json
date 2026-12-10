@@ -1,0 +1,17 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "„N-am curaj să cer mărire.” Mihai n-a cerut niciodată. 😬\nCum ceri o mărire de salariu: scrii ce ai realizat, cu cifre, te uiți în anunțuri cât se plătește pe postul tău și ceri o sumă exactă, nu „ceva în plus”. Dacă îți spune nu, întrebi ce trebuie să faci ca în 6 luni să fie da. Exemplu ipotetic: 300 lei pe lună înseamnă 3.600 lei pe an.\nTu ai cerut vreodată mărire? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": ["#salariu", "#marire", "#educatiefinanciara"],
+ "cover": {"type": "story", "narr": "Mihai & Ana", "mihai": "think", "ana": "wow", "big": "„N-am curaj să cer mărire.”", "big_size": 60, "big_color": "#F08A00", "big_at": 0},
+ "scenes": [
+  {"type": "story", "mihai": "phone", "ana": "think", "say": [["mihai", "Final de an. Colegii cer mărire, eu tac."], ["ana", "Și de ce taci? 🤨"]], "enter": true, "narr": "La final te întreb ceva 👀", "d": 5.5},
+  {"type": "story", "mihai": "shrug", "ana": "point", "say": [["mihai", "Dacă zice nu? Mi-e jenă."], ["ana", "Un *nu* te costă zero. Tăcerea te costă tot anul."]], "d": 6},
+  {"type": "story", "mihai": "wow", "ana": "point", "narr": "Exemplu ipotetic", "say": [["ana", "Zi că primești 300 lei în plus pe lună."], ["mihai", "Adică 3.600 lei pe an..."], ["ana", "Dintr-o singură *discuție*."]], "d": 7},
+  {"type": "kinetic", "kicker": "O SECUNDĂ", "words": ["Ți-a fost util?", "Un *follow* ne ajută", "enorm. 🙂"], "size": 84, "d": 3.2},
+  {"type": "kinetic", "kicker": "CUM CERI MĂRIRE", "words": ["1. Scrii ce-ai făcut,", "cu *cifre*", "2. Vezi în anunțuri", "cât se plătește", "3. Ceri o sumă exactă,", "nu „ceva în plus”"], "size": 68, "d": 7},
+  {"type": "story", "mihai": "think", "ana": "smirk", "say": [["mihai", "Și dacă tot zice nu?"], ["ana", "Întrebi: ce fac ca în 6 luni să fie *da*?"]], "d": 6},
+  {"type": "story", "mihai": "point", "ana": "arms_up", "say": [["mihai", "Mâine îi cer șefului o discuție."], ["ana", "Și mărirea o muți direct în *economii*."]], "d": 5.5},
+  {"type": "kinetic", "kicker": "ÎNTREBAREA ZILEI", "words": ["Tu ai cerut", "vreodată", "*mărire?*"], "size": 100, "sub": "Scrie în comentarii 👇", "d": 5}
+ ]
+}

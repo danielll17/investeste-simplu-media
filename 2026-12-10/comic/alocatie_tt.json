@@ -1,0 +1,198 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria · Alocația copilului",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Alocația copilului, pusă deoparte 18 ani: <span class=\"accent\">73.320 lei.</span>",
+   "narr": "Ion și Maria au făcut socoteala pentru nepotul lor, Matei. Nu le venea să creadă.",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "hips"
+   ]
+  },
+  {
+   "narr": "Seara, la bucătărie. La final te întreb ceva 👀",
+   "say": [
+    [
+     "r",
+     "Fata noastră ne-a întrebat ce să facă cu alocația lui Matei."
+    ],
+    [
+     "l",
+     "Pe vremea noastră se ducea pe scutece. 😅"
+    ]
+   ],
+   "mihai": [
+    "think",
+    "shrug"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Alocația de stat în 2026",
+    "v": "pe lună",
+    "rows": [
+     [
+      "Copil până la 2 ani",
+      "719 lei",
+      ""
+     ],
+     [
+      "Copil 2-18 ani",
+      "292 lei",
+      ""
+     ]
+    ]
+   },
+   "say": [
+    [
+     "r",
+     "Nu pare mult. Dar adună 18 ani."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Toată alocația, de la naștere la 18 ani",
+    "v": "73.320 lei",
+    "rows": [
+     [
+      "2 ani × 719 lei",
+      "17.256 lei",
+      ""
+     ],
+     [
+      "16 ani × 292 lei",
+      "56.064 lei",
+      ""
+     ]
+    ]
+   },
+   "say": [
+    [
+     "l",
+     "Fără niciun leu în plus de la ei?!"
+    ]
+   ],
+   "mihai": [
+    "excited",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "hips"
+   ]
+  },
+  {
+   "card": {
+    "t": "Investiți lunar, randament ipotetic 7%/an",
+    "v": "~159.000 lei",
+    "rows": [
+     [
+      "Puși de voi",
+      "73.320 lei",
+      ""
+     ],
+     [
+      "Creștere ipotetică",
+      "~86.000 lei",
+      "ok"
+     ]
+    ]
+   },
+   "narr": "Exemplu, nu e garantat. Poate ieși și mai puțin.",
+   "mihai": [
+    "excited",
+    "point"
+   ],
+   "ana": [
+    "happy",
+    "down"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Bine, dar unele luni chiar le trebuie banii."
+    ],
+    [
+     "r",
+     "Atunci pun cât pot. Și 100 lei pe lună contează."
+    ]
+   ],
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "title": "Ce fac părinții: <span class=\"accent\">un cont doar al lui.</span>",
+   "opts": "<span class=\"accent\">1.</span> Un cont separat, doar pentru alocație.<br><span class=\"accent\">2.</span> Transfer automat în ziua alocației.<br><span class=\"accent\">3.</span> Pe termen lung: titluri de stat sau investiție lunară.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "r",
+     "La 18 ani, Matei are o facultate plătită sau un avans la o casă."
+    ],
+    [
+     "l",
+     "Și de Crăciun îi punem bani în contul ăla, nu jucării."
+    ]
+   ],
+   "mihai": [
+    "happy",
+    "down"
+   ],
+   "ana": [
+    "excited",
+    "hips"
+   ]
+  },
+  {
+   "title": "Voi ce faceți cu <span class=\"accent\">alocația copilului?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ]
+}

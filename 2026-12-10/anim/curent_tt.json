@@ -1,0 +1,110 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Dai 1.458 lei pe an în plus la curent. Pentru același consum. 😬\nCum plătești mai puțin la curent: compari ofertele pe comparatorul ANRE (posf.ro). În simularea din 30 noiembrie, la 150 kWh pe lună, factura era 178,50 lei la cea mai ieftină ofertă și 300 lei la cea mai scumpă. Schimbi online, curentul nu se oprește. Atenție la abonamente și la prețul fix doar câteva luni.\nTu știi cât dai pe kWh fără să te uiți? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#facturacurent",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "FACTURA LA CURENT",
+  "words": [
+   "Dai *1.458 lei* pe an",
+   "în plus la curent.",
+   "Pentru același consum."
+  ],
+  "size": 88,
+  "sub": "Și nu e vina ta 😬"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Aceeași lumină.",
+   "title2": "Altă factură.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "300 vs *178 lei*",
+   "lines": [
+    "Consum: 150 kWh pe lună.",
+    "Doar alt furnizor.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "think"
+  },
+  {
+   "type": "flow",
+   "title": "De unde vine diferența:",
+   "boxes": [
+    "Cea mai scumpă: 2 lei/kWh",
+    "Cea mai ieftină: 1,19 lei/kWh",
+    "-121 lei pe lună"
+   ],
+   "highlight": 2,
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Îți e util?",
+    "Un *follow* mă ajută",
+    "să fac mai multe. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Vezi pe factură",
+    "cât dai pe *kWh*",
+    "2. Compari pe posf.ro",
+    "(comparatorul ANRE)",
+    "3. Schimbi online.",
+    "Curentul nu se oprește."
+   ],
+   "size": 68,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Atenție la *capcane*",
+   "lines": [
+    "Abonament zilnic separat",
+    "Preț fix doar câteva luni",
+    "Taxă la plecare"
+   ],
+   "pose": "point"
+  },
+  {
+   "type": "grow",
+   "title": "Diferența pusă deoparte:",
+   "sub": "121,50 lei pe lună",
+   "from": 0,
+   "to": 1458,
+   "steps": 12,
+   "step_label": "Luna",
+   "down": false,
+   "note": "Simulare ANRE, 150 kWh/lună, 30 nov. 2026.",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu știi cât dai",
+    "pe *kWh*",
+    "fără să te uiți?"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}
