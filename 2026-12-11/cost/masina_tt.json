@@ -1,0 +1,41 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Mașina ta „plătită” te costă <span class=\"accent\">~1.400 lei</span> pe&nbsp;lună.",
+   "sub": "CÂT COSTĂ DE FAPT<br>Slide 4: costul pe care nu-l vezi niciodată 👇"
+  },
+  {
+   "type": "text",
+   "title": "Benzina",
+   "text": "12.000 km pe an, 7 litri la 100&nbsp;km, 8,96&nbsp;lei litrul:<br><span class=\"accent\">~7.500 lei pe an</span>.<br><br>Rovinieta pe 12 luni (Euro 6): 254&nbsp;lei.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Benzina: preț mediu Alba Iulia, 1 dec. 2026 (Alba24). Rovinieta: Ordinul MTI 888/2026. Km și consum: exemplu&nbsp;ipotetic.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Ce mai plătești",
+   "text": "• RCA: ~1.500 lei<br>• ITP: ~200 lei<br>• Impozit: ~150 lei<br>• Revizie și piese: ~2.500 lei<br><br>Cu tot cu benzina: <span class=\"accent\">~12.100 lei pe an</span>. Cam 1.000 lei pe&nbsp;lună.<br><br><small style='font-size:30px;color:#9a958a'>Estimări 2026 (Playtech). Variază mult după mașină, vârstă și&nbsp;oraș.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Ce nu se vede",
+   "text": "Mașina pierde din valoare în fiecare an, chiar dacă stă în&nbsp;parcare.<br><br>O mașină de 50.000 lei care pierde 10% pe an: <span class=\"accent\">~5.000 lei</span>.<br><br>12.100 + 5.000 = ~17.100 lei pe an. Adică <span class=\"accent\">~1.400 lei pe lună</span>.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Cât te costă un km",
+   "text": "17.100 lei ÷ 12.000 km = <span class=\"accent\">~1,4 lei pe km</span>.<br><br>Un drum de 10 km, dus-întors: ~29&nbsp;lei.<br><br>Nu doar benzina. Tot ce plătești ca să ai mașina."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "1. Aduni tot ce-ai dat pe mașină anul ăsta (extrasul te&nbsp;ajută).<br>2. Compari RCA în fiecare an, nu-l reînnoiești pe&nbsp;pilot&nbsp;automat.<br>3. Pui lunar deoparte pentru revizie și reparații, ca să nu te prindă <span class=\"accent\">pe&nbsp;minus</span>."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce crezi?",
+   "text": "Mașina merită ~1.400 lei pe lună sau te descurci <span class=\"accent\">fără ea?</span><br><br>Scrie în comentarii 👇<br><br>Vrei să afli cât costă de fapt și alte lucruri? Un follow mă ajută enorm&nbsp;🙂"
+  }
+ ]
+}

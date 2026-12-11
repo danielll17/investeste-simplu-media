@@ -1,0 +1,137 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "„8.000 lei salariu!” Pe card îi vin 4.680. 😬\nSalariul brut vs net în 2026: din brut se rețin 25% pensie (CAS), 10% sănătate (CASS) și 10% impozit. Din 8.000 lei brut rămân 4.680 lei net, fără deducere personală. Întrebi mereu „brut sau net?”, negociezi știind netul și îți faci bugetul pe net.\nTu știi exact cât e salariul tău brut? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#salariu",
+  "#brutnet",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wow",
+  "ana": "smirk",
+  "big": "„8.000 lei salariu!” Pe card: 4.680.",
+  "big_size": 60,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Am primit oferta! 8.000 lei pe lună! 🎉"
+    ],
+    [
+     "ana",
+     "Brut sau net? 🤨"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "E vreo diferență?"
+    ],
+    [
+     "ana",
+     "Cam *3.300 lei* pe lună."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "UNDE SE DUC",
+   "words": [
+    "Pensie (CAS) 25%: 2.000",
+    "Sănătate (CASS) 10%: 800",
+    "Impozit 10%: 520",
+    "*Îți rămân: 4.680 lei*"
+   ],
+   "size": 66,
+   "d": 7
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* ne ajută",
+    "enorm. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "smirk",
+   "narr": "Exemplu 2026, fără deducere personală",
+   "say": [
+    [
+     "mihai",
+     "Deci din 8.000 îmi vin 4.680?"
+    ],
+    [
+     "ana",
+     "Da. Cam *58%* din brut."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Întrebi mereu:",
+    "*brut sau net?*",
+    "2. Negociezi știind netul",
+    "3. Bugetul îl faci",
+    "pe net, nu pe brut"
+   ],
+   "size": 68,
+   "d": 7
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "arms_up",
+   "say": [
+    [
+     "mihai",
+     "Mâine le spun suma pe care o vreau în net."
+    ],
+    [
+     "ana",
+     "Și din primul salariu, 10% direct în *economii*."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu știi exact",
+    "cât e salariul tău",
+    "*brut?*"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Ai 14 zile să-ți iei banii înapoi. Fără să explici de ce. 📦\nDreptul de retur la cumpărăturile online: ai 14 zile de la livrare să te retragi, fără motiv (OUG 34/2014). Anunți magazinul în scris, trimiți produsul în alte 14 zile, iar banii vin în maxim 14 zile. Nu merge la produse personalizate, perisabile sau cosmetice desigilate. Banii recuperați: întâi fondul de urgență, apoi îi pui la treabă. Link în bio.\nTu ai returnat vreodată ceva cumpărat online? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#retur",
+  "#cumparaturionline",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "CUMPĂRĂTURI ONLINE",
+  "words": [
+   "*Ai 14 zile*",
+   "să-ți iei banii înapoi.",
+   "Fără să explici de ce."
+  ],
+  "size": 88,
+  "sub": "Legea e de partea ta 👊"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Cadoul nu-i place?",
+   "title2": "Banii nu sunt pierduți.",
+   "pose": "sad",
+   "prop": "pkg"
+  },
+  {
+   "type": "text",
+   "title": "*14 zile* de la livrare",
+   "lines": [
+    "Pentru ce cumperi online.",
+    "Fără motiv. E legea.",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "point",
+   "size2": 54
+  },
+  {
+   "type": "flow",
+   "title": "Cum îți iei banii:",
+   "boxes": [
+    "Anunți în 14 zile",
+    "Trimiți produsul în 14 zile",
+    "Banii: maxim 14 zile"
+   ],
+   "highlight": 2,
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Îți e util?",
+    "Un *follow* mă ajută",
+    "să fac mai multe. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Notezi data livrării",
+    "2. Scrii magazinului:",
+    "*„Mă retrag din contract”*",
+    "3. Păstrezi dovada",
+    "că l-ai trimis"
+   ],
+   "size": 68,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Ce *nu* poți returna",
+   "lines": [
+    "Produse personalizate",
+    "Cosmetice desigilate",
+    "Mâncare, flori, perisabile"
+   ],
+   "pose": "think"
+  },
+  {
+   "type": "text",
+   "title": "Bine de *știut*",
+   "lines": [
+    "Returul îl plătești de obicei tu.",
+    "În magazin: doar dacă vrea el.",
+    "Neinformat? Până la 12 luni."
+   ],
+   "pose": "idea",
+   "size2": 50
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Banii recuperați: întâi fondul de urgență.",
+    "Apoi pun lunar sume mici",
+    "în Bitcoin pe *OKX*, licențiat MiCA."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu ai returnat",
+    "vreodată ceva",
+    "*cumpărat online?*"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

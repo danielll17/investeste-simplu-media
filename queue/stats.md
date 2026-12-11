@@ -178,3 +178,22 @@ Concluzii:
 - Ion & Maria rămâne cel mai bun format zilnic pe TT (452 la 2 zile, 470 pe 2 dec). Azi, joi, bandă desenată la 18:00, temă de familie cu cifră mare (alocația pusă deoparte 18 ani).
 - E2 are acum 533 · 36 · 227: miturile despre o cheltuială concretă sau despre banii din cont merg, cel abstract nu. Azi un mit cu dușman clar („Bursa e un cazinou”).
 - Pe IG, ieri și reel-urile fără OKX au scăzut (girant 11, fumat 1); diferența OKX / fără OKX nu mai e clară. Rămâne regula OKX pe IG doar la 08:00. Creșterea pe TT s-a oprit (+12, +5): ziua fără știre mare nu aduce urmăritori, oricât de bună e mediana.
+
+## Citire 2026-12-11 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-07 | mit: chiria e bani aruncați | carusel E2 | E2, F-final, Q-deschisă | TT 536 (3 like) | 0 | 0 | TT +59
+2026-12-08 | Ion & Maria, bani în cuplu | bandă desenată | F-final, Q-deschisă | TT 588 (11 like) · IG 8 | 1 | 0 | TT +12
+2026-12-09 | metoda plicurilor | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 224 · IG 3 | 1 | 0 | TT +5
+2026-12-09 | mit: banii din cont nu pierd | carusel E2 | E2, F-final | TT 235 | 1 | 0 | TT +5
+2026-12-09 | girant | Mihai & Ana (IG, fără OKX) | F-mijloc | IG 11 | 0 | 0 | -
+2026-12-09 | fumatul 102.200 lei (E1) | carusel E1 + IG REEL | E1, H-forte, F-final | TT 216 · IG 5 | 0 | 0 | TT +5
+2026-12-10 | factura la curent 1.458 lei | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 606 (6 like) · IG 10 | 0 | 0 | TT +4
+2026-12-10 | mit: bursa e un cazinou | carusel E2 | E2, F-final, Q-deschisă | TT 236 (5 like) | 0 | 0 | TT +4
+2026-12-10 | cerere de mărire | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 29 (1 like) | 0 | 0 | -
+2026-12-10 | alocația 18 ani | bandă desenată (IG fără OKX) | F-final, Q-deschisă | TT 231 (la ~14h) · IG 2 | 1 | 0 | TT +4
+Urmăritori: TikTok 657 (+4 pe 10 dec; 653 → 657). Instagram: Metricool tot nefiabil.
+
+Concluzii:
+- Factura la curent (606 în <24h) e cel mai bun clip om-băț de la începutul lui decembrie: o factură pe care o are toată lumea + „plătești mai mult pentru același lucru” + sursă oficială (ANRE). Comisioanele bancare (același unghi, 68) n-au mers: contează să fie o cheltuială mare și sigură, nu una mică și ipotetică. Azi la 08:00, tot bani pe care omul îi are deja de recuperat (dreptul de retur în 14 zile, sezon de cadouri).
+- E2 după 4 postări: 536 · 38 · 235 · 236, mediana ~235 (ținta 150 atinsă), dar comentariile 0 peste tot (ținta 3 ratată). Azi un mit cu cifre istorice clare (aurul).
+- Creșterea s-a oprit: +12, +5, +4 pe zi, cu postări la 200-600 views. Fără știre mare nu vin urmăritori; vizualizările nu se transformă în follow.
