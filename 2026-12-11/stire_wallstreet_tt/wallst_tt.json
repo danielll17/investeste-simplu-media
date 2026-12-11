@@ -1,0 +1,48 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Bursa americană a picat <span class=\"accent\">3% într-o singură&nbsp;zi</span>.",
+   "sub": "Dow Jones: -1.586 de puncte. Iar 95% din marile firme au scăzut odată. Slide 6: ce faci cu banii&nbsp;tăi&nbsp;👇"
+  },
+  {
+   "type": "text",
+   "title": "Ce s-a întâmplat",
+   "text": "Joi, 10 decembrie, la închiderea bursei din New&nbsp;York:<br><br>Dow Jones: <span class=\"accent\">-3,1%</span><br>S&amp;P&nbsp;500: <span class=\"accent\">-2,9%</span><br>Nasdaq: <span class=\"accent\">-3%</span><br><br>Toate cele 11 sectoare au închis pe roșu. Nvidia a pierdut peste&nbsp;5%."
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "Fed a scumpit banii",
+   "text": "Miercuri, banca centrală a SUA a crescut dobânda cu 0,25 puncte, la <span class=\"accent\">4-4,25%</span>.<br><br>Și a lăsat să se înțeleagă că mai vin <span class=\"accent\">încă două creșteri</span> în 2027. Bani mai scumpi = firme care câștigă mai&nbsp;greu."
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Inflația + frica de AI",
+   "text": "Inflația în SUA a fost <span class=\"accent\">3,7%</span> în noiembrie. Nu scade cât se spera.<br><br>Iar investitorii se tem că firmele de AI nu-și mai pot finanța centrele de date cu bani atât de scumpi. Bitcoin a coborât și el sub <span style=\"white-space:nowrap\">47.000&nbsp;$</span>."
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Ce înseamnă pentru&nbsp;tine",
+   "text": "Ai un fond sau ETF pe S&amp;P&nbsp;500? Exemplu ipotetic: <span class=\"accent\">10.000 lei</span> au devenit cam <span class=\"accent\">9.710&nbsp;lei</span> într-o zi (fără efectul cursului).<br><br>Pierderea devine reală doar dacă vinzi&nbsp;acum."
+  },
+  {
+   "type": "text",
+   "title": "3 lecții",
+   "text": "1. Nu vinde în panică după o zi roșie. Bursa a mai avut zile ca asta și <span style=\"white-space:nowrap\">și-a&nbsp;revenit</span>.<br>2. Investești lunar: când prețul scade, aceeași sumă cumpără <span class=\"accent\">mai&nbsp;mult</span>.<br>3. Întâi fondul de urgență. La bursă pui doar bani de care nu ai nevoie câțiva&nbsp;ani."
+  },
+  {
+   "type": "text",
+   "title": "Un lucru mic 🙂",
+   "text": "Probabil n-o să mai dai de mine dacă nu apeși pe follow. Și ar fi păcat: explic în fiecare zi știrile despre bani <span class=\"accent\">pe înțelesul tuturor</span>."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce faci?",
+   "text": "Când bursa pică așa, tu cumperi, aștepți sau&nbsp;vinzi?<br><br>Scrie în comentarii și <span class=\"accent\">de ce</span>&nbsp;👇"
+  }
+ ]
+}
