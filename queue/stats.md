@@ -197,3 +197,23 @@ Concluzii:
 - Factura la curent (606 în <24h) e cel mai bun clip om-băț de la începutul lui decembrie: o factură pe care o are toată lumea + „plătești mai mult pentru același lucru” + sursă oficială (ANRE). Comisioanele bancare (același unghi, 68) n-au mers: contează să fie o cheltuială mare și sigură, nu una mică și ipotetică. Azi la 08:00, tot bani pe care omul îi are deja de recuperat (dreptul de retur în 14 zile, sezon de cadouri).
 - E2 după 4 postări: 536 · 38 · 235 · 236, mediana ~235 (ținta 150 atinsă), dar comentariile 0 peste tot (ținta 3 ratată). Azi un mit cu cifre istorice clare (aurul).
 - Creșterea s-a oprit: +12, +5, +4 pe zi, cu postări la 200-600 views. Fără știre mare nu vin urmăritori; vizualizările nu se transformă în follow.
+
+## Citire 2026-12-12 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-08 | Ion & Maria, bani în cuplu | bandă desenată | F-final, Q-deschisă | TT 694 (16 like) · IG 8 | 3 | 0 | TT +12
+2026-12-10 | mit: bursa e un cazinou | carusel E2 | E2, F-final, Q-deschisă | TT 997 (6 like) | 0 | 0 | TT +4
+2026-12-10 | factura la curent | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 608 (6 like) · IG 11 | 0 | 0 | TT +4
+2026-12-10 | alocația 18 ani | bandă desenată (IG fără OKX) | F-final, Q-deschisă | TT 268 (4 like) · IG 3 | 1 | 0 | TT +4
+2026-12-10 | cerere de mărire | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 31 (1 like) | 0 | 0 | -
+2026-12-11 | dreptul de retur 14 zile | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 103 · IG 1 | 0 | 0 | TT +3
+2026-12-11 | Wall Street -3% | carusel știre (IG REEL cu OKX) | H-forte, F-final, Q-deschisă | TT 127 (4 like) · IG 4 | 0 | 2 | TT +3
+2026-12-11 | mit: aurul nu pierde niciodată | carusel E2 | E2, F-final, Q-deschisă | TT 397 (3 like) | 3 | 3 | TT +3
+2026-12-11 | brut vs net | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 12 | 0 | 0 | -
+2026-12-11 | mașina „plătită” 1.400 lei/lună (E1) | carusel E1 + IG REEL (fără OKX) | E1, H-forte, F-final | TT 294 (la ~14h) · IG 1 | 0 | 0 | TT +3
+Urmăritori: TikTok 660 (+3 pe 11 dec; 657 → 660). Instagram: reel-urile din 9-11 dec fac 1-31 views (Metricool IGRE23), urmăritori IG nefiabili în Metricool.
+
+Concluzii:
+- E2 (mituri) e cel mai bun format zilnic al săptămânii pe TT: mediana ~316 (536 · 40 · 236 · 997 · 397), iar aurul a adus primele 3 comentarii și 3 distribuiri. Miturile cu un „dușman” sau o credință populară (cazinou, aur) bat cele abstracte. Azi: „Bitcoin e o schemă Ponzi”, pentru publicul venit din Bitcoin.
+- Om-băț: curent 608 vs retur 103. Merge doar când cifra e o pierdere mare, certă și cu sursă oficială. Azi: salariul real -1,5% (INS), cifră oficială care atinge pe toată lumea.
+- Știrea Wall Street (127) n-a prins: bursa americană nu e „nume mare” pentru publicul nostru.
+- Pe IG nimic nu trece de 31 views; Mihai & Ana rămâne cel mai bun format acolo (31, 12), deci continuă zilnic la 12:00.

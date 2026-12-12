@@ -1,0 +1,18 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Revelion de 3.000 lei pe cardul de credit? Îl plătești în ianuarie. 😬\nCum plătești vacanța fără datorii: un cont separat doar pentru vacanțe. Exemplu ipotetic: 3.000 lei împărțiți la 12 luni = 250 lei pe lună, cu transfer automat. Dacă ai plătit deja cu cardul, achiți tot în perioada fără dobândă, nu suma minimă.\nTu plătești vacanțele cash sau pe card? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": ["#revelion", "#vacanta", "#educatiefinanciara"],
+ "cover": {"type": "story", "narr": "Mihai & Ana", "mihai": "arms_up", "ana": "think", "big": "Revelion de 3.000 lei. Pe card.", "big_size": 60, "big_color": "#F08A00", "big_at": 0},
+ "scenes": [
+  {"type": "story", "mihai": "arms_up", "ana": "think", "say": [["mihai", "Am rezervat Revelionul la munte! 3.000 lei! 🎉"], ["ana", "Și banii de unde? 🤨"]], "enter": true, "narr": "La final te întreb ceva 👀", "d": 5.5},
+  {"type": "story", "mihai": "phone", "ana": "point", "say": [["mihai", "Pe cardul de credit. Dau în ianuarie."], ["ana", "Ianuarie are deja *facturile* lui."]], "d": 5.5},
+  {"type": "kinetic", "kicker": "CE URMEAZĂ", "words": ["Ianuarie: chirie, facturi,", "cadourile de pe card", "+ Revelionul", "*= luna pe minus*"], "size": 68, "d": 6},
+  {"type": "kinetic", "kicker": "O SECUNDĂ", "words": ["Ți-a fost util?", "Un *follow* ne ajută", "enorm. 🙂"], "size": 84, "d": 3.2},
+  {"type": "story", "mihai": "think", "ana": "jar", "narr": "Exemplu ipotetic", "say": [["ana", "Eu am un cont doar pentru *vacanțe*."], ["mihai", "Și pui bani în el tot anul?"]], "d": 5.5},
+  {"type": "story", "mihai": "wow", "ana": "smirk", "say": [["ana", "3.000 lei la 12 luni = *250 lei* pe lună."], ["mihai", "Deci plătești cash, fără datorii."]], "d": 6},
+  {"type": "kinetic", "kicker": "CE FACI DE AZI", "words": ["1. Alegi vacanța și suma", "2. Împarți la *lunile*", "rămase până atunci", "3. Transfer automat", "într-un cont separat"], "size": 66, "d": 7},
+  {"type": "story", "mihai": "point", "ana": "arms_up", "say": [["mihai", "Pe ăsta îl achit tot în ianuarie, nu suma minimă."], ["ana", "Următorul: *250 lei* pe lună."]], "d": 6},
+  {"type": "kinetic", "kicker": "ÎNTREBAREA ZILEI", "words": ["Tu plătești", "vacanțele *cash*", "sau pe card?"], "size": 100, "sub": "Scrie în comentarii 👇", "d": 5}
+ ]
+}

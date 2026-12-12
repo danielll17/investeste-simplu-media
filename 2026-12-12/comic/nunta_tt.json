@@ -1,0 +1,16 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria · Darul la nuntă",
+ "cast": ["ion", "maria"],
+ "slides": [
+  {"title": "3 nunți la vară. În plicuri: <span class=\"accent\">6.000 lei.</span>", "narr": "Ion și Maria au primit invitațiile pentru 2027. Și au făcut socoteala.", "mihai": ["worried", "shrug"], "ana": ["think", "hips"]},
+  {"narr": "Seara, la bucătărie. La final te întreb ceva 👀", "say": [["l", "Nepotul se însoară în iunie. Dăm 1.000 lei și gata."], ["r", "1.000 de persoană, Ioane. Suntem doi."]], "mihai": ["think", "shrug"], "ana": ["smirk", "point"]},
+  {"card": {"t": "Cât costă un invitat la nuntă în 2026", "v": "~500 lei", "rows": [["Mâncarea", "de la 350 lei", ""], ["Băuturile", "~150 lei", ""]]}, "narr": "Sursa: Digi24, iunie 2026. Prețurile variază mult pe oraș.", "say": [["r", "Plus muzică, sală, fotograf..."]], "mihai": ["think", "down"], "ana": ["smirk", "point"]},
+  {"card": {"t": "Ce se pune în plic, în medie", "v": "~1.000 lei", "rows": [["De persoană", "~1.000 lei", ""], ["Pentru noi doi", "~2.000 lei", ""]]}, "narr": "Estimarea experților citați de Digi24 (2026).", "say": [["l", "Și avem trei nunți?!"]], "mihai": ["excited", "down"], "ana": ["happy", "hips"]},
+  {"card": {"t": "Anul nostru de nunți", "v": "6.000 lei", "rows": [["3 nunți × 2.000 lei", "6.000 lei", ""], ["Pe lună, din ianuarie", "500 lei", "ok"]]}, "narr": "Exemplu ipotetic.", "mihai": ["worried", "shrug"], "ana": ["think", "point"]},
+  {"say": [["l", "Nu putem da cât dau alții."], ["r", "Atunci dăm cât ne permitem. Mirii nu ne cer să ne împrumutăm."]], "mihai": ["worried", "shrug"], "ana": ["smirk", "point"]},
+  {"title": "Ce fac Ion și Maria: <span class=\"accent\">plicul intră în buget.</span>", "opts": "<span class=\"accent\">1.</span> Fac acum lista cu nunțile și botezurile din 2027.<br><span class=\"accent\">2.</span> Pun un plafon pe an, din buget, nu din economii.<br><span class=\"accent\">3.</span> Nu iau credit pentru un dar.", "mihai": ["happy", "phone"], "ana": ["happy", "point"]},
+  {"say": [["l", "Deci dăm 1.500, nu 2.000. Și nu ne simțim vinovați."], ["r", "Și o felicitare scrisă de mână. Aia o păstrează."]], "mihai": ["happy", "down"], "ana": ["excited", "hips"]},
+  {"title": "Voi cât dați <span class=\"accent\">la nuntă?</span>", "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂", "mihai": ["think", "down"], "ana": ["smirk", "down"]}
+ ]
+}

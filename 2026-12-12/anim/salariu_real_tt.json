@@ -1,0 +1,110 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Salariul ți-a crescut cu 5%. Dar îți permiți mai puțin decât anul trecut. 😬\nSalariul real în 2026: salariul mediu net a ajuns la 5.717 lei în septembrie (INS), cu 5% mai mult decât acum un an. Dar prețurile au crescut mai repede, iar salariul real a scăzut cu 1,5%. La salariul mediu, cam 80 lei pe lună putere de cumpărare pierdută. Din orice mărire, jumătate merge automat în economii.\nMărirea ta din 2026 a bătut inflația? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#salariu",
+  "#inflatie",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "SALARIUL TĂU",
+  "words": [
+   "Salariul a crescut cu *5%*.",
+   "Dar îți permiți",
+   "mai puțin ca anul trecut."
+  ],
+  "size": 84,
+  "sub": "Date oficiale INS 😬"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Mai mulți lei.",
+   "title2": "Mai puține lucruri.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "*5.717 lei* (INS)",
+   "lines": [
+    "Media netă, sept. 2026",
+    "+5% față de anul trecut",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "think"
+  },
+  {
+   "type": "flow",
+   "title": "De ce nu simți mărirea:",
+   "boxes": [
+    "Salariul: +5%",
+    "Prețurile: mai repede",
+    "Salariul real: -1,5%"
+   ],
+   "highlight": 2,
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Îți e util?",
+    "Un *follow* mă ajută",
+    "să fac mai multe. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "grow",
+   "title": "Putere de cumpărare pierdută:",
+   "sub": "~80 lei pe lună, la salariul mediu",
+   "from": 0,
+   "to": 980,
+   "steps": 12,
+   "step_label": "Luna",
+   "down": true,
+   "note": "Calcul: 5.445 lei × 1,5% × 12 luni (INS, sept. 2026).",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Compari mărirea",
+    "cu *inflația* (6,94%)",
+    "2. Din orice mărire,",
+    "jumătate → economii",
+    "3. Economiile nu stau",
+    "în contul curent"
+   ],
+   "size": 68,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Unde le *ții*?",
+   "lines": [
+    "Urgențe: cont separat",
+    "Tezaur: 6,5-7,5% pe an",
+    "Până pe 8 ianuarie"
+   ],
+   "pose": "point"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Mărirea ta",
+    "din 2026 a bătut",
+    "*inflația*?"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

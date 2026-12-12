@@ -1,0 +1,11 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {"type": "cover", "title": "„Bitcoin e o schemă <span class=\"accent\">Ponzi</span>.”", "sub": "MIT SAU ADEVĂR?<br>Slide 3: schema care chiar a furat 4 miliarde&nbsp;$ 👇"},
+  {"type": "text", "title": "Ce e un Ponzi", "text": "Cineva îți promite un <span class=\"accent\">câștig sigur</span> și te plătește din banii celor care intră după tine. Când nu mai intră bani noi, totul se&nbsp;prăbușește.<br><br>Bitcoin nu are un șef care să-ți promită ceva, nu plătește dobândă, iar toate tranzacțiile din 2009 încoace sunt&nbsp;publice."},
+  {"type": "text", "title": "Schema adevărată", "text": "OneCoin se vindea drept „următorul Bitcoin”. Nu avea nici măcar un blockchain&nbsp;real.<br><br>Oamenii au pierdut peste <span class=\"accent\">4 miliarde $</span>.<br><br><small style='font-size:30px;color:#9a958a'>Sursa: Departamentul de Justiție al&nbsp;SUA.</small>"},
+  {"type": "text", "title": "Nuanța cinstită", "text": "Nu e Ponzi, dar nici <span class=\"accent\">sigur</span> nu&nbsp;e.<br><br>Prețul depinde doar de cât plătesc alții pe el. De la maximul din octombrie 2025 până pe 5 decembrie, Bitcoin a scăzut cu aproape&nbsp;67%."},
+  {"type": "step", "num": "✓", "title": "Ce faci tu", "text": "1. Fugi de orice îți promite <span class=\"accent\">câștig fix</span> pe&nbsp;lună.<br>2. Primești bani când aduci prieteni? E&nbsp;schemă.<br>3. Bitcoin doar cu bani de care nu ai nevoie, sume mici, pe o platformă autorizată în&nbsp;UE."},
+  {"type": "text", "title": "Tu ce credeai?", "text": "Bitcoin e o schemă Ponzi: <span class=\"accent\">mit sau adevăr?</span><br><br>Scrie MIT sau ADEVĂR și de ce 👇<br><br>Dacă ți-a fost util, un follow mă ajută enorm. În fiecare zi, un mit despre&nbsp;bani&nbsp;🙂"}
+ ]
+}
