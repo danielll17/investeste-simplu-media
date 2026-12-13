@@ -1,0 +1,12 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {"type": "cover", "title": "Crăciunul tău costă de fapt <span class=\"accent\">~2.500&nbsp;lei</span>.", "sub": "CÂT COSTĂ DE FAPT<br>Masa e doar 482 lei. Slide 4: unde se duce&nbsp;restul&nbsp;👇"},
+  {"type": "text", "title": "Masa", "text": "30 de produse pentru 6 persoane, de la sarmale la cozonac: <span class=\"accent\">~482 lei</span>.<br><br>Cu cele mai ieftine variante: ~351&nbsp;lei.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Prețuri Face Toți Banii, 21 nov. 2026 (Financiarul).</small>"},
+  {"type": "text", "title": "Cadourile", "text": "Aceeași listă de 5 cadouri (un pulover, un set de cosmetice, două jucării LEGO, un televizor mic): <span class=\"accent\">~1.470 lei</span>.<br><br>Cu ~107 lei mai mult decât anul&nbsp;trecut.<br><br><small style='font-size:30px;color:#9a958a'>Prețuri Altex și Decathlon, 27 nov. 2026; 2025 estimat (Financiarul).</small>"},
+  {"type": "text", "title": "Ce nu se vede", "text": "• Brad și decorațiuni: ~250 lei<br>• Drumul la părinți: ~300 lei<br><br>482 + 1.470 + 250 + 300 = <span class=\"accent\">~2.500 lei</span>.<br><br>Masa e sub o cincime din&nbsp;total.<br><br><small style='font-size:30px;color:#9a958a'>Brad, decorațiuni și drum: exemplu ipotetic.</small>"},
+  {"type": "text", "title": "Pe lună", "text": "2.500 lei ÷ 12 luni = <span class=\"accent\">~210 lei pe lună</span>.<br><br>Puși deoparte din ianuarie, Crăciunul de anul viitor e plătit cash, fără card și fără&nbsp;rate."},
+  {"type": "step", "num": "✓", "title": "Ce faci tu", "text": "1. Scrii suma totală pe hârtie <span class=\"accent\">înainte</span> de&nbsp;cumpărături.<br>2. În familie: Secret Santa, un cadou de&nbsp;persoană.<br>3. Din ianuarie: cont separat „Crăciun 2027”, ~210 lei pe lună cu transfer&nbsp;automat."},
+  {"type": "text", "title": "Tu ce crezi?", "text": "Tu cheltuiești de Crăciun mai mult sau mai puțin de <span class=\"accent\">2.500&nbsp;lei?</span><br><br>Scrie în comentarii 👇<br><br>Vrei să afli cât costă de fapt și alte lucruri? Un follow mă ajută enorm&nbsp;🙂"}
+ ]
+}

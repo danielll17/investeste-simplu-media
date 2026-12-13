@@ -217,3 +217,22 @@ Concluzii:
 - Om-băț: curent 608 vs retur 103. Merge doar când cifra e o pierdere mare, certă și cu sursă oficială. Azi: salariul real -1,5% (INS), cifră oficială care atinge pe toată lumea.
 - Știrea Wall Street (127) n-a prins: bursa americană nu e „nume mare” pentru publicul nostru.
 - Pe IG nimic nu trece de 31 views; Mihai & Ana rămâne cel mai bun format acolo (31, 12), deci continuă zilnic la 12:00.
+
+## Citire 2026-12-13 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-08 | Ion & Maria, bani în cuplu | bandă desenată | F-final, Q-deschisă | TT 703 (16 like) · IG 8 | 3 | 0 | TT +12
+2026-12-10 | mit: bursa e un cazinou | carusel E2 | E2, F-final, Q-deschisă | TT 1.024 (6 like) | 0 | 0 | TT +4
+2026-12-11 | mit: aurul nu pierde niciodată | carusel E2 | E2, F-final, Q-deschisă | TT 525 (5 like) | 3 | 7 | TT +3
+2026-12-11 | mașina „plătită” 1.400 lei/lună (E1) | carusel E1 + IG REEL (fără OKX) | E1, H-forte, F-final | TT 463 (4 like) · IG 1 | 0 | 0 | TT +3
+2026-12-11 | brut vs net | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 17 | 0 | 0 | -
+2026-12-12 | salariul real -1,5% (INS) | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 279 (2 like) · IG 5 | 0 | 0 | TT +3
+2026-12-12 | mit: Bitcoin e Ponzi | carusel E2 | E2, F-final, Q-deschisă | TT 290 (1 like) | 0 | 0 | TT +3
+2026-12-12 | Revelion pe card | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 4 | 0 | 0 | -
+2026-12-12 | darul la nuntă 6.000 lei | bandă desenată (IG fără OKX) | F-final, Q-deschisă | TT 247 (la ~14h) · IG 2 | 0 | 0 | TT +3
+Urmăritori: TikTok 663 (+3 pe 12 dec; 660 → 663). Instagram: reel-urile din 10-12 dec fac 1-31 views (IGRE23).
+
+Concluzii:
+- E2 după 6 postări: 537 · 40 · 237 · 1.024 · 525 · 290, mediana ~400 (ținta 150 depășită); comentarii doar la aur (7). Câștigă miturile cu o credință populară despre banii tăi (chirie, bursa cazinou, aur). Azi: „dacă banca dă faliment, pierzi tot” (FGDB).
+- E1 după 2 postări (fumat 222, mașina 463): mașina, un cost pe care îl are toată lumea, a mers dublu. Azi: Crăciunul de fapt (~2.500 lei), subiect căutat săptămâna asta.
+- Om-băț stă la 100-300 când tema nu e o pierdere mare și certă (salariul real 279, retur 107); doar curentul (609) a rupt. Azi: reducerile false de Crăciun, legate de cumpărăturile pe care omul le face acum.
+- Creșterea zilnică e +3-5 de 4 zile; fără știre mare, urmăritorii nu vin. IG rămâne aproape mort (1-31 views).

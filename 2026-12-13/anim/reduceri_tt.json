@@ -1,0 +1,110 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "„-50%” scris mare. Dar ieri prețul era la fel. 🏷️\nReduceri false de Crăciun: legea spune că „prețul anterior” de pe etichetă trebuie să fie cel mai mic preț al magazinului din ultimele 30 de zile (HG 947/2000). Dacă prețul a fost umflat înainte de „reducere”, faci reclamație la ANPC. Suma pentru cadouri o decizi înainte să vezi oferta.\nAi prins vreodată o reducere falsă? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#reduceri",
+  "#cadouricraciun",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "REDUCERI DE CRĂCIUN",
+  "words": [
+   "*-50%* la cadou.",
+   "Dar ieri prețul",
+   "era la fel."
+  ],
+  "size": 90,
+  "sub": "Cum verifici în 10 secunde 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "„-50%” scris mare.",
+   "title2": "Prețul real? Același.",
+   "pose": "shrug",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Trucul *vechi*:",
+   "lines": [
+    "Umfli prețul azi,",
+    "„reducere” mâine",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "think"
+  },
+  {
+   "type": "flow",
+   "title": "Exemplu ipotetic:",
+   "boxes": [
+    "Acum 2 săpt.: 300 lei",
+    "Ieri: 600 lei",
+    "Azi „-50%”: 300 lei"
+   ],
+   "highlight": 2,
+   "stamp": "FALS",
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Îți e util?",
+    "Un *follow* mă ajută",
+    "să fac mai multe. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "Legea zice *clar*:",
+   "lines": [
+    "Prețul vechi = cel mai mic",
+    "din ultimele 30 de zile",
+    "HG 947/2000, art. 4¹"
+   ],
+   "pose": "point",
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Cauți *prețul vechi*",
+    "pe etichetă sau pe site",
+    "2. Verifici istoricul",
+    "pe un comparator",
+    "3. Suma o decizi",
+    "înainte de reducere"
+   ],
+   "size": 68,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Te-au *păcălit*?",
+   "lines": [
+    "Reclamație la ANPC, online",
+    "Amenda pentru magazin:",
+    "20.000-100.000 lei"
+   ],
+   "pose": "point",
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ai prins vreodată",
+    "o *reducere falsă*?"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

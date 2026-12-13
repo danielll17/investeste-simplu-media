@@ -1,0 +1,126 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "„-50%” scris mare. Dar ieri prețul era la fel. 🏷️\nReduceri false de Crăciun: legea spune că „prețul anterior” de pe etichetă trebuie să fie cel mai mic preț al magazinului din ultimele 30 de zile (HG 947/2000). Prețul umflat înainte de „reducere” se reclamă la ANPC. Banii salvați: întâi fondul de urgență, apoi îi pui la treabă. Link în bio.\nAi prins vreodată o reducere falsă? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#reduceri",
+  "#cadouricraciun",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "REDUCERI DE CRĂCIUN",
+  "words": [
+   "*-50%* la cadou.",
+   "Dar ieri prețul",
+   "era la fel."
+  ],
+  "size": 90,
+  "sub": "Cum verifici în 10 secunde 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "„-50%” scris mare.",
+   "title2": "Prețul real? Același.",
+   "pose": "shrug",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Trucul *vechi*:",
+   "lines": [
+    "Umfli prețul azi,",
+    "„reducere” mâine",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "think"
+  },
+  {
+   "type": "flow",
+   "title": "Exemplu ipotetic:",
+   "boxes": [
+    "Acum 2 săpt.: 300 lei",
+    "Ieri: 600 lei",
+    "Azi „-50%”: 300 lei"
+   ],
+   "highlight": 2,
+   "stamp": "FALS",
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Îți e util?",
+    "Un *follow* mă ajută",
+    "să fac mai multe. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "Legea zice *clar*:",
+   "lines": [
+    "Prețul vechi = cel mai mic",
+    "din ultimele 30 de zile",
+    "HG 947/2000, art. 4¹"
+   ],
+   "pose": "point",
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Cauți *prețul vechi*",
+    "pe etichetă sau pe site",
+    "2. Verifici istoricul",
+    "pe un comparator",
+    "3. Suma o decizi",
+    "înainte de reducere"
+   ],
+   "size": 68,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Te-au *păcălit*?",
+   "lines": [
+    "Reclamație la ANPC, online",
+    "Amenda pentru magazin:",
+    "20.000-100.000 lei"
+   ],
+   "pose": "point",
+   "d": 5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Întâi fondul de urgență,",
+    "apoi pun lunar sume mici",
+    "în Bitcoin pe *OKX*, licențiat MiCA."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ai prins vreodată",
+    "o *reducere falsă*?"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

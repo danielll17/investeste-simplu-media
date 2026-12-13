@@ -1,0 +1,154 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Ai primit tichete cadou de Crăciun? Mihai le-a dat pe un parfum de 500 lei. 🎁\nCe faci cu tichetele cadou: 7 din 10 angajatori dau beneficii de sărbători, iar tichetele au luat locul primelor în bani (eJobs, nov. 2026). Le folosești pe cumpărăturile pe care oricum le faceai, iar banii rămași în cont îi muți în economii.\nTu ce primești de la firmă de Crăciun? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#tichetecadou",
+  "#craciun",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "arms_up",
+  "ana": "think",
+  "big": "Tichete de 500 lei. Dispărute într-o oră.",
+  "big_size": 58,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Am primit tichete cadou de la firmă! 🎉"
+    ],
+    [
+     "ana",
+     "Și ce faci cu ele?"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Mi-am luat un parfum. Erau „bani gratis”."
+    ],
+    [
+     "ana",
+     "Gratis? Erau *prima* ta."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CRĂCIUN 2026",
+   "words": [
+    "7 din 10 firme",
+    "dau beneficii de sărbători",
+    "*Tichetele* au luat locul",
+    "primelor în bani"
+   ],
+   "size": 64,
+   "sub": "Sondaj eJobs, noiembrie 2026",
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* ne ajută",
+    "enorm. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "jar",
+   "narr": "Exemplu ipotetic",
+   "say": [
+    [
+     "ana",
+     "Eu am luat cu ele *mâncarea* de Crăciun."
+    ],
+    [
+     "mihai",
+     "Pe care oricum o cumpărai..."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "smirk",
+   "say": [
+    [
+     "ana",
+     "Exact. *500 lei* rămași în cont → economii."
+    ],
+    [
+     "mihai",
+     "Deci tichetele = bani puși deoparte."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Te uiți când *expiră*",
+    "2. Le dai pe ce cumpărai",
+    "oricum (mâncare, haine)",
+    "3. Suma economisită:",
+    "transfer în economii"
+   ],
+   "size": 64,
+   "d": 7
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "arms_up",
+   "say": [
+    [
+     "mihai",
+     "Data viitoare: întâi lista, apoi tichetele."
+    ],
+    [
+     "ana",
+     "Și parfumul, din bugetul de ieșiri. 😄"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ce primești",
+    "de la firmă",
+    "de *Crăciun*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

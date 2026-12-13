@@ -1,0 +1,36 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Dacă banca dă faliment, îți pierzi <span class=\"accent\">toți</span> banii.”",
+   "sub": "MIT SAU ADEVĂR?<br>Slide 3: suma pe care statul ți-o dă&nbsp;înapoi&nbsp;👇"
+  },
+  {
+   "type": "text",
+   "title": "Mit, în mare parte",
+   "text": "În România, banii din conturi și depozite sunt garantați de <span class=\"accent\">FGDB</span>, Fondul de Garantare a Depozitelor Bancare.<br><br>Dacă banca nu mai poate plăti, primești banii de la fond, nu de la&nbsp;bancă."
+  },
+  {
+   "type": "text",
+   "title": "Cât e garantat",
+   "text": "Până la <span class=\"accent\">100.000 €</span> (echivalent în lei), de persoană, la fiecare&nbsp;bancă.<br><br>Plata începe în maximum 7 zile lucrătoare.<br><br><small style='font-size:30px;color:#9a958a'>Sursa: FGDB, prin Playtech, sept.&nbsp;2026.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "Plafonul e pe <span class=\"accent\">bancă</span>, nu pe cont: toate conturile tale de la aceeași bancă se&nbsp;adună.<br><br>Ce trece de 100.000 € nu e garantat automat. Îl recuperezi greu, prin procedura de&nbsp;faliment."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "1. Peste 100.000 €? Îi împarți la <span class=\"accent\">două&nbsp;bănci</span>.<br>2. Verifici că banca ta e participantă la FGDB.<br>3. Nu scoți banii cash „ca să fie în siguranță”: acasă nu-i garantează&nbsp;nimeni."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce credeai?",
+   "text": "Dacă banca dă faliment, pierzi tot: <span class=\"accent\">mit sau adevăr?</span><br><br>Scrie MIT sau ADEVĂR și de ce 👇<br><br>Dacă ți-a fost util, un follow mă ajută enorm. În fiecare zi, un mit despre&nbsp;bani&nbsp;🙂"
+  }
+ ]
+}
