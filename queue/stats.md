@@ -236,3 +236,15 @@ Concluzii:
 - E1 după 2 postări (fumat 222, mașina 463): mașina, un cost pe care îl are toată lumea, a mers dublu. Azi: Crăciunul de fapt (~2.500 lei), subiect căutat săptămâna asta.
 - Om-băț stă la 100-300 când tema nu e o pierdere mare și certă (salariul real 279, retur 107); doar curentul (609) a rupt. Azi: reducerile false de Crăciun, legate de cumpărăturile pe care omul le face acum.
 - Creșterea zilnică e +3-5 de 4 zile; fără știre mare, urmăritorii nu vin. IG rămâne aproape mort (1-31 views).
+
+## Rezumat săptămâna 7 - 13 dec 2026 (analiza de duminică; Metricool are date până pe 12 dec, postările din 13 dec intră în citirea de mâine)
+Urmăritori: TikTok 577 → 663 (+86; pe zile +59, +12, +5, +4, +3, +3). Instagram: 1 → 2.
+TT: 22 de postări, 7.699 views, mediana 278 (185 săptămâna trecută), 86 like, 9 comentarii, 11 distribuiri. Salvări: nu le raportează Metricool pentru cont.
+IG: 21 de REEL-uri, 307 views, mediana 5. Conversii OKX: necunoscute (ultima cifră de la Daniel: 0, pe 6 dec).
+Top 3 TT: mit „bursa e un cazinou” (10 dec) 1.024 · Ion & Maria bani în cuplu (8 dec) 703, 16 like, 3 distribuiri · factura la curent (10 dec) 609. Top IG: SMS fals de la curier (Mihai & Ana) 108 · împrumut unui prieten 60 · cerere de mărire 31.
+Mediană TT pe format: mituri E2 408 (n=6) · cât costă E1 343 (n=2) · știre 276 (n=3) · bandă desenată 269 (n=3) · om-băț 256 (n=7) · Bitcoin în 60 s E3 439 (n=1).
+Mediană TT pe oră: 12:00 408 · 18:00 269 · 19:00 392 (n=2, știre + E3) · 08:00 241. Metricool best time TT: 10:00 (1.089-1.471) > 18:00 > 12:00; IG 10-12, apoi 18.
+Teste: F-final (carusele) 290 vs F-mijloc (clipuri) 241, diferența e de format, regula rămâne. IG cu OKX mediana 4 vs fără OKX 5 (fără diferență clară; Mihai & Ana face diferența). Comentarii: 7 din 9 la mitul despre aur.
+Urmăritori aduși: 7 dec +59 (coada Bitcoin 42k + prag 500, mit chirie); 8 dec +12 (Ion & Maria cuplu); 9-12 dec +3-5 pe zi, indiferent de views (mit bursa 1.024 → +4).
+Decizii: vezi queue/strategy.md, „Istoric decizii” 2026-12-13 (E1 și E2 devin reguli, E3 oprit, om-băț la 10:00, E5 sunet pe carusele, E6 mituri numerotate cu teaser).
+Grafic: queue/urmaritori_2026-12-13.png.
