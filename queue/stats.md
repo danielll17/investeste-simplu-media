@@ -248,3 +248,23 @@ Teste: F-final (carusele) 290 vs F-mijloc (clipuri) 241, diferența e de format,
 Urmăritori aduși: 7 dec +59 (coada Bitcoin 42k + prag 500, mit chirie); 8 dec +12 (Ion & Maria cuplu); 9-12 dec +3-5 pe zi, indiferent de views (mit bursa 1.024 → +4).
 Decizii: vezi queue/strategy.md, „Istoric decizii” 2026-12-13 (E1 și E2 devin reguli, E3 oprit, om-băț la 10:00, E5 sunet pe carusele, E6 mituri numerotate cu teaser).
 Grafic: queue/urmaritori_2026-12-13.png.
+
+## Citire 2026-12-14 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-10 | mit: bursa e un cazinou | carusel E2 | E2, F-final, Q-deschisă | TT 1.024 (6 like) | 0 | 0 | TT +4
+2026-12-11 | mit: aurul nu pierde niciodată | carusel E2 | E2, F-final, Q-deschisă | TT 531 (5 like) | 3 | 7 | TT +3
+2026-12-11 | brut vs net | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 17 | 0 | 0 | -
+2026-12-12 | salariul real -1,5% (INS) | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 283 (2 like) · IG 19 | 0 | 0 | TT +3
+2026-12-12 | mit: Bitcoin e Ponzi | carusel E2 | E2, F-final, Q-deschisă | TT 384 (1 like) | 0 | 0 | TT +3
+2026-12-12 | Revelion pe card | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 6 | 0 | 0 | -
+2026-12-12 | darul la nuntă 6.000 lei | bandă desenată (IG fără OKX) | F-final, Q-deschisă | TT 434 (2 like) · IG 7 | 0 | 0 | TT +3
+2026-12-13 | reduceri false de Crăciun | om-băț (OKX doar IG) | H-forte, F-mijloc, Q-deschisă | TT 260 (1 like) · IG 2 | 0 | 0 | TT +4
+2026-12-13 | mit #7: banca dă faliment (FGDB) | carusel E2 | E2, F-final, Q-deschisă | TT 470 (3 like) | 0 | 0 | TT +4
+2026-12-13 | tichete cadou | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 9 | 0 | 0 | -
+2026-12-13 | Crăciunul costă ~2.500 lei (E1) | carusel E1 + IG REEL (fără OKX) | E1, H-forte, F-final | TT 202 (la ~14h, 3 like) · IG 0 | 0 | 0 | TT +4
+Urmăritori: TikTok 667 (+4 pe 13 dec; 663 → 667). Instagram: reel-urile din 11-13 dec fac 0-19 views (IGRE23).
+
+Concluzii:
+- Miturile rămân cel mai sigur format zilnic: banca/FGDB 470 în <24h, Ponzi a urcat 290 → 384. Mediana E2 pe 7 postări ~470. Azi începe E6 (MITUL #8 cu teaser pentru mâine).
+- Banda Ion & Maria cu nunta a urcat 247 → 434 în a doua zi: subiectele de familie/cuplu au coadă lungă. Om-băț a stat iar la 260-283: E4 (10:00) trebuie să dea o temă de pierdere mare și certă, cu sursă oficială.
+- IG: om-băț cu salariul real a făcut 19, peste Mihai & Ana în ziua aceea (6); toate sub 20, pragul de 10 rămâne greu de trecut constant.

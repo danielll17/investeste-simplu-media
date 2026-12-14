@@ -1,0 +1,154 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai joacă 50 lei pe săptămână la loto. Șansa lui: 1 la 13.983.816. 🎟️\nCare e șansa să câștigi la Loto 6/49: o variantă are 1 șansă din aproape 14 milioane. Cu o variantă pe săptămână, ai avea nevoie în medie de ~269.000 de ani. Ana îi propune altceva: loto doar din bugetul de distracție, cu plafon, iar aceeași sumă și în economii.\nTu joci la loto de sărbători? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#loto",
+  "#bani",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "arms_up",
+  "ana": "think",
+  "big": "1 șansă din 13.983.816",
+  "big_size": 72,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Am jucat 50 lei la loto! Iese reportul! 🎟️"
+    ],
+    [
+     "ana",
+     "Știi ce șansă ai?"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Păi... 50 la sută. Iese sau nu iese."
+    ],
+    [
+     "ana",
+     "Ai *1 din 14 milioane*. 😅"
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "LOTO 6/49, CALCULAT",
+   "words": [
+    "1 variantă =",
+    "*1 șansă* din",
+    "13.983.816"
+   ],
+   "size": 96,
+   "sub": "Combinații de 49 de numere luate câte 6",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "smirk",
+   "narr": "Calcul pe medie",
+   "say": [
+    [
+     "ana",
+     "O variantă pe săptămână: ~*269.000 de ani*."
+    ],
+    [
+     "mihai",
+     "Până atunci se scumpește și biletul..."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "jar",
+   "narr": "Exemplu ipotetic",
+   "say": [
+    [
+     "ana",
+     "50 lei pe săptămână = *2.600 lei* pe an."
+    ],
+    [
+     "mihai",
+     "Cât un concediu, nu?"
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Loto doar din",
+    "*bugetul de distracție*",
+    "2. Plafon pe lună,",
+    "fără „încă un bilet”",
+    "3. Aceeași sumă:",
+    "transfer în economii"
+   ],
+   "size": 64,
+   "d": 7
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "arms_up",
+   "say": [
+    [
+     "mihai",
+     "Bine: 20 lei la loto, 20 lei în pușculiță."
+    ],
+    [
+     "ana",
+     "Așa da. Jumătate o păstrezi sigur. 😄"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu joci la loto",
+    "*de sărbători?*"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

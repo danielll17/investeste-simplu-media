@@ -1,0 +1,12 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {"type": "cover", "title": "Drumul acasă de Crăciun, cu trenul, pentru 4&nbsp;oameni: <span class=\"accent\">896&nbsp;lei</span>.", "sub": "CÂT COSTĂ DE FAPT<br>Biletele s-au scumpit de ieri. Slide 4: trenul vs&nbsp;mașina&nbsp;👇"},
+  {"type": "text", "title": "Ce s-a schimbat", "text": "De pe 13 decembrie, biletele de tren sunt în medie cu <span class=\"accent\">6,6%</span> mai scumpe, la toți&nbsp;operatorii.<br><br>Decizia CFR Călători nr.&nbsp;197/2026.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Sursa: Gazeta de Sud, Club Feroviar, 3&nbsp;dec.&nbsp;2026.</small>"},
+  {"type": "text", "title": "Prețuri noi", "text": "Clasa a II-a, un drum, de&nbsp;persoană:<br><br>București–Constanța, IC: 105 → <b>112 lei</b><br>București–Brașov, IC: 85 → <b>90,50 lei</b><br>București–Brașov, IR: 75 → <b>80 lei</b>"},
+  {"type": "text", "title": "Familia de 4, spre Constanța", "text": "Trenul IC: 112 × 2 drumuri × 4 oameni = <span class=\"accent\">896&nbsp;lei</span>.<br><br>Mașina: ~450 km dus-întors, 7 l/100 km, benzina 8,95 lei = <span class=\"accent\">~282&nbsp;lei</span>, plus taxa de&nbsp;pod.<br><br><small style='font-size:30px;color:#9a958a'>Consum: exemplu ipotetic. Benzina: media națională, 13 dec. 2026 (pretcarburant.ro, date ANPC).</small>"},
+  {"type": "text", "title": "Singur, invers", "text": "1 om cu trenul: <b>224 lei</b> dus-întors.<br>1 om cu mașina: tot <b>~282 lei</b>, plus&nbsp;uzura.<br><br>Trenul câștigă când ești singur. Mașina, când sunteți <span class=\"accent\">mai&nbsp;mulți</span>."},
+  {"type": "step", "num": "✓", "title": "Ce faci tu", "text": "1. Calculezi <span class=\"accent\">pe persoană</span>, nu pe&nbsp;bilet.<br>2. Student sau pensionar? Întrebi de reduceri înainte să&nbsp;cumperi.<br>3. Cu mașina: împarți benzina cu cine merge în aceeași&nbsp;direcție."},
+  {"type": "text", "title": "Tu cum mergi?", "text": "De sărbători mergi acasă cu <span class=\"accent\">trenul, mașina sau autocarul?</span><br><br>Scrie în comentarii 👇<br><br>Vrei să afli cât costă de fapt și alte lucruri? Un follow mă ajută enorm&nbsp;🙂"}
+ ]
+}

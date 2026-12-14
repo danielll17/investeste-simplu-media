@@ -1,0 +1,127 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Arunci la gunoi 69 kg de mâncare pe an. 🗑️\nCât risipim: în UE, fiecare om aruncă acasă în medie 69 kg de mâncare pe an (Eurostat, 2024). La 3 oameni în casă sunt ~207 kg; la un preț ipotetic de 15 lei/kg, ~3.100 lei pe an. Cum reduci risipa alimentară: poză la frigider înainte de cumpărături, listă pentru 3-4 zile, resturile la congelator. Banii salvați: întâi fondul de urgență, apoi îi pui la treabă. Link în bio.\nCe arunci cel mai des? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#risipaalimentara",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "RISIPA DIN CASA TA",
+  "words": [
+   "*69 kg* de mâncare",
+   "la gunoi.",
+   "De om, pe an."
+  ],
+  "size": 92,
+  "sub": "Media în UE, Eurostat 2024 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "69 kg de mâncare",
+   "title2": "pe an, la gunoi.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Media în *UE*:",
+   "lines": [
+    "69 kg de om, pe an,",
+    "aruncate de acasă",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "think",
+   "d": 5
+  },
+  {
+   "type": "flow",
+   "title": "Exemplu ipotetic:",
+   "boxes": [
+    "3 oameni × 69 kg",
+    "= 207 kg pe an",
+    "× 15 lei/kg = ~3.100 lei"
+   ],
+   "highlight": 2,
+   "stamp": "RISIPĂ",
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "De *sărbători*:",
+   "lines": [
+    "Gătim pentru 10,",
+    "mâncăm cât pentru 6",
+    "Restul se strică"
+   ],
+   "pose": "shrug",
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. *Poză la frigider*",
+    "înainte de cumpărături",
+    "2. Listă pentru 3-4 zile,",
+    "nu pentru 2 săptămâni",
+    "3. Resturile la congelator,",
+    "cu data pe cutie"
+   ],
+   "size": 66,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Citește *eticheta*:",
+   "lines": [
+    "„Până la”: nu după dată",
+    "„De preferință”:",
+    "de obicei încă e bună"
+   ],
+   "pose": "point",
+   "d": 5.5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Banii salvați: întâi",
+    "fondul de urgență,",
+    "lunar, Bitcoin pe *OKX*."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ce arunci",
+    "*cel mai des*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}
