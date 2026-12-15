@@ -1,0 +1,41 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Cu salariu mic nu are rost să <span class=\"accent\">economisești</span>.”",
+   "sub": "MITUL #9 · MIT SAU ADEVĂR?<br>Slide 4: ce faci cu 100&nbsp;lei pe&nbsp;lună&nbsp;👇"
+  },
+  {
+   "type": "text",
+   "title": "Mit",
+   "text": "Tocmai cu salariu mic contează <span class=\"accent\">cel mai mult</span>.<br><br>Fără nimic pus deoparte, orice urgență mică te împinge spre un&nbsp;împrumut.<br><br>La final te întreb ceva 👀"
+  },
+  {
+   "type": "text",
+   "title": "Cifrele",
+   "text": "Salariul minim, din iulie&nbsp;2026:<br><br>4.325 lei brut<br><b>~2.699 lei</b> în mână<br><br>5% din el = ~135 lei pe&nbsp;lună.<br><br><small style='font-size:30px;color:#9a958a'>Sursa: HG privind salariul minim, calcul net Wall-Street.ro&nbsp;(2026).</small>"
+  },
+  {
+   "type": "text",
+   "title": "100 lei pe lună",
+   "text": "După 1 an: <b>1.200 lei</b><br>După 3 ani: <b>3.600 lei</b><br><br>Nu te face bogat. Dar plătește mașina de spălat stricată fără <span class=\"accent\">credit rapid</span>.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic, fără dobândă.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "Dacă nu-ți ajung banii de chirie și mâncare, acolo e problema&nbsp;întâi: venit mai mare, cheltuieli fixe mai&nbsp;mici.<br><br>Dar 0 lei puși deoparte nu e o sumă mică. E <span class=\"accent\">zero plasă de siguranță</span>."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "1. Transfer automat în ziua salariului: 50 sau 100&nbsp;lei, <span class=\"accent\">oricât de puțin</span>.<br>2. Cont de economii separat, fără&nbsp;card.<br>3. La fiecare mărire, jumătate merge&nbsp;acolo."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce credeai?",
+   "text": "Cu salariu mic nu are rost să economisești: <span class=\"accent\">mit sau adevăr?</span><br><br>Scrie MIT sau ADEVĂR și de ce&nbsp;👇<br><br>Mâine, mitul #10: „Pensia de la stat o să-mi ajungă.” Follow ca să nu-l pierzi&nbsp;🙂"
+  }
+ ]
+}

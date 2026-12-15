@@ -1,0 +1,127 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Fiecare grad în plus la centrală te costă ~370 lei pe an. 🔥\nCum reduci factura la gaze: un grad mai puțin = ~7% mai puțină energie pentru încălzire, ~70 € pe an în medie în UE (Comisia Europeană, AIE). De la 24 la 21 de grade: ~1.100 lei pe an, estimare. Întâi fondul de urgență, apoi îi pui la treabă. Link în bio.\nLa câte grade ții în casă? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#facturagaze",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "CENTRALA DIN CASA TA",
+  "words": [
+   "Fiecare *grad* în plus",
+   "te costă",
+   "~370 lei pe an."
+  ],
+  "size": 92,
+  "sub": "Estimare Comisia Europeană 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Ții 24 de grade în casă?",
+   "title2": "Plătești în plus.",
+   "pose": "sad",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Comisia *Europeană*:",
+   "lines": [
+    "Un grad mai puțin =",
+    "~7% mai puțină energie",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "point",
+   "d": 5
+  },
+  {
+   "type": "flow",
+   "title": "Estimare, medie UE:",
+   "boxes": [
+    "1 grad ≈ 70 € pe an",
+    "≈ 370 lei pe an",
+    "24 → 21 de grade ≈ 1.100 lei"
+   ],
+   "highlight": 2,
+   "stamp": "RISIPĂ",
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "Unde fuge *căldura*:",
+   "lines": [
+    "Geam rabatat ore întregi",
+    "Calorifer acoperit",
+    "Centrala la fel când pleci"
+   ],
+   "pose": "shrug",
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. *20-21 de grade* ziua,",
+    "mai puțin noaptea",
+    "2. Aerisești 5-10 minute,",
+    "cu geamul larg deschis",
+    "3. Când pleci de acasă,",
+    "scazi termostatul"
+   ],
+   "size": 66,
+   "d": 7
+  },
+  {
+   "type": "text",
+   "title": "Și pe *factură*:",
+   "lines": [
+    "Uită-te la lei/kWh",
+    "Compari ofertele pe",
+    "posf.ro (ANRE)"
+   ],
+   "pose": "point",
+   "d": 5.5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Banii economisiți: întâi",
+    "fondul de urgență, apoi",
+    "lunar, Bitcoin pe *OKX*."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "La câte grade",
+    "ții *în casă*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

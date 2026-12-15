@@ -1,0 +1,154 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "„Sunt de la bancă. Mutați banii într-un cont sigur.” Mihai aproape a făcut-o. 📞\nCum recunoști apelul fals de la bancă: escrocii spun că cineva a luat un credit pe numele tău și îți cer să muți banii sau să faci un credit „ca să-i protejezi”. DNSC avertizează: banca și Poliția nu-ți cer asta niciodată. Închizi și suni tu la numărul de pe card.\nȚie ți s-a întâmplat? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#frauda",
+  "#banca",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "phone",
+  "ana": "wow",
+  "big": "„Mutați banii într-un cont sigur.”",
+  "big_size": 66,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Alo? Da, eu sunt. De la bancă?"
+    ],
+    [
+     "ana",
+     "Cine te sună la ora asta?"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Zice că cineva a luat un credit pe numele meu! 😱"
+    ],
+    [
+     "ana",
+     "Și ce vrea să faci?"
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "Să mut banii într-un cont sigur. Acum."
+    ],
+    [
+     "ana",
+     "Închide. Imediat."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "DNSC AVERTIZEAZĂ",
+   "words": [
+    "Banca și Poliția",
+    "*nu-ți cer niciodată*",
+    "să muți banii",
+    "sau să iei credit"
+   ],
+   "size": 82,
+   "sub": "ca să „protejezi” banii",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "narr": "Cum te prind",
+   "say": [
+    [
+     "ana",
+     "Număr care pare al băncii, panică, grabă."
+    ],
+    [
+     "mihai",
+     "Știau și CNP-ul meu..."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. *Închizi*, fără discuții",
+    "2. Suni tu la banca ta,",
+    "la numărul de pe card",
+    "3. Ai dat date? Suni banca",
+    "imediat, apoi 1911 (DNSC)",
+    "și Poliția"
+   ],
+   "size": 62,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "arms_up",
+   "say": [
+    [
+     "mihai",
+     "Am sunat la bancă. Niciun credit. 😮‍💨"
+    ],
+    [
+     "ana",
+     "Banii tăi sunt deja în contul sigur: al tău."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Te-a sunat vreodată",
+    "*„banca”*?"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

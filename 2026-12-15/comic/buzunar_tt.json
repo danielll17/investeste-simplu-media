@@ -1,0 +1,198 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria · Banii de buzunar",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Nepotul vrea <span class=\"accent\">50 de lei</span> pe săptămână. „Toți colegii primesc!”",
+   "narr": "Ion și Maria nu se înțeleg: îi dau bani când cere sau&nbsp;nu?",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "hips"
+   ]
+  },
+  {
+   "narr": "Seara, după ce pleacă nepotul. La final te întreb ceva 👀",
+   "say": [
+    [
+     "l",
+     "Îi dau când cere. E nepotul nostru."
+    ],
+    [
+     "r",
+     "Și așa învață doar că banii vin când ceri."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "shrug"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Planul făcut cu părinții lui (10 ani)",
+    "v": "30 lei / săptămână",
+    "rows": [
+     [
+      "De cheltuit",
+      "15 lei",
+      ""
+     ],
+     [
+      "Pus deoparte",
+      "12 lei",
+      "ok"
+     ],
+     [
+      "De dăruit",
+      "3 lei",
+      ""
+     ]
+    ]
+   },
+   "narr": "Exemplu ipotetic. Suma o alegi după bugetul casei.",
+   "say": [
+    [
+     "r",
+     "Trei borcane. Aceeași zi, în fiecare săptămână."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Și dacă îi dă pe prostii în prima zi?"
+    ],
+    [
+     "r",
+     "Atunci așteaptă până săptămâna viitoare. Asta e lecția."
+    ]
+   ],
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Greu de privit..."
+    ],
+    [
+     "r",
+     "Mai ieftin acum, cu 15 lei, decât la 30 de ani, cu cardul de credit."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "După 1 an, borcanul de economii",
+    "v": "~686 lei",
+    "rows": [
+     [
+      "12 lei × 52 săpt.",
+      "624 lei",
+      ""
+     ],
+     [
+      "Bonus 10%",
+      "~62 lei",
+      "ok"
+     ]
+    ]
+   },
+   "narr": "Exemplu ipotetic. Bonusul de 10% îl dau bunicii la final de an, ca o dobândă.",
+   "say": [
+    [
+     "l",
+     "Îi dăm și dobândă?!"
+    ]
+   ],
+   "mihai": [
+    "surprised",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "hips"
+   ]
+  },
+  {
+   "title": "Ce fac Ion și Maria: <span class=\"accent\">sumă fixă, nu „când cere”.</span>",
+   "opts": "<span class=\"accent\">1.</span> Aceeași sumă, în aceeași zi a săptămânii.<br><span class=\"accent\">2.</span> Trei borcane: cheltuie, pune deoparte, dăruiește.<br><span class=\"accent\">3.</span> Nu-l salvează când rămâne fără&nbsp;bani.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Bine. Dar mie cine îmi dă 10%?"
+    ],
+    [
+     "r",
+     "Nimeni. Dar tu ai învățat la 60 de ani. El învață la 10. 😄"
+    ]
+   ],
+   "mihai": [
+    "shrug",
+    "shrug"
+   ],
+   "ana": [
+    "excited",
+    "hips"
+   ]
+  },
+  {
+   "title": "Voi dați bani de buzunar copiilor? <span class=\"accent\">Cât?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ]
+}

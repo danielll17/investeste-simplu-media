@@ -268,3 +268,18 @@ Concluzii:
 - Miturile rămân cel mai sigur format zilnic: banca/FGDB 470 în <24h, Ponzi a urcat 290 → 384. Mediana E2 pe 7 postări ~470. Azi începe E6 (MITUL #8 cu teaser pentru mâine).
 - Banda Ion & Maria cu nunta a urcat 247 → 434 în a doua zi: subiectele de familie/cuplu au coadă lungă. Om-băț a stat iar la 260-283: E4 (10:00) trebuie să dea o temă de pierdere mare și certă, cu sursă oficială.
 - IG: om-băț cu salariul real a făcut 19, peste Mihai & Ana în ziua aceea (6); toate sub 20, pragul de 10 rămâne greu de trecut constant.
+
+## Citire 2026-12-15 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-13 | Crăciunul costă ~2.500 lei (E1) | carusel E1 + IG REEL (fără OKX) | E1, H-forte, F-final | TT 460 (4 like) · IG 11 | 0 | 0 | TT +4
+2026-12-13 | tichete cadou | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 11 | 0 | 0 | -
+2026-12-14 | risipa de mâncare 69 kg (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc, Q-deschisă | TT 181 (la ~20h, 1 like) · IG 2 | 0 | 0 | TT +2
+2026-12-14 | mit #8: casele nu se ieftinesc | carusel E2/E6 | E2, E6, E5 S-fără, F-final | TT 310 (la ~18h, 4 like) | 0 | 0 | TT +2
+2026-12-14 | loto 6/49 | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 0 | 0 | 0 | -
+2026-12-14 | drumul cu trenul 896 lei (E1) | carusel E1 + IG REEL (fără OKX) | E1, E5 S-fără, F-final | TT 257 (la ~14h, 1 like) · IG 1 | 0 | 0 | TT +2
+Urmăritori: TikTok 669 (+2 pe 14 dec; 667 → 669). Instagram 2.
+
+Concluzii:
+- E4 ziua 1: om-băț la 10:00 a făcut 181 în ~20h, sub mediana veche de la 08:00 (241); risipa nu e o pierdere pe care omul o simte în factură. Azi: căldura din casă (fiecare grad ≈ 370 lei/an, estimare CE/AIE), o cheltuială pe care o are toată lumea iarna.
+- E6 ziua 1: mitul #8 cu teaser (310 la ~18h) și doar +2 urmăritori; prea devreme pentru o concluzie. Atenție: slide-ul 7 din 14 dec a ieșit cu textul teaserului dublat (bug de editare în JSON), azi verificat vizual.
+- E1 Crăciunul a urcat 202 → 460 în a doua zi: caruselele de seară au coadă de 24-48h, se judecă după 2 zile, nu după 14h.
