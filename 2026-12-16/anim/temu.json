@@ -1,0 +1,127 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Fiecare colet de pe Temu te costă ~41 lei în plus. 📦\nTaxe la colete din afara UE: din 1 ianuarie 2026, 25 lei pe fiecare colet sub 150 €, iar din 1 iulie 2026 încă 3 € taxă vamală pe fiecare categorie de produse (Consiliul UE). Comanda de 30 lei cu un tricou și un ceas ajunge la ~87 lei. Banii economisiți: întâi fondul de urgență, apoi îi pui la treabă. Link în bio.\nMai comanzi de pe Temu după taxe? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#temu",
+  "#cumparaturionline",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "TEMU, SHEIN, ALIEXPRESS",
+  "words": [
+   "Fiecare *colet*",
+   "te costă ~41 lei",
+   "în plus."
+  ],
+  "size": 96,
+  "sub": "Taxele din 2026 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Comanzi cadouri de pe Temu?",
+   "title2": "Uită-te întâi la taxe.",
+   "pose": "think",
+   "prop": "bills"
+  },
+  {
+   "type": "text",
+   "title": "Din *1 ianuarie 2026*:",
+   "lines": [
+    "25 lei pe fiecare colet",
+    "sub 150 €, din afara UE",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "point",
+   "d": 5
+  },
+  {
+   "type": "text",
+   "title": "Din *1 iulie 2026*:",
+   "lines": [
+    "+3 € taxă vamală UE",
+    "pe fiecare categorie",
+    "de produse din colet"
+   ],
+   "pose": "wow",
+   "d": 5
+  },
+  {
+   "type": "flow",
+   "title": "Un colet, o categorie:",
+   "boxes": [
+    "25 lei, taxa României",
+    "+ 3 € ≈ 16 lei, taxa UE",
+    "≈ 41 lei în plus"
+   ],
+   "highlight": 2,
+   "stamp": "TAXE",
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "Coș de *30 lei*:",
+   "lines": [
+    "tricou și ceas:",
+    "2 categorii, taxe 57 lei",
+    "total: ~87 lei"
+   ],
+   "pose": "sad",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Comanzi *tot odată*,",
+    "nu cinci colete mici",
+    "2. Compari cu un magazin",
+    "din UE, fără taxă vamală",
+    "3. Pui taxele în preț,",
+    "înainte de „Plătește”"
+   ],
+   "size": 64,
+   "d": 7
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Banii salvați: întâi",
+    "fondul de urgență, apoi",
+    "sume mici lunar pe *OKX*."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Mai comanzi",
+    "de pe *Temu*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

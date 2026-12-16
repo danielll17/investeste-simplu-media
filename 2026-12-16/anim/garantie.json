@@ -1,0 +1,153 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai voia să dea 350 lei pe garanția extinsă la televizor. Ana: „Ai deja 2 ani, gratis.” 📺\nGaranția legală la produse noi: vânzătorul răspunde 2 ani pentru defecte (OUG 140/2021), reparația se face în maximum 15 zile, iar în primul an el trebuie să dovedească că defectul e din vina ta. Garanția extinsă contează doar după anul 2.\nTu ai plătit vreodată garanție extinsă? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#garantie",
+  "#cumparaturi",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wallet",
+  "ana": "wow",
+  "big": "„Garanție extinsă? Doar 350 lei.”",
+  "big_size": 66,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Iau televizorul de 2.500 lei. 📺"
+    ],
+    [
+     "ana",
+     "Și vânzătorul ce-ți mai oferă?"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "Garanție extinsă: doar 350 lei!"
+    ],
+    [
+     "ana",
+     "Stai. Ai deja 2 ani. Gratis."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "LEGEA (OUG 140/2021)",
+   "words": [
+    "Produs nou =",
+    "*2 ani* garanție",
+    "de la vânzător"
+   ],
+   "size": 90,
+   "sub": "Gratis, la orice produs nou",
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "narr": "Ce mai scrie în lege",
+   "say": [
+    [
+     "ana",
+     "Reparația: maximum 15 zile."
+    ],
+    [
+     "mihai",
+     "Și dacă se strică după 8 luni?"
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "point",
+   "say": [
+    [
+     "ana",
+     "Primul an, vânzătorul dovedește că e vina ta."
+    ],
+    [
+     "mihai",
+     "Deci nu eu trebuie să dovedesc. 😮"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Păstrezi *bonul*",
+    "(o poză în telefon)",
+    "2. La garanția extinsă, citești",
+    "ce acoperă după anul 2",
+    "3. N-o plătești",
+    "doar de frică"
+   ],
+   "size": 62,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Am păstrat 350 de lei! 🙌"
+    ],
+    [
+     "ana",
+     "Puși deoparte, nu pe alt gadget."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ai plătit vreodată",
+    "*garanție extinsă*?"
+   ],
+   "size": 92,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

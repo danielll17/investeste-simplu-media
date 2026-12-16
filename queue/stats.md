@@ -283,3 +283,19 @@ Concluzii:
 - E4 ziua 1: om-băț la 10:00 a făcut 181 în ~20h, sub mediana veche de la 08:00 (241); risipa nu e o pierdere pe care omul o simte în factură. Azi: căldura din casă (fiecare grad ≈ 370 lei/an, estimare CE/AIE), o cheltuială pe care o are toată lumea iarna.
 - E6 ziua 1: mitul #8 cu teaser (310 la ~18h) și doar +2 urmăritori; prea devreme pentru o concluzie. Atenție: slide-ul 7 din 14 dec a ieșit cu textul teaserului dublat (bug de editare în JSON), azi verificat vizual.
 - E1 Crăciunul a urcat 202 → 460 în a doua zi: caruselele de seară au coadă de 24-48h, se judecă după 2 zile, nu după 14h.
+
+## Citire 2026-12-16 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-14 | risipa de mâncare 69 kg (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc, Q-deschisă | TT 230 (1 like) · IG 2 | 0 | 0 | TT +2
+2026-12-14 | mit #8: casele nu se ieftinesc | carusel E2/E6 | E2, E6, E5 S-fără, F-final | TT 378 (4 like) | 0 | 0 | TT +2
+2026-12-14 | drumul cu trenul 896 lei (E1) | carusel E1 + IG REEL (fără OKX) | E1, E5 S-fără, F-final | TT 288 (1 like) · IG 1 | 0 | 0 | TT +2
+2026-12-14 | loto 6/49 | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 1 | 0 | 0 | -
+2026-12-15 | căldura din casă ~370 lei/grad (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc, Q-deschisă | TT 228 (la ~20h, 0 like) · IG 4 | 0 | 0 | TT +2
+2026-12-15 | mit #9: salariu mic | carusel E2/E6 | E2, E6, E5 S-sunet, F-final | TT 465 (la ~20h, 6 like) | 0 | 0 | TT +2
+2026-12-15 | apelul fals de la bancă | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 4 | 0 | 0 | -
+2026-12-15 | banii de buzunar | bandă desenată Ion & Maria (IG fără OKX) | E5 S-sunet, F-final | TT 257 (la ~14h, 2 like) · IG 0 | 0 | 0 | TT +2
+Urmăritori: TikTok 671 (+2 pe 15 dec; 669 → 671). Instagram: necitit azi (ultima cifră 2).
+
+Concluzii:
+- E4 după 2 zile: om-băț la 10:00 face 228-230, sub mediana veche de la 08:00 (241) și sub ținta 300. Teme de economisire „moale” (risipă, grade la centrală) nu opresc degetul. Azi: un nume mare (Temu) plus o taxă certă, oficială, pe care o plătește oricine comandă (~41 lei pe colet). Dacă și asta stă sub 250, pe 20 dec slotul devine carusel TOP 3.
+- E6: mitul #9 e cea mai bună postare a zilei (465 în ~20h), dar ziua a adus tot +2 urmăritori. Teaserul de mâine nu convertește încă views în follow; se judecă pe 20 dec.

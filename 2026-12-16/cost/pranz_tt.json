@@ -1,0 +1,41 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Prânzul în oraș te costă <span class=\"accent\">~8.000&nbsp;lei</span> pe&nbsp;an.",
+   "sub": "CÂT COSTĂ DE FAPT<br>Slide 4: cât rămâne cu pachetul de&nbsp;acasă&nbsp;👇"
+  },
+  {
+   "type": "text",
+   "title": "Prețul de azi",
+   "text": "Meniul zilei în București, 2026:<br><br>economic: 25-30 lei<br>standard: <b>31-39 lei</b><br>premium: 40-50 lei<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Sursa: bucharest.ro, mai&nbsp;2026.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Calculul",
+   "text": "35 lei × 21 de zile = <b>735 lei</b> pe&nbsp;lună.<br><br>× 11 luni (una e concediu) = <span class=\"accent\">8.085&nbsp;lei</span> pe&nbsp;an.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu cu 35 lei, mijlocul prețului standard.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Cu pachet de acasă",
+   "text": "Porție gătită acasă: ~12&nbsp;lei.<br>12 × 231 de zile = <b>2.772 lei</b> pe&nbsp;an.<br><br>Diferența: <span class=\"accent\">~5.300&nbsp;lei</span> pe&nbsp;an.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic, costul porției variază.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Nu tot sau nimic",
+   "text": "Pachet 3 zile din 5, în oraș 2&nbsp;zile:<br><br>rămân <b>~3.200 lei</b> pe&nbsp;an<br>și tot ieși la prânz cu&nbsp;colegii.<br><br><small style='font-size:30px;color:#9a958a'>Același exemplu ipotetic.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci tu",
+   "text": "1. Gătești duminica pentru <span class=\"accent\">3&nbsp;zile</span>.<br>2. Ai tichete de masă? Le folosești la cumpărăturile pentru&nbsp;pachet.<br>3. Diferența o muți în economii în ziua&nbsp;salariului."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegi?",
+   "text": "La prânz mănânci <span class=\"accent\">în oraș sau la&nbsp;pachet?</span><br><br>Scrie în comentarii 👇<br><br>Vrei să afli cât costă de fapt și alte lucruri? Un follow mă ajută enorm&nbsp;🙂"
+  }
+ ]
+}
