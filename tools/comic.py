@@ -132,6 +132,7 @@ h1{margin-top:30px;font-size:84px;font-weight:800;line-height:1.04;letter-spacin
 .card .t{font-size:28px;color:#9a958a;font-weight:600}.card .v{font-size:46px;font-weight:800;margin-top:6px}
 .card .row{display:flex;justify-content:space-between;margin-top:12px;font-size:30px;color:#5b574f}
 .card .ok{color:#2f9e5b;font-weight:800}
+.card .bad{color:#e23b3b;font-weight:800}
 .opts{font-size:46px;line-height:1.6;font-weight:600;margin-top:20px}
 .cta{display:inline-block;background:#f08a00;color:#fff;font-weight:800;font-size:40px;padding:22px 38px;border-radius:22px;align-self:flex-start;margin-top:26px;z-index:1}
 .disc{font-size:24px;color:#9a958a;margin-top:18px;z-index:1}

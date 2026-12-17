@@ -1,0 +1,161 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria · Casa părinților",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Casa părinților, nemoștenită de 3 ani: <span class=\"accent\">+1% la stat</span>.",
+   "narr": "Crăciunul la Ion și Maria. Fratele lui Ion întreabă iar de casa&nbsp;bătrânilor.",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "hips"
+   ]
+  },
+  {
+   "narr": "După masă, în bucătărie. La final te întreb ceva 👀",
+   "say": [
+    [
+     "l",
+     "Lasă, facem actele când o vindem."
+    ],
+    [
+     "r",
+     "Au trecut 3 ani. Acum ne costă în plus."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "shrug"
+   ],
+   "ana": [
+    "worried",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Casa de 300.000 lei (ipotetic)",
+    "v": "3.000 lei",
+    "rows": [
+     [
+      "Gata în 2 ani",
+      "0 lei",
+      "ok"
+     ],
+     [
+      "După 2 ani",
+      "1% = 3.000 lei",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Codul fiscal: 1% din valoarea casei dacă succesiunea e gata după 2 ani de la deces. Plus&nbsp;notarul.",
+   "say": [
+    [
+     "r",
+     "3.000 de lei. Pentru nimic."
+    ]
+   ],
+   "mihai": [
+    "surprised",
+    "down"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Și dacă nu facem deloc?"
+    ],
+    [
+     "r",
+     "Nu poți vinde casa. Și ne certăm la fiecare Crăciun."
+    ]
+   ],
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Ce acte ne trebuie?"
+    ],
+    [
+     "r",
+     "Certificatul de deces, actele de rudenie, actele casei, certificatul fiscal."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "title": "Ce fac Ion și Maria: <span class=\"accent\">la notar, în ianuarie.</span>",
+   "opts": "<span class=\"accent\">1.</span> Merg la un notar și deschid succesiunea.<br><span class=\"accent\">2.</span> Strâng actele: deces, rudenie, casa, certificatul fiscal.<br><span class=\"accent\">3.</span> Data viitoare: în 2 ani, nu „când&nbsp;vindem”.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Bine. Dar notarul cine-l plătește?"
+    ],
+    [
+     "r",
+     "Împărțim cu fratele tău. Mai bine decât 3.000 de lei la stat. 😄"
+    ]
+   ],
+   "mihai": [
+    "shrug",
+    "shrug"
+   ],
+   "ana": [
+    "excited",
+    "hips"
+   ]
+  },
+  {
+   "title": "Aveți o moștenire nefăcută în familie? <span class=\"accent\">De câți ani?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ],
+ "caption": "Casa părinților, nemoștenită de 3 ani: +1% la stat. 🏠\nCât costă succesiunea după 2 ani: dacă moștenirea nu e dezbătută și finalizată în 2 ani de la deces, Codul fiscal cere 1% din valoarea imobilelor. La o casă de 300.000 lei (exemplu ipotetic): 3.000 lei, plus notarul. În 2 ani: 0 lei impozit.\nAveți o moștenire nefăcută în familie? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊\n#succesiune #mostenire #educatiefinanciara"
+}

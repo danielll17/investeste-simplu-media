@@ -1,0 +1,127 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Motorina a trecut de 10 lei litrul. De ieri, +51 de bani. ⛽\nDe ce s-a scumpit motorina: de pe 16 decembrie, reducerea temporară de acciză a scăzut de la 25% la 10% (Ministerul Finanțelor), adică ~51 bani pe litru cu TVA. Plinul de 50 de litri: +25,50 lei. În București, aceeași motorină costă între 9,77 și 10,34 lei (Monitorul Prețurilor). Banii salvați la pompă: întâi fondul de urgență, apoi îi pui la treabă. Link în bio.\nCât dai pe lună pe carburant? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#motorina",
+  "#pretcarburant",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "DE IERI, LA POMPĂ",
+  "words": [
+   "Motorina a trecut",
+   "de *10 lei* litrul.",
+   "+51 bani, peste noapte."
+  ],
+  "size": 80,
+  "sub": "Cât te costă pe tine 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Faci plinul la motorină?",
+   "title2": "De ieri plătești mai mult.",
+   "pose": "wow",
+   "prop": "car"
+  },
+  {
+   "type": "text",
+   "title": "Ce s-a *schimbat*:",
+   "lines": [
+    "acciză redusă: 25% → 10%",
+    "+51 bani/litru, cu TVA",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "point",
+   "d": 5.5
+  },
+  {
+   "type": "text",
+   "title": "Plinul de *50 l*:",
+   "lines": [
+    "+25,50 lei la plin",
+    "Benzina: neschimbată",
+    "Sursa: Min. Finanțelor"
+   ],
+   "pose": "sad",
+   "prop": "car",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "flow",
+   "title": "Motorina în București:",
+   "boxes": [
+    "Cea mai ieftină: 9,77 lei/l",
+    "Cea mai scumpă: 10,34 lei/l",
+    "28,50 lei diferență la plin"
+   ],
+   "highlight": 2,
+   "d": 6.5
+  },
+  {
+   "type": "text",
+   "title": "Pe o lună (*ipotetic*):",
+   "lines": [
+    "90 l pe lună (1.500 km)",
+    "stația ieftină: ~51 lei",
+    "~616 lei pe an"
+   ],
+   "pose": "think",
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Verifici prețul pe",
+    "*Monitorul Prețurilor*",
+    "2. Plinul la stația ieftină",
+    "de pe drumul tău",
+    "3. Roțile umflate corect,",
+    "fără accelerări bruște"
+   ],
+   "size": 64,
+   "d": 7
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Banii salvați: întâi",
+    "fondul de urgență, apoi",
+    "sume mici lunar pe *OKX*."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Cât dai pe lună",
+    "pe *carburant*?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

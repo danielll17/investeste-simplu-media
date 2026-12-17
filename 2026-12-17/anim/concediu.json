@@ -1,0 +1,154 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai are 9 zile de concediu neluate și vrea să le ceară în bani. Ana: „Nu merge așa.” 🏖️\nCe se întâmplă cu zilele de concediu neefectuate: nu se pierd la 31 decembrie. Codul muncii (art. 146) îți dă 18 luni să le iei, deci zilele din 2026 până pe 30 iunie 2028. În bani le primești doar când îți încetează contractul.\nCâte zile de concediu ți-au rămas? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#concediu",
+  "#codulmuncii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "think",
+  "ana": "wow",
+  "big": "„Am 9 zile de concediu. Le pierd?”",
+  "big_size": 66,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "phone",
+   "say": [
+    [
+     "mihai",
+     "Am 9 zile de concediu neluate. 😩"
+    ],
+    [
+     "ana",
+     "Și ce vrei să faci cu ele?"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Le cer în bani, la final de an!"
+    ],
+    [
+     "ana",
+     "Nu merge așa, cât ai contract."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CODUL MUNCII, ART. 146",
+   "words": [
+    "Concediul neluat",
+    "se *mută*, nu se pierde:",
+    "ai 18 luni să-l iei"
+   ],
+   "size": 84,
+   "sub": "Cele din 2026: până pe 30.06.2028",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "narr": "Ce mai scrie în lege",
+   "say": [
+    [
+     "ana",
+     "În bani le primești doar când pleci."
+    ],
+    [
+     "mihai",
+     "Deci nu le pot vinde acum?"
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Și dacă șeful nu mă lasă?"
+    ],
+    [
+     "ana",
+     "Atunci nu le pierzi nici după 18 luni."
+    ]
+   ],
+   "narr": "Decizia ÎCCJ nr. 40/2026",
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Afli de la HR",
+    "câte zile *ai rămase*",
+    "2. Ceri în scris",
+    "zilele pentru 2027",
+    "3. Pui deoparte lunar",
+    "pentru vacanță, nu pe card"
+   ],
+   "size": 62,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Iau 5 zile în februarie!"
+    ],
+    [
+     "ana",
+     "Și strângi de acum, nu pe card."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Câte zile de",
+    "*concediu* ți-au rămas?"
+   ],
+   "size": 88,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

@@ -299,3 +299,21 @@ Urmăritori: TikTok 671 (+2 pe 15 dec; 669 → 671). Instagram: necitit azi (ult
 Concluzii:
 - E4 după 2 zile: om-băț la 10:00 face 228-230, sub mediana veche de la 08:00 (241) și sub ținta 300. Teme de economisire „moale” (risipă, grade la centrală) nu opresc degetul. Azi: un nume mare (Temu) plus o taxă certă, oficială, pe care o plătește oricine comandă (~41 lei pe colet). Dacă și asta stă sub 250, pe 20 dec slotul devine carusel TOP 3.
 - E6: mitul #9 e cea mai bună postare a zilei (465 în ~20h), dar ziua a adus tot +2 urmăritori. Teaserul de mâine nu convertește încă views în follow; se judecă pe 20 dec.
+
+## Citire 2026-12-17 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-14 | mit #8: casele nu se ieftinesc | carusel E2/E6 | E2, E6, E5 S-fără, F-final | TT 394 (4 like) | 0 | 0 | TT +2
+2026-12-15 | căldura din casă ~370 lei/grad (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 228 (0 like) · IG 4 | 0 | 0 | TT +2
+2026-12-15 | mit #9: salariu mic | carusel E2/E6 | E2, E6, E5 S-sunet, F-final | TT 481 (7 like) | 0 | 0 | TT +2
+2026-12-15 | apelul fals de la bancă | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 6 | 0 | 0 | -
+2026-12-15 | banii de buzunar | bandă desenată Ion & Maria (IG fără OKX) | E5 S-sunet, F-final | TT 292 (3 like) · IG 0 | 0 | 0 | TT +2
+2026-12-16 | taxele pe coletele Temu ~41 lei (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 257 (la ~21h, 4 like) · IG 0 | 0 | 0 | TT +1
+2026-12-16 | mit #10: pensia de stat | carusel E2/E6 | E2, E6, E5 S-fără, F-final | TT 313 (la ~19h, 8 like) | 0 | 0 | TT +1
+2026-12-16 | garanția extinsă | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 8 | 0 | 0 | -
+2026-12-16 | prânzul în oraș ~8.000 lei/an (E1) | carusel E1 + IG REEL (fără OKX) | E1, E5 S-fără, F-final | TT 234 (la ~13h, 2 like, 1 comentariu) · IG 0 | 0 | 1 | TT +1
+Urmăritori: TikTok 672 (+1 pe 16 dec; 671 → 672). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- E4 după 3 zile: om-băț la 10:00 face 228-257 (Temu 257, cel mai bun din serie, dar sub ținta 300). Azi ultima șansă înainte de 20 dec: o pierdere mare și certă în lei, pe care o simte în ianuarie (creditul rapid de sărbători, DAE de la IFN).
+- E5: S-sunet stă peste S-fără la același format (mit #9 S-sunet 481 vs #8 394 și #10 313 S-fără; Ion & Maria S-sunet 292). Încă n mic, dar direcția e pentru sunet. Azi zi impară: S-sunet.
+- Ziua de 16 dec a adus doar +1 urmăritor, cea mai slabă din săptămână: miturile au like-uri (8), dar teaserul E6 nu convertește. Pe IG, Mihai & Ana (6-8) rămâne singurul care trece de 5.
