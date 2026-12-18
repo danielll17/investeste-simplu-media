@@ -1,0 +1,149 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai plătește la schi și terminalul îl întreabă: lei sau euro? Alege lei. Ana: „Asta te costă.” 💳\nPlata cu cardul în străinătate: dacă alegi lei, conversia o face comerciantul, cu cursul lui (DCC). Legea UE îl obligă să-ți arate adaosul în procente. De regulă alegi moneda locală și lași banca ta să facă schimbul.\nTu ce alegi la terminal, lei sau euro? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#vacanta",
+  "#cardbancar",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "phone",
+  "ana": "wow",
+  "big": "„Plătești în lei sau în euro?”",
+  "big_size": 70,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Terminalul mă întreabă: lei sau euro? 🤔"
+    ],
+    [
+     "ana",
+     "Și ce-ai apăsat?"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "Lei, ca să știu cât plătesc!"
+    ],
+    [
+     "ana",
+     "Asta te poate costa în plus."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE S-A ÎNTÂMPLAT",
+   "words": [
+    "Ai ales lei, deci",
+    "*comerciantul* schimbă",
+    "banii, la cursul lui"
+   ],
+   "size": 84,
+   "sub": "Se numește DCC: conversie dinamică",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "point",
+   "narr": "Regulamentul (UE) 2021/1230",
+   "say": [
+    [
+     "ana",
+     "Ecranul trebuie să-ți arate adaosul în %."
+    ],
+    [
+     "mihai",
+     "Procentul ăla mic de jos?"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "EXEMPLU IPOTETIC",
+   "words": [
+    "500 € cheltuiți,",
+    "adaos de 5%:",
+    "*~130 lei* în plus"
+   ],
+   "size": 88,
+   "sub": "Adaosul real diferă. Îl vezi pe ecran.",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. La terminal alegi",
+    "*moneda locală*",
+    "2. La bancomat refuzi",
+    "„conversia garantată”",
+    "3. Afli comisionul cardului",
+    "tău la plăți în euro"
+   ],
+   "size": 62,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Data viitoare apăs EURO!"
+    ],
+    [
+     "ana",
+     "Și ce rămâne pui deoparte."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "La terminal alegi",
+    "*lei sau euro?*"
+   ],
+   "size": 96,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

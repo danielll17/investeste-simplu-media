@@ -1,0 +1,127 @@
+{
+ "account": "investeste-simplu",
+ "okx": true,
+ "caption": "Prima de Crăciun: 1.000 lei. În mână primești 585. 🎄\nCât rămâne din prima de Crăciun: se taxează ca salariul, 25% CAS, 10% CASS și 10% impozit (Codul fiscal). Din 1.000 lei brut rămân ~585 lei net, la un salariu peste pragul deducerii personale. Întreabă dacă suma anunțată e brută sau netă și fă bugetul pe net. O parte o pui deoparte întâi, apoi sume mici la treabă. Link în bio.\nTu ai primit primă anul ăsta? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "hashtags": [
+  "#primadecraciun",
+  "#salariu",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "PRIMA DE CRĂCIUN",
+  "words": [
+   "Ți-au promis",
+   "*1.000 lei*.",
+   "În mână: 585."
+  ],
+  "size": 96,
+  "sub": "Unde se duc 415 lei 👇"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Ți-au anunțat prima de Crăciun?",
+   "title2": "1.000 lei. Dar nu primești 1.000.",
+   "pose": "wow",
+   "prop": "money"
+  },
+  {
+   "type": "text",
+   "title": "Prima se taxează *ca salariul*:",
+   "lines": [
+    "25% CAS (pensie)",
+    "10% CASS (sănătate)",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "point",
+   "d": 5.5
+  },
+  {
+   "type": "flow",
+   "title": "Din 1.000 lei brut:",
+   "boxes": [
+    "− 250 CAS − 100 CASS",
+    "− 65 impozit (10%)",
+    "În mână: 585 lei"
+   ],
+   "highlight": 2,
+   "stamp": "−415 LEI",
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "Unde doare:",
+   "lines": [
+    "Ai cumpărat cadouri",
+    "pe 1.000, nu pe 585",
+    "→ ianuarie pe minus"
+   ],
+   "pose": "sad",
+   "d": 5.5
+  },
+  {
+   "type": "text",
+   "title": "Sursa *calculului*:",
+   "lines": [
+    "Codul fiscal: CAS 25%,",
+    "CASS 10%, impozit 10%",
+    "salariu peste deducere"
+   ],
+   "pose": "think",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Întrebi la HR:",
+    "suma e *brută sau netă?*",
+    "2. Faci bugetul pe net,",
+    "nu pe cifra anunțată",
+    "3. O parte în economii",
+    "înainte de cadouri"
+   ],
+   "size": 62,
+   "d": 7.5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Ce pui deoparte: întâi",
+    "fondul de urgență, apoi",
+    "sume mici lunar pe *OKX*."
+   ],
+   "cta": "Link în bio 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ai primit *primă*",
+    "anul ăsta?"
+   ],
+   "size": 100,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

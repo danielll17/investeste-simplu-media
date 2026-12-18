@@ -317,3 +317,22 @@ Concluzii:
 - E4 după 3 zile: om-băț la 10:00 face 228-257 (Temu 257, cel mai bun din serie, dar sub ținta 300). Azi ultima șansă înainte de 20 dec: o pierdere mare și certă în lei, pe care o simte în ianuarie (creditul rapid de sărbători, DAE de la IFN).
 - E5: S-sunet stă peste S-fără la același format (mit #9 S-sunet 481 vs #8 394 și #10 313 S-fără; Ion & Maria S-sunet 292). Încă n mic, dar direcția e pentru sunet. Azi zi impară: S-sunet.
 - Ziua de 16 dec a adus doar +1 urmăritor, cea mai slabă din săptămână: miturile au like-uri (8), dar teaserul E6 nu convertește. Pe IG, Mihai & Ana (6-8) rămâne singurul care trece de 5.
+
+## Citire 2026-12-18 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-15 | mit #9: salariu mic | carusel E2/E6 | E2, E6, E5 S-sunet, F-final | TT 483 (7 like) | 0 | 0 | TT +2
+2026-12-16 | taxele pe coletele Temu (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 259 (4 like) · IG 0 | 0 | 0 | TT +1
+2026-12-16 | mit #10: pensia de stat | carusel E2/E6 | E2, E6, E5 S-fără, F-final | TT 338 (8 like) | 0 | 0 | TT +1
+2026-12-16 | garanția extinsă | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 8 | 0 | 0 | -
+2026-12-16 | prânzul în oraș (E1) | carusel E1 + IG REEL | E1, E5 S-fără, F-final | TT 250 (3 like, 1 comentariu) · IG 0 | 1 | 0 | TT +1
+2026-12-17 | motorina peste 10 lei (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 266 (la ~20h, 9 like, 2 comentarii) · IG 5 | 0 | 2 | TT +1
+2026-12-17 | mit #11: cardul vs cash | carusel E2/E6 | E2, E6, E5 S-sunet, F-final | TT 302 (la ~18h, 5 like) | 0 | 0 | TT +1
+2026-12-17 | concediul neefectuat | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 0 | 0 | 0 | -
+2026-12-17 | succesiunea amânată | bandă desenată Ion & Maria (IG fără OKX) | E5 S-sunet, F-final | TT 275 (la ~14h, 0 like) · IG 1 | 0 | 0 | TT +1
+2026-12-17 | știre: salariul minim 4.600 din iulie 2027 (21:30) | știre carusel (fără OKX) | H-forte, F-final, S-sunet | TT 261 (la ~10h, 0 like) · IG 2 | 0 | 0 | TT +1
+Urmăritori: TikTok 673 (+1 pe 17 dec; 672 → 673). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- E4 după 4 zile: om-băț la 10:00 stă la 228-266 (mediana ~258), sub ținta 300; motorina are însă cel mai bun engagement din serie (9 like, 2 comentarii): temele cu bani pierduți sigur aduc comentarii, nu views. Azi ultima încercare cu o pierdere certă, la toată lumea, în decembrie: prima de Crăciun, 1.000 brut → 585 net. Pe 20 dec se decide TOP 3.
+- Știrea „de hârtie” (salariul minim din iulie 2027) a făcut 261 și 0 like, exact ca regula 4: fără nume mare și fără miză azi, nu rupe. Sarcina de știri ar trebui să o lase pentru un clip despre banii omului.
+- Urmăritori: +1 pe zi pe 16 și 17 dec, cel mai slab ritm din decembrie. Nicio postare nu a trecut de 500 în 3 zile; formatele zilnice sunt stabile la 250-340, fără vârf. Fără o știre mare, creșterea stă pe loc.
