@@ -336,3 +336,22 @@ Concluzii:
 - E4 după 4 zile: om-băț la 10:00 stă la 228-266 (mediana ~258), sub ținta 300; motorina are însă cel mai bun engagement din serie (9 like, 2 comentarii): temele cu bani pierduți sigur aduc comentarii, nu views. Azi ultima încercare cu o pierdere certă, la toată lumea, în decembrie: prima de Crăciun, 1.000 brut → 585 net. Pe 20 dec se decide TOP 3.
 - Știrea „de hârtie” (salariul minim din iulie 2027) a făcut 261 și 0 like, exact ca regula 4: fără nume mare și fără miză azi, nu rupe. Sarcina de știri ar trebui să o lase pentru un clip despre banii omului.
 - Urmăritori: +1 pe zi pe 16 și 17 dec, cel mai slab ritm din decembrie. Nicio postare nu a trecut de 500 în 3 zile; formatele zilnice sunt stabile la 250-340, fără vârf. Fără o știre mare, creșterea stă pe loc.
+
+## Citire 2026-12-19 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-16 | prânzul în oraș (E1) | carusel E1 + IG REEL | E1, E5 S-fără, F-final | TT 255 (4 like) · IG 0 | 1 | 0 | TT +1
+2026-12-17 | motorina peste 10 lei (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 279 (10 like, 2 comentarii) · IG 5 | 0 | 2 | TT +1
+2026-12-17 | mit #11: cardul vs cash | carusel E2/E6 | E2, E6, E5 S-sunet, F-final | TT 348 (6 like) | 0 | 0 | TT +1
+2026-12-17 | concediul neefectuat | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 0 | 0 | 0 | -
+2026-12-17 | succesiunea amânată | bandă desenată Ion & Maria (IG fără OKX) | E5 S-sunet, F-final | TT 361 (1 like) · IG 2 | 0 | 0 | TT +1
+2026-12-17 | știre: salariul minim 4.600 din iulie 2027 (21:30) | știre carusel (fără OKX) | H-forte, F-final, S-sunet | TT 308 (0 like) · IG 2 | 0 | 0 | TT +1
+2026-12-18 | prima de Crăciun 1.000 → 585 (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 261 (la ~20h, 2 like) · IG 1 | 0 | 0 | TT +0
+2026-12-18 | mit #12: asigurarea de viață | carusel E2/E6 | E2, E6, E5 S-fără, F-final | TT 242 (la ~18h, 4 like) | 0 | 0 | TT +0
+2026-12-18 | lei sau euro la terminal (DCC) | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 9 | 0 | 0 | -
+2026-12-18 | cățelul de Crăciun ~5.000 lei (E1) | carusel E1 + IG REEL | E1, E5 S-fără, F-final | TT 311 (la ~14h, 5 like) · IG 0 | 1 | 0 | TT +0
+Urmăritori: TikTok 673 (+0 pe 18 dec; 673 → 673). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- E4 după 5 zile: om-băț la 10:00 = 228, 228, 259, 279, 261 (mediana ~259), sub ținta 300. Prima de Crăciun, deși pierdere certă la toată lumea, a stat tot la ~260: problema e formatul clip pe TT, nu tema. Azi ultima rundă E4; analiza de mâine are destule date pentru TOP 3.
+- E5: S-sunet (mit #11 348, Ion & Maria 361, știre 308) peste S-fără din aceleași 2 zile (mit #12 242, cățel 311, prânz 255). Direcția rămâne pentru sunet. Azi zi impară: S-sunet.
+- E6: 18 dec a adus 0 urmăritori, prima zi fără niciun follow din decembrie; teaserul miturilor nu convertește. Ion & Maria (361) e acum cel mai bun carusel de seară.

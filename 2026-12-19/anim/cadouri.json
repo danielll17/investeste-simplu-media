@@ -1,0 +1,161 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai a cumpărat 9 cadouri pentru nepot: 1.200 lei. Ana: „Regula celor 4.” 🎁\nCâte cadouri să-i iei unui copil de Crăciun: regula celor 4 cadouri, ceva ce vrea, ceva ce îi trebuie, ceva de purtat, ceva de citit. Stabilești bugetul total înainte de magazin, nu la casă, iar ce rămâne pui deoparte (exemplu ipotetic, 1.200 → 500 lei).\nVoi câte cadouri luați copiilor? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#cadouri",
+  "#craciun",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "arms_up",
+  "ana": "wow",
+  "big": "9 cadouri. 1.200 lei.",
+  "big_size": 76,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Am luat 9 cadouri pentru nepot! 🎁"
+    ],
+    [
+     "ana",
+     "Nouă? Cât te-au costat?"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "wow",
+   "big": "1.200 lei",
+   "big_color": "#E23B3B",
+   "big_size": 110,
+   "big_at": 0.4,
+   "say": [
+    [
+     "mihai",
+     "Vreo 1.200 de lei…"
+    ],
+    [
+     "ana",
+     "Și pe care o să le țină minte?"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "narr": "Exemplu ipotetic",
+   "say": [
+    [
+     "mihai",
+     "Pe primul. Restul le uită până la Anul Nou."
+    ],
+    [
+     "ana",
+     "Atunci încearcă regula celor 4."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "REGULA CELOR 4 CADOURI",
+   "words": [
+    "1. Ceva ce *vrea*",
+    "2. Ceva ce îi trebuie",
+    "3. Ceva de purtat",
+    "4. Ceva de citit"
+   ],
+   "size": 76,
+   "d": 6.5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "smirk",
+   "big": "1.200 → 500 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 96,
+   "big_at": 0.4,
+   "say": [
+    [
+     "ana",
+     "Patru cadouri alese, nu nouă la grămadă."
+    ],
+    [
+     "mihai",
+     "Și rămân 700 de lei. 😮"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Bugetul total, *înainte*",
+    "de magazin, nu la casă",
+    "2. Regula celor 4",
+    "pentru fiecare copil",
+    "3. Ce rămâne pui deoparte",
+    "în aceeași zi"
+   ],
+   "size": 62,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "jar",
+   "say": [
+    [
+     "mihai",
+     "Anul ăsta: 4 cadouri și un borcan! 🫙"
+    ],
+    [
+     "ana",
+     "Și nepotul învață ceva de la tine."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Câte cadouri iei",
+    "*unui copil* de Crăciun?"
+   ],
+   "size": 90,
+   "sub": "Scrie în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

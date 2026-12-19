@@ -1,0 +1,179 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria · Rate fără dobândă",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Televizor de 6.000&nbsp;lei, „fără dobândă”. <span class=\"accent\">Maria citește contractul.</span>",
+   "narr": "Sâmbătă, la magazin, cu 6 zile înainte de&nbsp;Crăciun.",
+   "mihai": [
+    "excited",
+    "point"
+   ],
+   "ana": [
+    "think",
+    "hips"
+   ]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    [
+     "l",
+     "6 rate de 1.000 lei, zero dobândă! Semnăm?"
+    ],
+    [
+     "r",
+     "Stai. Fără dobândă nu înseamnă fără costuri."
+    ]
+   ],
+   "mihai": [
+    "happy",
+    "point"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "card": {
+    "t": "Ce caută Maria în contract",
+    "v": "DAE",
+    "rows": [
+     [
+      "Comision de analiză",
+      "costă?",
+      "bad"
+     ],
+     [
+      "Card sau cont",
+      "costă?",
+      "bad"
+     ],
+     [
+      "Asigurare obligatorie",
+      "costă?",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Orice cost în plus face ratele mai scumpe decât plata&nbsp;integrală.",
+   "say": [
+    [
+     "r",
+     "Toate trebuie să fie scrise aici."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Dacă întârzii o rată",
+    "v": "0%, cu condiții",
+    "rows": [
+     [
+      "La timp",
+      "0 lei dobândă",
+      "ok"
+     ],
+     [
+      "Întârzii",
+      "poți pierde 0%",
+      "bad"
+     ],
+     [
+      "30+ zile",
+      "raportare",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Depinde de contract: oferta de 0% se poate pierde. Restanța de peste 30 de zile poate ajunge la Biroul de&nbsp;Credit.",
+   "mihai": [
+    "surprised",
+    "down"
+   ],
+   "ana": [
+    "worried",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Și după, cardul îl ținem. Nu ne costă nimic."
+    ],
+    [
+     "r",
+     "La creditul pentru casă, banca ia în calcul 3% din toată limita."
+    ]
+   ],
+   "narr": "Limită de 10.000 lei (ipotetic): 300 lei pe lună socotiți ca&nbsp;rată.",
+   "mihai": [
+    "surprised",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "title": "Ce fac Ion și Maria: <span class=\"accent\">rate, dar cu ochii deschiși.</span>",
+   "opts": "<span class=\"accent\">1.</span> Cer în scris DAE și toate costurile.<br><span class=\"accent\">2.</span> Plată automată cu 2-3 zile înainte de scadență.<br><span class=\"accent\">3.</span> Închid cardul după ultima rată, dacă vor credit pentru&nbsp;casă.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Și dacă dăm banii pe loc?"
+    ],
+    [
+     "r",
+     "Dacă îi avem deoparte, întrebăm de reducere la plata integrală. 😄"
+    ]
+   ],
+   "mihai": [
+    "shrug",
+    "shrug"
+   ],
+   "ana": [
+    "excited",
+    "hips"
+   ]
+  },
+  {
+   "title": "Voi ați luat ceva în rate „fără dobândă”? <span class=\"accent\">Ce anume?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ],
+ "caption": "Televizor de 6.000 lei, „fără dobândă”. Maria citește contractul. 📺\nRate fără dobândă, ce verifici: comisionul de analiză, costul cardului, asigurarea, adică DAE. O rată întârziată poate anula oferta de 0%, iar restanța de peste 30 de zile poate ajunge la Biroul de Credit (Financiarul). La creditul pentru casă, banca socotește 3% din limita cardului.\nVoi ați luat ceva în rate fără dobândă? Scrie în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊\n#rate #cardcumparaturi #educatiefinanciara"
+}

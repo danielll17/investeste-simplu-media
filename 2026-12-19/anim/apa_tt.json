@@ -1,0 +1,111 @@
+{
+ "account": "investeste-simplu",
+ "hashtags": [
+  "#factura",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "APĂ, CANAL, GUNOI",
+  "words": [
+   "Aceeași apă.",
+   "Același gunoi.",
+   "*+15,6%* la plată."
+  ],
+  "size": 96,
+  "sub": "INS, noiembrie 2026 față de 2025 👇"
+ },
+ "okx": false,
+ "caption": "Aceeași apă, același gunoi. La plată: +15,6% într-un an. 💧\nFactura la apă a crescut: apa, canalizarea și salubritatea s-au scumpit cu 15,62% din noiembrie 2025 până în noiembrie 2026 (INS). La o factură de 200 lei acum un an, azi plătești ~231 lei (exemplu ipotetic), ~375 lei în plus pe an. Dai indexul la apometru, repari ce picură și verifici câte persoane plătesc la gunoi.\nCât plătești tu pe lună la apă și gunoi? Scrie suma în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Plătești apa și gunoiul",
+   "title2": "cu 15,6% mai mult ca anul trecut.",
+   "pose": "sad",
+   "prop": "house"
+  },
+  {
+   "type": "text",
+   "title": "Și n-ai consumat *mai mult*.",
+   "lines": [
+    "Apă, canal, salubritate:",
+    "+15,62% într-un an (INS)",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "think",
+   "d": 5.5
+  },
+  {
+   "type": "flow",
+   "title": "Exemplu ipotetic:",
+   "boxes": [
+    "Acum un an: 200 lei/lună",
+    "Azi: ~231 lei/lună",
+    "+31 lei în fiecare lună"
+   ],
+   "highlight": 2,
+   "stamp": "+375 LEI",
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "Unde se *scurg* banii:",
+   "lines": [
+    "Plătești pe estimare,",
+    "nu pe ce arată apometrul",
+    "Robinetul care picură"
+   ],
+   "pose": "point",
+   "d": 5.5
+  },
+  {
+   "type": "text",
+   "title": "Gunoiul, *pe persoană*:",
+   "lines": [
+    "Plătești după câți",
+    "sunteți declarați",
+    "S-a mutat cineva? Anunți."
+   ],
+   "pose": "idea",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Dai indexul apometrului",
+    "lunar, nu pe *estimare*",
+    "2. Repari ce picură",
+    "(garnitura, rezervorul WC)",
+    "3. Actualizezi nr. de persoane",
+    "la asociație sau primărie"
+   ],
+   "size": 60,
+   "d": 7.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Cât plătești pe lună",
+    "la *apă și gunoi?*"
+   ],
+   "size": 92,
+   "sub": "Scrie suma în comentarii 👇",
+   "d": 5
+  }
+ ]
+}
