@@ -1,0 +1,160 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mașina de spălat s-a stricat fix înainte de Crăciun: 1.800 lei. Mihai sună la un credit rapid. Ana are un cont separat. 🧺\nCe e fondul de urgență: bani puși deoparte doar pentru neprevăzut, într-un cont separat de cel curent, cu transfer automat în ziua salariului (exemplu ipotetic: 10% din salariu, primii 1.000 lei, apoi 3 luni de cheltuieli).\nTu ai un fond de urgență? Scrie DA sau ÎNCĂ NU în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#fonddeurgenta",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wow",
+  "ana": "think",
+  "big": "Mașina de spălat: 1.800 lei.",
+  "big_size": 72,
+  "big_color": "#E23B3B",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "S-a stricat mașina de spălat! 😩"
+    ],
+    [
+     "ana",
+     "Ai bani de una nouă?"
+    ]
+   ],
+   "enter": true,
+   "narr": "La final te întreb ceva 👀",
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "wow",
+   "big": "1.800 lei",
+   "big_color": "#E23B3B",
+   "big_size": 110,
+   "big_at": 0.4,
+   "say": [
+    [
+     "mihai",
+     "Iau un credit rapid, e gata în 10 minute."
+    ],
+    [
+     "ana",
+     "Și îl plătești din salariul de ianuarie?"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "narr": "Exemplu ipotetic",
+   "say": [
+    [
+     "mihai",
+     "Păi… da. Altfel de unde?"
+    ],
+    [
+     "ana",
+     "Eu am un cont special."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "FONDUL DE URGENȚĂ",
+   "words": [
+    "Bani doar pentru *neprevăzut*:",
+    "mașina stricată, dentistul,",
+    "o lună fără salariu"
+   ],
+   "size": 72,
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "jar",
+   "big": "10% din salariu",
+   "big_color": "#2F9E5B",
+   "big_size": 96,
+   "big_at": 0.4,
+   "say": [
+    [
+     "ana",
+     "Pleacă singuri în ziua salariului. Nu-i văd, nu-i cheltui."
+    ],
+    [
+     "mihai",
+     "Și când ai pus destul?"
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Deschizi un cont *separat*",
+    "de cel cu cardul de zi cu zi",
+    "2. Transfer automat lunar,",
+    "în ziua salariului",
+    "3. Prima țintă: 1.000 lei,",
+    "apoi 3 luni de cheltuieli"
+   ],
+   "size": 62,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Din ianuarie fac și eu contul ăsta! 💪"
+    ],
+    [
+     "ana",
+     "Fă-l azi. Și pune primii 100 de lei."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu ai un",
+    "*fond de urgență?*"
+   ],
+   "size": 96,
+   "sub": "Scrie DA sau ÎNCĂ NU 👇",
+   "d": 5
+  }
+ ]
+}

@@ -355,3 +355,22 @@ Concluzii:
 - E4 după 5 zile: om-băț la 10:00 = 228, 228, 259, 279, 261 (mediana ~259), sub ținta 300. Prima de Crăciun, deși pierdere certă la toată lumea, a stat tot la ~260: problema e formatul clip pe TT, nu tema. Azi ultima rundă E4; analiza de mâine are destule date pentru TOP 3.
 - E5: S-sunet (mit #11 348, Ion & Maria 361, știre 308) peste S-fără din aceleași 2 zile (mit #12 242, cățel 311, prânz 255). Direcția rămâne pentru sunet. Azi zi impară: S-sunet.
 - E6: 18 dec a adus 0 urmăritori, prima zi fără niciun follow din decembrie; teaserul miturilor nu convertește. Ion & Maria (361) e acum cel mai bun carusel de seară.
+
+## Citire 2026-12-20 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-17 | motorina peste 10 lei (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 282 (10 like, 2 comentarii) · IG 6 | 0 | 2 | TT +1
+2026-12-17 | succesiunea amânată | bandă desenată Ion & Maria | E5 S-sunet, F-final | TT 371 (1 like) · IG 2 | 0 | 0 | TT +1
+2026-12-18 | prima de Crăciun 1.000 → 585 (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 268 (2 like) · IG 1 | 0 | 0 | TT +0
+2026-12-18 | mit #12: asigurarea de viață | carusel E2/E6 | E2, E6, E5 S-fără, F-final | TT 253 (4 like) | 0 | 0 | TT +0
+2026-12-18 | lei sau euro la terminal (DCC) | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 9 | 0 | 0 | -
+2026-12-18 | cățelul de Crăciun ~5.000 lei (E1) | carusel E1 + IG REEL | E1, E5 S-fără, F-final | TT 344 (5 like) · IG 2 | 1 | 0 | TT +0
+2026-12-19 | apa și gunoiul +15,6% (10:00) | om-băț (OKX doar IG) | E4, H-forte, F-mijloc | TT 260 (1 like) · IG 2 | 0 | 0 | TT +4
+2026-12-19 | mit #13: plăcerile | carusel E2/E6 | E2, E6, E5 S-sunet, F-final | TT 315 (4 like) | 0 | 0 | TT +4
+2026-12-19 | regula celor 4 cadouri | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 9 | 0 | 0 | -
+2026-12-19 | rate „fără dobândă” la televizor | bandă desenată Ion & Maria (IG fără OKX) | E5 S-sunet, H-forte, F-final | TT 861 (la ~14h, 4 like) · IG 1 | 0 | 0 | TT +4
+Urmăritori: TikTok 677 (+4 pe 19 dec; 673 → 677). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- Ion & Maria cu rate „fără dobândă” (861) e cea mai bună postare zilnică din decembrie fără știre și a venit în ziua cu +4 urmăritori (cea mai bună din 15 dec încoace). Banda desenată cu o capcană de contract pe care o semnează toată lumea bate miturile (315) și om-bățul (260). E S-sunet, deci și E5 merge în aceeași direcție.
+- E4 închis pe date: om-băț la 10:00 = 231, 229, 260, 282, 268, 260 (mediana 260), sub ținta 300 dar peste pragul de ieșire 200, deci rămâne pe TT. De azi e și postarea TT-OKX: comparăm cu mediana 260.
+- E5 după 7 zile: S-sunet 486, 294, 359, 371, 310, 315, 861 (mediana 359) vs S-fără 404, 290, 341, 256, 253, 344 (mediana 323). Sunetul câștigă cu ~11%, sub ținta +30%; decizia o ia analiza de azi. Azi zi pară: S-fără.

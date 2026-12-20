@@ -1,0 +1,127 @@
+{
+ "account": "investeste-simplu",
+ "hashtags": [
+  "#abonament",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "kinetic",
+  "kicker": "TELEFON, NET, TV",
+  "words": [
+   "Abonamentul tău",
+   "s-a scumpit *singur*.",
+   "Fără contract nou."
+  ],
+  "size": 96,
+  "sub": "Orange și Vodafone: +6,8% în 2026 👇"
+ },
+ "okx": true,
+ "caption": "Abonamentul tău s-a scumpit singur. Fără contract nou. 📱\nDe ce s-a scumpit abonamentul la telefon: clauza de indexare. În 2026, Orange și Vodafone au crescut prețurile cu 6,8%, după inflația Eurostat. Abonamentele TV: +8,96% într-un an (INS). Cauți „indexare” în contract și, la final de perioadă, ceri ofertă nouă.\nCât plătești pe lună pe telefon, net și TV? Scrie suma în comentarii 👇\nFollow pentru un sfat de bani pe zi 👊",
+ "ig_extra": "Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Factura la telefon a crescut",
+   "title2": "n-ai schimbat nimic.",
+   "pose": "sad",
+   "prop": "phone"
+  },
+  {
+   "type": "text",
+   "title": "Clauza de *indexare*",
+   "lines": [
+    "E în contractul tău:",
+    "prețul crește cu inflația",
+    "La final te întreb ceva 👀"
+   ],
+   "pose": "think",
+   "d": 5.5
+  },
+  {
+   "type": "text",
+   "title": "În 2026: *+6,8%*",
+   "lines": [
+    "Orange și Vodafone,",
+    "după inflația Eurostat",
+    "TV: +8,96% (INS)"
+   ],
+   "pose": "point",
+   "d": 5.5
+  },
+  {
+   "type": "flow",
+   "title": "Exemplu ipotetic:",
+   "boxes": [
+    "Azi: 150 lei/lună",
+    "+6,8% pe an, 5 ani",
+    "~208 lei/lună"
+   ],
+   "highlight": 2,
+   "stamp": "+58 LEI",
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "text",
+   "title": "Unde *pierzi*:",
+   "lines": [
+    "Contract expirat,",
+    "dar plătești tot prețul",
+    "vechi, plus indexarea"
+   ],
+   "pose": "shrug",
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Cauți „indexare” în contract",
+    "și vezi plafonul (ex. 8%)",
+    "2. La final de perioadă ceri",
+    "*ofertă nouă* sau te muți",
+    "3. Din pachetul TV păstrezi",
+    "doar ce chiar te uiți"
+   ],
+   "size": 60,
+   "d": 7.5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Ce economisești: întâi",
+    "fondul de urgență, apoi",
+    "sume mici lunar pe *OKX*."
+   ],
+   "cta": "Link în bio pe IG 👆",
+   "disc": [
+    "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi,",
+    "se aplică condiții. Crypto e volatil, poți pierde bani.",
+    "Nu e sfat financiar."
+   ],
+   "d": 8
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Cât plătești pe lună",
+    "pe *telefon, net și TV?*"
+   ],
+   "size": 90,
+   "sub": "Scrie suma în comentarii 👇",
+   "d": 5
+  }
+ ]
+}
