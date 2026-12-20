@@ -374,3 +374,14 @@ Concluzii:
 - Ion & Maria cu rate „fără dobândă” (861) e cea mai bună postare zilnică din decembrie fără știre și a venit în ziua cu +4 urmăritori (cea mai bună din 15 dec încoace). Banda desenată cu o capcană de contract pe care o semnează toată lumea bate miturile (315) și om-bățul (260). E S-sunet, deci și E5 merge în aceeași direcție.
 - E4 închis pe date: om-băț la 10:00 = 231, 229, 260, 282, 268, 260 (mediana 260), sub ținta 300 dar peste pragul de ieșire 200, deci rămâne pe TT. De azi e și postarea TT-OKX: comparăm cu mediana 260.
 - E5 după 7 zile: S-sunet 486, 294, 359, 371, 310, 315, 861 (mediana 359) vs S-fără 404, 290, 341, 256, 253, 344 (mediana 323). Sunetul câștigă cu ~11%, sub ținta +30%; decizia o ia analiza de azi. Azi zi pară: S-fără.
+
+## Rezumat săptămâna 13-19 dec 2026 (analiza din 20 dec, sursa Metricool)
+- Urmăritori: TikTok 663 → 677 (+14; pe zile +4, +2, +2, +1, +1, 0, +4). Instagram 2 → 2 (+0). Conversii OKX: necunoscute (ultima cifră de la Daniel: 0, pe 6 dec).
+- TikTok: 22 de postări, 7.632 views, mediana 302 (săpt. trecută 278), 82 like, 2 comentarii, 2 distribuiri. Salvări: neraportate de Metricool.
+- Instagram: 22 de REEL, 84 views în total, mediana 2; Mihai & Ana mediana 8, restul 2. 0 like, 0 salvări.
+- Pe format (TT, mediana): Ion & Maria 371 (n=3) · mituri 359 (n=7) · cât costă 317 (n=4) · știre 310 (n=1) · om-băț 260 (n=7). Carusel 344 vs clip 260.
+- Pe oră (TT): 10:00 260 (om-băț) · 12:00 359 (mituri) · 18:00 344. Metricool best time 21-27 dec: TT 10 > 18 > 12, weekend ~40% mai slab; IG 10-12.
+- Teste: E5 S-sunet 359 vs S-fără 316 (+14%). E4 om-băț 10:00 = 260 vs 241 la 08:00. E6 urmăritori/zi media 1,7 (țintă 10). F și Q nu mai sunt variabile (închise pe 6 dec: F-final la carusel, F-mijloc la clip, Q-deschisă). IG: doar REEL (TRIAL_REEL indisponibil sub pragul de urmăritori).
+- Top 3 TT: Ion & Maria rate „fără dobândă” 861 (19 dec) · mit „banca dă faliment” 491 (13 dec) · mit #9 „salariu mic” 486 (15 dec). Zilele 13 și 19 dec (postări peste 450) au adus câte +4.
+- Postarea TT-OKX din 20 dec (abonamente, om-băț cu OKX): încă necitită; se compară cu om-băț 260.
+- Decizii: om-băț oprit pe TT și IG; 10:00 = TOP 3 cu OKX (E7); sunet pe toate caruselele TT; teaser mituri scos; Ion & Maria 4 seri (E8); continuare la ≥ 2,5× mediana (E9, prima luni 22 dec). Grafic: queue/urmaritori_2026-12-20.png.

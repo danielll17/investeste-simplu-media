@@ -1,26 +1,27 @@
 # Strategie @investeste.simplu (citește-o la fiecare rulare; are prioritate peste prompt când se contrazic)
 Obiectiv: peste 100.000 de urmăritori și engagement real (like, comentarii, distribuiri, salvări). Daniel a dat mână liberă la tot.
 Se actualizează în fiecare duminică de sarcina de analiză săptămânală, pe baza queue/stats.md.
-Ultima analiză: 2026-12-13 (vezi „Program de postare”, „Ce știm”, „Experimente active”, „Istoric decizii”).
+Ultima analiză: 2026-12-20 (vezi „Program de postare”, „Ce știm”, „Experimente active”, „Istoric decizii”).
 
 ## Reguli fixe de la Daniel
 - Fața lui Daniel NU apare niciodată (fără video cu el, fără poze). Orice altceva îl poate ajuta: cere-i clar ce îți trebuie.
 - Parteneriat OKX: conversiile pe link-ul din bio (https://my.okx.com/join/40388508) contează la fel de mult ca urmăritorii.
 - OKX PE TIKTOK, ZILNIC (decizia lui Daniel, 20 dec 2026; are prioritate peste orice regulă mai veche despre „TikTok curat”, inclusiv peste secțiunea din 4 dec și peste analiza săptămânală): minim 1 postare pe zi pe TikTok conține OKX. Daniel știe că politica TikTok (Branded Content) interzice promovarea crypto și că riscul e distribuție limitată, ștergerea postării sau restricții pe cont; și-l asumă.
-  - Care postare: clipul om-băț de la 10:00 (sau formatul care îl înlocuiește în slotul de 10:00), varianta COMPLETĂ cu scena cta OKX, aceeași ca pe Instagram. Nu mai randezi varianta _tt fără cta pentru postarea asta. Celelalte postări TT ale zilei rămân fără OKX (miturile și caruselele de seară nu se riscă).
+  - Care postare: postarea de la 10:00, varianta COMPLETĂ cu OKX, aceeași ca pe Instagram. De pe 21 dec slotul de 10:00 e caruselul „TOP 3” (experiment E7, înlocuiește om-băț): TT carusel cu slide-ul OKX + disclaimer ca ultim slide înainte de întrebare, IG REEL din aceleași slide-uri (make_reel.py). Nu mai faci variantă tt fără slide-ul OKX pentru postarea asta. Celelalte postări TT ale zilei rămân fără OKX (miturile și caruselele de seară nu se riscă).
   - Mereu declarat, niciodată ascuns: tiktokData.commercialContentThirdParty = true, disclaimer pe scena/slide-ul OKX („Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar.”) și în caption înainte de hashtag-uri („Colaborare cu OKX. Crypto e volatil, poți pierde bani. Nu e sfat financiar.”). Fără OKX strecurat nedeclarat, fără trucuri de evitare a detecției (litere schimbate, „O-K-X”, emoji în loc de nume).
   - OKX tot după valoare (educație întâi, OKX în ultimele ~10 secunde), cu „întâi fondul de urgență” și „doar bani de care nu ai nevoie luna asta”. Fără promisiuni de câștig.
   - Link: TikTok nu are link în bio sub 1.000 de urmăritori; în caption scrii „Link-ul OKX e în bio pe Instagram: @investeste.simplu” până când apare link-ul în bio pe TikTok.
-  - Măsurare: în log „test: TT-OKX”; în stats compari views-urile postării TT-OKX cu mediana om-băț fără OKX (~259, 14-18 dec). Dacă TikTok șterge o postare, dă avertisment/strike sau restricționează contul, NU mai pui OKX pe TikTok și îi trimiți imediat notificare lui Daniel cu ce s-a întâmplat; decide el mai departe.
+  - Măsurare: în log „test: TT-OKX”; în stats compari views-urile postării TT-OKX cu mediana caruselelor TT fără OKX (344, 13-19 dec; pentru om-băț-ul OKX din 20 dec: mediana om-băț 260). Dacă TT-OKX stă 7 zile sub 60% din mediana caruselelor fără OKX (sub ~200), îi spui lui Daniel cifrele în raportul de duminică; decide el. Dacă TikTok șterge o postare, dă avertisment/strike sau restricționează contul, NU mai pui OKX pe TikTok și îi trimiți imediat notificare lui Daniel cu ce s-a întâmplat; decide el mai departe.
 
-## PROGRAM DE POSTARE (analiza din 13 dec 2026, valabil de pe 14 dec; are prioritate peste orele 08:00/12:00/19:00 de mai jos)
+## PROGRAM DE POSTARE (analiza din 20 dec 2026, valabil de pe 21 dec; are prioritate peste orele 08:00/12:00/19:00 de mai jos)
 Ore (Europe/Bucharest). Minim 1 oră între postări pe aceeași rețea (regula 1 de mai jos rămâne).
-- 10:00 (mutat de la 08:00, experiment E4) · om-băț (TikTok + Instagram REEL). Tema trece testul „pierdere mare, certă, cu sursă oficială, pe care o are toată lumea” (curent 609 a mers; comisioane 70, retur 107 nu). Singura postare IG cu OKX din zi (restul IG fără OKX). De pe 20 dec, aceeași variantă cu OKX iese și pe TikTok (vezi „OKX pe TikTok, zilnic”). Metricool: 10:00 e vârful zilei pe TT în toate zilele (1.089-1.471), 08:00 doar 337-772; mediana noastră la 08:00 a scăzut la 241, cea mai mică din zi.
-- 12:00 · TikTok: carusel „MITURI DESPRE BANI”, acum REGULĂ (mediana 408, cel mai bun format zilnic), numerotat ca serie (experiment E6). Instagram: Mihai & Ana REEL zilnic (singurul format viu pe IG, mediana 24).
-- 18:00 · carusel „CÂT COSTĂ DE FAPT”, acum REGULĂ, luni, miercuri, vineri, duminică (luni înlocuiește E3, oprit); bandă desenată Ion & Maria marți, joi, sâmbătă.
-- ȘTIRE MARE: oricând, inclusiv noaptea, în 1-2 ore de la eveniment, după testul „nume mare sau cifră uriașă ȘI o caută oamenii azi”. Bursa americană nu trece testul pentru publicul nostru (Wall Street -3%: 131). Bitcoin și numele uriașe da. Dacă nu e nicio știre care trece testul, nu forța una.
-- Sunet (experiment E5): pe TikTok, caruselele (mit, cât costă, Ion & Maria, știri) din zilele cu dată IMPARĂ ies cu tiktokData.autoAddMusic = true; din zilele PARE cu false. Notează în log „test: S-sunet” / „S-fără”.
-- Tot 3 postări fixe pe zi, nu 4: săptămâna 7-12 dec a avut 22 de postări TT și a adus doar +86 urmăritori (+59 din coada Bitcoin 42k); mai mult volum din sloturi fixe n-a adus urmăritori. Volumul în plus vine din știri reale.
+- 10:00 · carusel „TOP 3” (experiment E7), TT carusel + IG REEL, ambele CU OKX (singura postare cu OKX din zi pe ambele rețele, vezi „OKX pe TikTok, zilnic”). Om-băț NU mai iese (nici TT, nici IG): 2 săptămâni sub mediana contului (256, apoi 260 vs 302), cel mai slab format pe ambele rețele. Teme TOP 3: liste cu cifre verificate despre bani pe care îi are toată lumea („Top 3 scumpiri din ianuarie care te lovesc direct”, „Top 3 capcane la cumpărăturile de reduceri”, „Top 3 bănci cu cele mai mici comisioane la cont”, „Top 3 greșeli cu prima/al 13-lea salariu”). Slide 1: „TOP 3” + hook H-forte; slide 2-4 câte un punct, nr. 1 ultimul; slide OKX; întrebare.
+- 12:00 · TikTok: carusel „MITURI DESPRE BANI”, regulă (mediana 359 în 13-19 dec, peste mediana contului 302). Eticheta „MITUL #N” rămâne, teaserul pentru mâine dispare (E6 pierdut). Instagram: Mihai & Ana REEL zilnic (singurul format viu pe IG, mediana 8).
+- 18:00 · bandă desenată Ion & Maria marți, joi, sâmbătă și DUMINICĂ (experiment E8, +duminica); carusel „CÂT COSTĂ DE FAPT” luni, miercuri, vineri. Excepție: luni 22 dec la 18:00 iese Ion & Maria „partea 2” la rate fără dobândă (E9), în locul lui „cât costă”.
+- ȘTIRE MARE: oricând, inclusiv noaptea, în 1-2 ore de la eveniment, după testul „nume mare sau cifră uriașă ȘI o caută oamenii azi”. Bursa americană nu trece testul pentru publicul nostru (Wall Street -3%: 131). Bitcoin și numele uriașe da. Știrile „de hârtie” (salariul minim din iulie 2027: 310, 0 like) nu. Dacă nu e nicio știre care trece testul, nu forța una.
+- Sunet: REGULĂ de pe 21 dec, TOATE caruselele TT ies cu tiktokData.autoAddMusic = true (E5 câștigat: mediana 359 vs 316, +14%, fără niciun cost). Nu mai alternezi zilele.
+- Tot 3 postări fixe pe zi, nu 4: 22 de postări TT în 13-19 dec = +14 urmăritori; 22 în 7-12 dec = +86, dar +59 dintr-o singură știre. Volumul din sloturi fixe nu aduce urmăritori; volumul în plus vine doar din știri reale.
+- Sărbători (24-26 dec, 31 dec-1 ian): program normal, aceleași ore. Metricool arată weekendul ~40% mai slab; nu adăugăm și nu tăiem postări.
 
 ## REGULI NOI (Daniel, 5 dec 2026): ritm de postare + ce am învățat din postările care au rupt
 Se aplică tuturor sarcinilor (zilnică, știri, analiză). Au prioritate peste restul fișierului.
@@ -101,16 +102,16 @@ Politica TikTok de conținut sponsorizat (Branded Content Policy) interzice glob
 - Măsurare: în raportul de duminică, cere-i lui Daniel numărul de înscrieri și depuneri din panoul de referral OKX pentru săptămâna aceea și notează-l în stats.md, ca să vedem ce postări aduc conversii.
 - Lucruri pe care doar Daniel le poate face (cere-i-le o singură dată, în primul raport): story evidențiat „Bonus OKX” pe Instagram cu sticker de link (Metricool nu poate pune sticker), bio scurt pe ambele conturi cu beneficiul clar (ex. „Bani explicați simplu. Un sfat pe zi. 👇 Bonus OKX pentru conturi noi”).
 
-## Ce știm (analiza 13 dec 2026, postările din 7-12 dec, 22 TT + 21 IG REEL, sursa Metricool)
-- Urmăritori TikTok: 577 → 663 (+86 în 7-12 dec). Pe zile: +59 (7 dec, coada Bitcoin 42k), +12, +5, +4, +3, +3. Fără știre mare, contul crește cu 3-5 pe zi, oricât de bune sunt views-urile. Problema numărul 1 acum: views → follow (7.699 views TT, ~0 follow din ele).
-- Urmăritori Instagram: 1 → 2. IG REEL: 307 views în total pe 21 de reel-uri, mediana 5. Conversii OKX din postări: 0 (ultima cifră de la Daniel, 6 dec).
-- TT: 7.699 views, mediana 278 (față de 185 săptămâna trecută), 86 like, 9 comentarii, 11 distribuiri. Salvările nu sunt raportate de Metricool pentru cont.
-- Mediană TT pe format: mituri (E2) 408 (n=6: 537, 40, 237, 1.024, 525, 290) · cât costă (E1) 343 (n=2: 222, 463) · știre 276 (n=3) · bandă desenată Ion & Maria 269 (n=3, dar 703 la cuplu, cel mai bun engagement: 16 like, 3 distribuiri) · om-băț 256 (n=7, de la 70 la 609). Bitcoin în 60 de secunde (E3) 439 (n=1).
-- Formatul contează: caruselele foto (PHOTO) bat clipurile video pe TT (mediana carusel 290 vs clipuri 256); top 5 TT are 4 carusele.
-- Pe oră (TT): 12:00 mediana 408 · 18-19 ~270-390 · 08:00 241 (cel mai slab slot fix). Metricool best time TT: 10:00 > 18:00 > 12:00 în toate zilele, sâmbăta și duminica ~40% mai slab. IG: 10-12, apoi 18.
-- Comentariile vin doar la mituri cu credință populară puternică (aur: 7 comentarii, 3 distribuiri). Întrebarea deschisă singură nu aduce comentarii fără subiect fierbinte.
-- IG: doar Mihai & Ana trece de 15 views (SMS curier 108, împrumut 60, mărire 31). om-băț, bandă desenată, cât costă și știrile pe IG: 1-16. OKX vs fără OKX pe IG: mediana 4 vs 5, fără diferență clară; diferența vine din format (Mihai & Ana), nu din OKX.
-- Top 3 TT: mit „bursa e un cazinou” 1.024 · Ion & Maria bani în cuplu 703 · factura la curent (om-băț) 609.
+## Ce știm (analiza 20 dec 2026, postările din 13-19 dec, 22 TT + 22 IG REEL, sursa Metricool)
+- Urmăritori TikTok: 663 → 677 (+14 în 13-19 dec). Pe zile: +4, +2, +2, +1, +1, 0, +4. Cea mai slabă săptămână din decembrie (față de +86 în 7-12 dec, din care +59 de la Bitcoin 42k). Problema numărul 1 rămâne views → follow: 7.632 views, 14 urmăritori (1 la ~545 views).
+- Urmăritori Instagram: 2 → 2 (0). IG REEL: 84 views în total pe 22 de reel-uri, mediana 2, 0 like, 0 salvări. Mihai & Ana mediana 8 (11, 6, 8, 0, 9, 9, 1), restul mediana 2. Conversii OKX: 0 la ultima cifră de la Daniel (6 dec).
+- TT: 7.632 views, mediana 302 (față de 278), 82 like, 2 comentarii, 2 distribuiri. Salvările nu sunt raportate de Metricool pentru cont. Engagementul a scăzut (comentarii 9 → 2, distribuiri 11 → 2): postările sunt văzute, dar nu provoacă reacții.
+- Mediană TT pe format (13-19 dec): Ion & Maria 371 (n=3: 294, 371, 861) · mituri 359 (n=7: 491, 404, 486, 341, 359, 253, 315; în scădere față de 408) · cât costă 317 (n=4: 462, 290, 256, 344) · știre 310 (n=1) · om-băț 260 (n=7: 265, 231, 229, 260, 282, 268, 260).
+- Carusel (PHOTO) vs clip (VIDEO) pe TT: mediana 344 vs 260. Toate cele 7 clipuri om-băț sub mediana contului; 13 din 15 carusele peste 290.
+- Pe oră (formatul e legat de oră): 10:00 (om-băț) 260 · 12:00 (mituri) 359 · 18:00 (cât costă / Ion & Maria) 344. Metricool best time TT pentru 21-27 dec: 10:00 > 18:00 > 12:00 luni-vineri (1.089-1.471), sâmbătă/duminică ~40% mai slab (816-852). IG: 10-12 cel mai bun, apoi 18.
+- Ce rupe: capcane de contract / bani pe care toată lumea îi pierde fără să știe (rate „fără dobândă” 861, Crăciunul cât costă 462, banca dă faliment 491, salariu mic 486). Ce nu rupe: taxe și scumpiri spuse ca știre (prima de Crăciun 268, apa +15,6% 260, motorina 282).
+- Top 3 TT: Ion & Maria rate „fără dobândă” 861 · mit „banca dă faliment” 491 · mit „cu salariu mic nu are rost să economisești” 486. Zilele cu postări peste 450 (13 și 19 dec) au adus +4; restul 0-2.
+- Comparat cu săptămâna 7-12 dec: mediana a urcat (278 → 302), dar fără vârfuri peste 1.000 și fără știre mare, deci și creșterea s-a oprit.
 
 ## Experimente închise pe 13 dec (devin reguli)
 - E2 „Mituri despre bani”: CÂȘTIGĂ. Mediana 408 (țintă 150), dar comentarii doar la 1 din 6 (țintă 3 ratată). Devine format fix zilnic la 12:00 pe TT. Câștigă miturile cu o credință populară despre banii tăi (chirie, bursa cazinou, aur); pierd cele abstracte („îți trebuie mulți bani” 40).
@@ -118,27 +119,35 @@ Politica TikTok de conținut sponsorizat (Branded Content Policy) interzice glob
 - E3 „Bitcoin în 60 de secunde”: OPRIT. 439 views, sub ținta 500, și publicul Bitcoin se ia doar cu știri reale. Bitcoin apare doar ca știre mare, după test.
 - Știrile de bursă americană fără nume mare (Wall Street -3%: 131): nu mai ies ca știre; le folosim doar dacă trec testul (nume uriaș, cifră uriașă).
 - Slotul de 08:00: închis, om-băț mutat la 10:00 (E4).
-- Regula de pe 9 dec „OKX pe IG doar la clipul de dimineață” rămâne: OKX pe IG doar la om-băț (acum 10:00).
+- Regula de pe 9 dec „OKX pe IG doar la clipul de dimineață” rămâne: OKX pe IG doar la postarea de la 10:00 (de pe 21 dec, caruselul TOP 3).
 
-## Experimente active (pornite 14 dec, se închid pe 20 dec; notează în log „test: E4/E5/E6” + S-sunet/S-fără)
-- E4 „om-băț la 10:00” (TT + IG). Comparație cu mediana de la 08:00 (241). Țintă: mediana > 300 TT. Dacă stă sub 200 după 7 zile, om-băț iese de pe TT și slotul de 10:00 devine carusel „TOP 3” (ex. „Top 3 cheltuieli care te lasă pe minus în ianuarie”, „Top 3 bănci cu cele mai mici comisioane”, doar cu cifre verificate).
-- E5 „sunet popular pe TT”: caruselele TT din zilele impare cu autoAddMusic = true, din zilele pare fără. Comparăm mediana S-sunet vs S-fără pe același format. Țintă: +30% views pentru S-sunet. Câștigătorul devine regulă pentru toate caruselele.
-- E6 „Mituri ca serie numerotată” (conversie views → follow). De pe 14 dec fiecare mit are pe slide 1 eticheta „MITUL #8” (#9, #10…, în ordine; azi a fost al 7-lea), iar ultimul slide are teaser concret pentru a doua zi: „Mâine, mitul #9: «Cu salariu mic nu are rost să economisești.» Follow ca să nu-l pierzi.” Același teaser în caption. Tema de mâine se alege din lista de mituri și se respectă a doua zi. Țintă: urmăritori TT pe zi fără știre mare ≥ 10 (acum 3-5). Dacă nu crește după 7 zile, teaserul se scoate și încercăm „partea 2” la cel mai bun mit al săptămânii.
+## Experimente închise pe 20 dec (devin reguli sau dispar)
+- E4 „om-băț la 10:00”: PIERDUT. Mediana 260 (08:00 avea 241), sub ținta 300 și a doua săptămână sub mediana contului. Om-băț iese de pe TT și de pe IG de pe 21 dec; slotul de 10:00 devine carusel TOP 3 (E7). Clipul din 20 dec rămâne singurul punct TT-OKX pe om-băț.
+- E5 „sunet popular”: CÂȘTIGAT pe direcție. S-sunet 359 vs S-fără 316 (+14%, ținta era +30%), dar și la mituri sunetul a câștigat (359 vs 341) și cea mai bună postare (861) a fost cu sunet. Cost zero, deci devine regulă: autoAddMusic = true pe toate caruselele TT.
+- E6 „mituri ca serie numerotată cu teaser”: PIERDUT. Urmăritori pe zi 2, 2, 1, 1, 0, 4 (media 1,7), ținta era ≥ 10. Teaserul dispare, eticheta „MITUL #N” rămâne.
+
+## Experimente active (pornite 21 dec, se închid pe 27 dec; notează în log „test: E7/E8/E9”, plus TT-OKX)
+- E7 „TOP 3” la 10:00 (TT + IG REEL, cu OKX). Țintă: mediana TT ≥ 300 cu slide-ul OKX inclus (adică OKX nu taie distribuția sub nivelul caruselelor obișnuite). Sub 200 după 7 zile = problema e OKX pe TikTok, nu formatul (comparăm cu mituri/cât costă din aceeași săptămână) și îi arătăm lui Daniel cifrele.
+- E8 „Ion & Maria 4 seri pe săptămână” (Ma, J, S, D; cât costă rămâne L, Mi, V). Teme: capcane de contract și decizii de bani în cuplu/familie pe care le are toată lumea (rate, card de cumpărături, garanții, abonamente, chirie, credit). Țintă: mediana Ion & Maria ≥ 350 și ≥ 1 postare peste 600. Dacă nu, revine la 3 seri.
+- E9 „Partea 2” la orice postare ≥ 2,5× mediana contului (acum ≥ 750 views), O SINGURĂ continuare în 24-48h, același format, slide 1 „PARTEA 2” + hook nou. Prima: luni 22 dec 18:00, Ion & Maria rate fără dobândă partea 2 (cardul de cumpărături/BNPL: ce se întâmplă la prima rată ratată, cu cifre verificate). Țintă: ziua cu partea 2 aduce ≥ 2× urmăritorii zilei medii (≥ 4). Dacă da, pragul rămâne 2,5×.
 - Continuă H (hook): toate hook-urile după regulile H-forte.
 
 ## Reguli de decizie
 - Un experiment se închide după 7 zile sau ~15 postări; câștigătorul devine regulă, perdantul dispare. Fii ferm, pe mediană (nu pe medie, un vârf o strică).
-- Dacă un format stă 2 săptămâni sub mediana contului (acum ~278 TT), îl înlocuiești cu altul nou (top 3, POV, reacție la știre, comparații de prețuri, trend/sunet popular). Om-băț e la prima săptămână sub mediană (256): dacă și E4 stă sub mediană, iese de pe TT.
-- Dacă o postare face > 5x mediana, faci în 24-48h O SINGURĂ continuare cu unghi nou.
+- Dacă un format stă 2 săptămâni sub mediana contului (acum 302 TT), îl înlocuiești cu altul nou (top 3, POV, reacție la știre, comparații de prețuri). Mituri: dacă și săptămâna viitoare scade (359 → sub 302), slotul de 12:00 trece pe formatul câștigător dintre E7 și E8.
+- Dacă o postare face ≥ 2,5× mediana, faci în 24-48h O SINGURĂ continuare cu unghi nou (E9; înainte era 5×).
 - Știrea mare are prioritate peste orice slot fix: dacă iese la sub 60 de minute de o postare programată, mută postarea programată cu 1 oră.
 - Ora: dacă un slot are mediana sub 70 timp de 7 zile, îl muți pe următorul vârf Metricool (10, 12, 18).
-- Metrica principală acum e urmăritori câștigați pe zi fără știre, nu views. Un format cu views bune care nu aduce follow nu primește mai multe sloturi.
-- Instagram: cât timp mediana IG REEL e sub 10, nu investim efort nou acolo (fără variante speciale); IG primește aceleași clipuri, Mihai & Ana rămâne zilnic. Dacă Daniel aprobă buget de promovare, se promovează doar reel-ul Mihai & Ana cu cele mai multe views din săptămână.
+- Metrica principală e urmăritori câștigați pe zi fără știre, nu views. Un format cu views bune care nu aduce follow nu primește mai multe sloturi.
+- Temele câștigă când sunt bani pe care omul îi pierde fără să știe, dintr-o decizie pe care o ia toată lumea (contract, ofertă, mit). Taxele și scumpirile spuse ca știre stau la ~260-280: le folosești doar ca un punct într-un TOP 3, nu ca postare separată.
+- Instagram: cât timp mediana IG REEL e sub 10, nu investim efort nou acolo (fără variante speciale); IG primește aceleași postări ca REEL, Mihai & Ana rămâne zilnic. Dacă Daniel aprobă buget de promovare, se promovează doar reel-ul Mihai & Ana cu cele mai multe views din săptămână (fără OKX în reel-ul promovat).
 
 ## Istoric decizii
 - 2026-12-06 (analiza săptămânală): închise F (follow mereu: F-final la carusel, F-mijloc la clip), Q (doar întrebare deschisă de opinie/pronostic, A/B/C/D oprit), IG-trial, mini-seriile Mihai & Ana pe TikTok. Mihai & Ana rămâne doar pe IG, zilnic 12:00. Slotul de seară mutat 19:00 → 18:00. Pornite E1 „Cât costă de fapt”, E2 „Mituri despre bani” (TT 12:00), E3 „Bitcoin în 60 de secunde” (luni 18:00). Fără al 4-lea slot fix; știrile mari rămân nelimitate.
 - 2026-12-06 seara (după răspunsul lui Daniel: 0 conversii OKX, IG 1 urmăritor, OKX deja în bio): prioritate pe creșterea Instagramului; pe IG caruselele ies doar ca REEL (make_reel.py); Instagram scris în bio-ul TikTok (opțiunea de legare nu există pe cont); OKX pe TikTok rămâne zero.
 - 2026-12-13 (analiza săptămânală): E2 mituri și E1 cât costă devin reguli (mituri zilnic 12:00 TT, cât costă L/Mi/V/D 18:00); E3 Bitcoin în 60 de secunde oprit (439 < 500); om-băț mutat 08:00 → 10:00 (E4); pornite E5 sunet popular pe carusele TT (zile impare autoAddMusic) și E6 mituri numerotate cu teaser pentru a doua zi (țintă ≥ 10 urmăritori/zi fără știre); știrile de bursă americană fără nume mare nu mai ies; metrica principală devine urmăritori/zi.
+- 2026-12-20 (Daniel): minim 1 postare TikTok pe zi cu OKX, declarată (commercialContentThirdParty true + disclaimer), pe clipul de la 10:00; riscul de politică TikTok asumat de Daniel; oprire și notificare la orice ștergere, strike sau restricție.
+- 2026-12-20 (analiza săptămânală): E4 pierdut, om-băț scos de pe TT și IG (260, a doua săptămână sub mediana 302); slotul de 10:00 devine carusel TOP 3 cu OKX pe ambele rețele (E7, poartă și TT-OKX zilnic); E5 câștigat, autoAddMusic = true pe toate caruselele TT; E6 pierdut, teaserul miturilor scos; Ion & Maria trece la 4 seri (E8, +duminica, cât costă L/Mi/V); pragul pentru continuare coborât la 2,5× mediana (E9, prima: rate fără dobândă partea 2, luni 22 dec 18:00).
 
 ## Praguri de urmăritori (TikTok + Instagram, separat)
 Salutul echipei (Daniel + Claude): „👊📈 Simplu. Constant. Împreună.”
@@ -146,4 +155,3 @@ Nivele: 500 = Prima monedă · 1.000 = Pușculița · 5.000 = Fondul de urgenț�
 Când o sarcină (zilnică sau duminica) vede că un cont a trecut un prag nou (verifică în stats.md să nu fi fost deja sărbătorit):
 1. Îi trimite lui Daniel salutul, nivelul atins și pragul următor.
 2. Postează în aceeași zi un clip scurt de mulțumire (om-băț sau Mihai & Ana care sar în aer, cifra mare pe ecran, „Mulțumim! Următoarea oprire: <prag>”), cu întrebarea „Ce vrei să explicăm mai departe?”. Notează pragul în stats.md.
-- 2026-12-20 (Daniel): minim 1 postare TikTok pe zi cu OKX, declarată (commercialContentThirdParty true + disclaimer), pe clipul de la 10:00; riscul de politică TikTok asumat de Daniel; oprire și notificare la orice ștergere, strike sau restricție.
