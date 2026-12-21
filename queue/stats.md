@@ -385,3 +385,19 @@ Concluzii:
 - Top 3 TT: Ion & Maria rate „fără dobândă” 861 (19 dec) · mit „banca dă faliment” 491 (13 dec) · mit #9 „salariu mic” 486 (15 dec). Zilele 13 și 19 dec (postări peste 450) au adus câte +4.
 - Postarea TT-OKX din 20 dec (abonamente, om-băț cu OKX): încă necitită; se compară cu om-băț 260.
 - Decizii: om-băț oprit pe TT și IG; 10:00 = TOP 3 cu OKX (E7); sunet pe toate caruselele TT; teaser mituri scos; Ion & Maria 4 seri (E8); continuare la ≥ 2,5× mediana (E9, prima luni 22 dec). Grafic: queue/urmaritori_2026-12-20.png.
+
+## Citire 2026-12-21 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-19 | mit #13: plăcerile (50/30/20) | carusel E2/E6 | E2, E6, E5 S-sunet, F-final | TT 1.376 (5 like) | 0 | 0 | TT +4
+2026-12-19 | rate „fără dobândă” la televizor | bandă desenată Ion & Maria | E5 S-sunet, H-forte, F-final | TT 901 (4 like) · IG 3 | 0 | 0 | TT +4
+2026-12-19 | apa și gunoiul +15,6% (10:00) | om-băț | E4, H-forte, F-mijloc | TT 263 (1 like) · IG 2 | 0 | 0 | TT +4
+2026-12-20 | abonamentele indexate (10:00) | om-băț CU OKX | TT-OKX, H-forte, F-mijloc | TT 755 (la ~20h, 4 like) · IG 6 | 0 | 0 | TT +3
+2026-12-20 | mit #14: salteaua | carusel E2/E6 | E2, E6, E5 S-fără, F-final | TT 915 (la ~18h, 6 like) | 0 | 0 | TT +3
+2026-12-20 | fondul de urgență | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 8 | 0 | 0 | -
+2026-12-20 | o zi la schi ~1.200 lei (E1) | carusel E1 + IG REEL | E1, E5 S-fără, F-final | TT 822 (la ~14h, 4 like) · IG 4 | 2 | 0 | TT +3
+Urmăritori: TikTok 680 (+3 pe 20 dec; 677 → 680). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- Distribuția TT a sărit pe tot contul: toate cele 3 postări din 20 dec sunt la 755-915 în sub 24h, față de mediana 302 din 13-19 dec, iar mitul #13 a crescut de la 315 la 1.376 într-o zi. Fiindcă a urcat și om-bățul, efectul nu ține de un singur format. Mediana de 302 e depășită: pragul E9 (2,5x) se recalculează în analiza de duminică.
+- TT-OKX în prima zi: 755, de ~2,9 ori mediana om-băț (260). OKX declarat nu a tăiat distribuția (n=1, într-o zi în care a urcat tot contul).
+- Views de ~3 ori mai multe, dar follow doar +3: conversia views → follow a scăzut. Candidat pentru continuare: mitul #13 (50/30/20 pus pe un salariu real), pe 22 sau 23 dec la 12:00.

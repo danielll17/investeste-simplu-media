@@ -1,0 +1,173 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria · Partea 2",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Ion a uitat o rată la televizor. <span class=\"accent\">Urma poate rămâne 4&nbsp;ani.</span>",
+   "narr": "Partea 2: televizorul de 6.000&nbsp;lei, „fără&nbsp;dobândă”.",
+   "mihai": [
+    "surprised",
+    "phone"
+   ],
+   "ana": [
+    "worried",
+    "hips"
+   ]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    [
+     "l",
+     "Rata era pe 25. Azi e 28. Trei zile, ce mare lucru?"
+    ],
+    [
+     "r",
+     "Zero la sută era doar dacă plăteai la timp."
+    ]
+   ],
+   "mihai": [
+    "think",
+    "shrug"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "card": {
+    "t": "Rata uitată: 1.000 lei",
+    "v": "~20 lei pe lună",
+    "rows": [
+     [
+      "Plătită la timp",
+      "0 lei",
+      "ok"
+     ],
+     [
+      "Neplătită integral",
+      "24% pe an",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Exemplu: dobânda cardurilor Star (tarife BT, 15&nbsp;dec.&nbsp;2026). La tine, vezi contractul.",
+   "say": [
+    [
+     "l",
+     "Doar 20 de lei? Trăim."
+    ]
+   ],
+   "mihai": [
+    "happy",
+    "down"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Nu suma doare. Zilele.",
+    "v": "Ce urmează",
+    "rows": [
+     [
+      "30+ zile",
+      "Biroul de Credit",
+      "bad"
+     ],
+     [
+      "Urma rămâne",
+      "4 ani",
+      "bad"
+     ],
+     [
+      "90 zile la rând",
+      "pot cere tot",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Înainte de raportare primești o notificare, cu cel puțin 15 zile. Nu o lăsa în&nbsp;plic.",
+   "mihai": [
+    "surprised",
+    "down"
+   ],
+   "ana": [
+    "worried",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Patru ani, pentru o rată?"
+    ],
+    [
+     "r",
+     "Și fix atunci copiii vor credit pentru casă, cu noi codebitori."
+    ]
+   ],
+   "narr": "Băncile se uită în istoric când ceri un&nbsp;credit.",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "title": "Ai uitat o rată?<br><span class=\"accent\">Fă asta azi.</span>",
+   "opts": "<span class=\"accent\">1.</span> Plătești toată rata, nu doar suma&nbsp;minimă.<br><span class=\"accent\">2.</span> Suni banca înainte de ziua&nbsp;30.<br><span class=\"accent\">3.</span> Pui plată automată, din timp.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Gata, am plătit. Și am pus alarmă pe 22."
+    ],
+    [
+     "r",
+     "Alarmă ai și la pastile. Pune plată automată. 😄"
+    ]
+   ],
+   "mihai": [
+    "excited",
+    "phone"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "title": "Ai uitat vreodată o rată? <span class=\"accent\">Ce s-a întâmplat?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ]
+}

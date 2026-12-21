@@ -1,0 +1,160 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "8 cete de colindători într-o seară. Mihai a dat câte 50 de lei: 400 de lei. 🎶\nCât dai la colindători ca să nu rămâi fără bani de sărbători: pui din timp o sumă totală într-un plic, o schimbi în bancnote de 5 și 10 lei și ții pregătite covrigi și mandarine (exemplu ipotetic, 400 → 150 lei). Bucuria e aceeași, bugetul nu.\nVoi cât dați la colindători? Scrie suma în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#colindatori",
+  "#craciun",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wallet",
+  "ana": "wow",
+  "big": "Colindători: 400 lei.",
+  "big_size": 80,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Au venit 8 cete de colindători! 🎶"
+    ],
+    [
+     "ana",
+     "Și cât le-ai dat?"
+    ]
+   ],
+   "d": 5.5,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "Câte 50 de lei. Atât aveam în portofel…"
+    ],
+    [
+     "ana",
+     "De opt ori?"
+    ]
+   ],
+   "d": 6,
+   "big": "8 × 50 = 400 lei",
+   "big_color": "#E23B3B",
+   "big_size": 92,
+   "big_at": 0.4
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Nu puteam să zic nu la „O, ce veste”!"
+    ],
+    [
+     "ana",
+     "Nici nu trebuie. Trebuie un plic."
+    ]
+   ],
+   "d": 6,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "DE CE SE DUC BANII",
+   "words": [
+    "Nu pe un cadou mare.",
+    "Pe sume mici, date",
+    "*fără să le aduni*"
+   ],
+   "size": 80,
+   "d": 5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "smirk",
+   "say": [
+    [
+     "ana",
+     "150 de lei în plic, schimbați în 5 și 10."
+    ],
+    [
+     "mihai",
+     "Și rămân 250 de lei. 😮"
+    ]
+   ],
+   "d": 6,
+   "big": "400 → 150 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 96,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Pui suma *totală*",
+    "într-un plic, la ușă",
+    "2. O schimbi în",
+    "bancnote de 5 și 10 lei",
+    "3. Când se termină:",
+    "covrigi și mandarine"
+   ],
+   "size": 62,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "jar",
+   "say": [
+    [
+     "mihai",
+     "Anul ăsta colindă toată scara! 🎄"
+    ],
+    [
+     "ana",
+     "Și avem bani și în ianuarie."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Voi cât dați",
+    "la *colindători*?"
+   ],
+   "size": 96,
+   "sub": "Scrie suma în comentarii 👇",
+   "d": 5
+  }
+ ]
+}

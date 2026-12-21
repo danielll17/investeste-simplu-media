@@ -1,0 +1,51 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "<div style='font-size:46px;letter-spacing:0;color:#f08a00;margin-bottom:26px'>TOP 3 REDUCERI DE IMPOZIT</div>Lași la stat până la ~695&nbsp;lei pe&nbsp;an. Și nu te anunță&nbsp;nimeni.",
+   "sub": "<span style='color:#cfc9bb'>Le primești doar dacă le ceri. Plafonul din 2026 se închide pe 31&nbsp;decembrie&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "Cum funcționează",
+   "text": "Dacă ești angajat, unele cheltuieli se scad din suma pe care plătești <span class=\"accent\">impozitul&nbsp;de&nbsp;10%</span>.<br><br>Condiția: le plătești tu, iar tu duci actele la&nbsp;HR. Automat nu se întâmplă nimic.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Codul fiscal, art. 78, cu modificările din OUG 8/2026.</small>"
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Abonamentul la&nbsp;sală",
+   "text": "Plafon: <b>100 € pe an</b>.<br>Înapoi la tine: până la <span class=\"accent\">~53&nbsp;lei</span>.<br><br>Puțin, dar e factura pe care o ai deja în&nbsp;telefon.<br><br><small style='font-size:30px;color:#9a958a'>Calcul la cursul BNR de 5,3491 lei (18 dec. 2026).</small>"
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Abonamentul medical",
+   "text": "Plafon: <b>400 € pe an</b>, abonament sau asigurare de sănătate plătite de&nbsp;tine.<br><br>Înapoi la tine: până la <span class=\"accent\">~214&nbsp;lei</span>.<br><br>Dacă îl plătește firma, partea aceea nu se pune la&nbsp;tine."
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "Banii pentru viitorul&nbsp;tău",
+   "text": "<b>400 €</b> la pensia facultativă (Pilonul III): până la ~214&nbsp;lei.<br><b>400 €</b> în acțiuni, obligațiuni sau ETF-uri, <b>nou din martie 2026</b>: până la ~214&nbsp;lei.<br><br>Împreună: <span class=\"accent\">~428&nbsp;lei</span>.<br><br><small style='font-size:30px;color:#9a958a'>Doar prin intermediarii prevăzuți de lege: întreabă brokerul dacă îți dă documentul pentru angajator. Investițiile pot scădea.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci săptămâna&nbsp;asta",
+   "text": "1. Strângi facturile din 2026: sală, medical, pensie, investiții.<br>2. Scrii la HR: „Ce acte vă trebuie pentru deducerile de la art.&nbsp;78?”<br>3. Întrebi <span class=\"accent\">până când</span> le primesc pentru salariul pe&nbsp;decembrie.<br><br>Nu cumpăra ceva doar pentru reducere: primești înapoi 10%, nu&nbsp;tot."
+  },
+  {
+   "type": "cta",
+   "title": "Și restul?",
+   "text": "Întâi fondul de urgență. Apoi eu pun lunar o sumă mică în Bitcoin pe OKX, licențiat MiCA, cu cumpărare recurentă. Doar bani de care nu am nevoie luna&nbsp;asta.<br><br>Atenție: crypto nu intră la reducerile de&nbsp;mai&nbsp;sus.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce zici?",
+   "text": "Știai că poți cere banii ăștia? <span class=\"accent\">Ai cerut vreodată la&nbsp;HR?</span><br><br>Scrie DA sau NU în comentarii 👇<br><br>Trimite-i unui coleg care merge la sală. Un follow mă ajută enorm&nbsp;🙂"
+  }
+ ]
+}
