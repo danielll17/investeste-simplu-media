@@ -1,0 +1,51 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "<div style='font-size:46px;letter-spacing:0;color:#f08a00;margin-bottom:26px'>TOP 3 LOCURI PENTRU BANII TĂI</div>1.000&nbsp;lei lăsați în cont pierd ~63&nbsp;lei într-un&nbsp;an.",
+   "sub": "<span style='color:#cfc9bb'>Locul 1 se cumpără doar până pe 8&nbsp;ianuarie&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "De unde ~63 de lei",
+   "text": "Prețurile au crescut cu <span class=\"accent\">6,74%</span> într-un&nbsp;an.<br><br>Dacă cresc la fel și de acum, 1.000&nbsp;lei vor cumpăra peste un an cât ~937&nbsp;lei&nbsp;azi.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Inflația anuală, noiembrie 2026 (INS). Calcul ipotetic, inflația se poate schimba.</small>"
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Contul curent",
+   "text": "Dobândă: de obicei <b>0%</b> sau aproape.<br><br>Aici ții doar banii <span class=\"accent\">lunii&nbsp;asta</span>: chirie, facturi, mâncare.<br><br>Restul se topește încet, fără să&nbsp;vezi."
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Contul de economii sau depozitul",
+   "text": "Dobânda medie la depozitele noi: <span class=\"accent\">~5%</span> pe&nbsp;an.<br>La 1.000 lei: ~51&nbsp;lei, înainte de&nbsp;impozit.<br><br>Locul pentru <b>fondul de urgență</b>: banii care trebuie să fie la îndemână.<br><br><small style='font-size:30px;color:#9a958a'>BNR, depozitele noi ale populației, sept. 2026: 5,07%. La tine contează oferta băncii.</small>"
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "Titlurile de stat Tezaur",
+   "text": "1 an: <b>6,50%</b> · 3 ani: <b>7,00%</b> · 5 ani: <b>7,50%</b>.<br>Dobânda nu se&nbsp;impozitează.<br><br>La 1.000 lei pe 1 an: <span class=\"accent\">65&nbsp;lei</span>. Cam cât ia inflația, nu&nbsp;mai&nbsp;puțin.<br><br><small style='font-size:30px;color:#9a958a'>Ministerul Finanțelor, ediția din 7 dec. 2026. Ghișeul.ro până pe 6 ian., SPV și Poșta din oraș până pe 7 ian., Trezoreria până pe 8 ian.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci săptămâna&nbsp;asta",
+   "text": "1. În contul curent lași doar banii&nbsp;lunii.<br>2. Fondul de urgență în cont de economii: <span class=\"accent\">3 luni</span> de&nbsp;cheltuieli.<br>3. Ce nu-ți trebuie un an: Tezaur, până pe 6-8&nbsp;ianuarie.<br><br>Ții titlurile până la termen ca să iei dobânda din&nbsp;anunț."
+  },
+  {
+   "type": "cta",
+   "title": "Și pe termen lung?",
+   "text": "Abia după fondul de urgență: eu pun lunar o sumă mică în Bitcoin pe OKX, licențiat MiCA, cu cumpărare recurentă. Doar bani de care nu am nevoie ani de&nbsp;zile.<br><br>Crypto poate scădea mult. Nu e loc pentru fondul de&nbsp;urgență.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce zici?",
+   "text": "Banii tăi de rezervă unde stau acum? <span class=\"accent\">Cont, depozit, titluri sau&nbsp;saltea?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-i cuiva care a primit bani de Crăciun. Un follow mă ajută enorm&nbsp;🙂"
+  }
+ ]
+}

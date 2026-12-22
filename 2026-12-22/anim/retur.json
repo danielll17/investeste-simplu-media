@@ -1,0 +1,157 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai a luat cadouri de 700 de lei. Dacă nu plac, îi dă cineva banii înapoi? 🎁\nRetur cadou după Crăciun: ce ai cumpărat online poți returna în 14 zile de la primire, fără motiv (OUG 34/2014). În magazinul fizic nu există un drept legal de retur doar pentru că nu-ți place: depinde de politica magazinului (InfoCons). Cere bon cadou și regulile de retur în scris.\nVoi ați returnat vreodată un cadou? Bani sau voucher? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#retur",
+  "#cadouri",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wallet",
+  "ana": "wow",
+  "big": "Cadoul nu place. Și acum?",
+  "big_size": 76,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Gata cadourile! Geaca pentru soră-mea, căștile pentru tata. 🎁"
+    ],
+    [
+     "ana",
+     "Și dacă nu le plac?"
+    ]
+   ],
+   "d": 5.5,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Le duc înapoi și iau banii. E legea, nu?"
+    ],
+    [
+     "ana",
+     "Depinde de unde le-ai luat."
+    ]
+   ],
+   "d": 5.5,
+   "big": "400 + 300 = 700 lei",
+   "big_color": "#141414",
+   "big_size": 84,
+   "big_at": 0.4,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CUMPĂRAT ONLINE",
+   "words": [
+    "*14 zile* de la primire",
+    "ca să te răzgândești,",
+    "fără niciun motiv"
+   ],
+   "sub": "Banii înapoi în max. 14 zile. OUG 34/2014",
+   "size": 76,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CUMPĂRAT DIN MAGAZIN",
+   "words": [
+    "Legea *nu te obligă*",
+    "să primești banii",
+    "doar pentru că nu-ți place"
+   ],
+   "sub": "Depinde de politica magazinului (InfoCons)",
+   "size": 74,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Deci geaca de 400 de lei poate rămâne la mine?"
+    ],
+    [
+     "ana",
+     "Sau primești doar un voucher. Întreabă la casă."
+    ]
+   ],
+   "d": 6,
+   "big": "Bani sau voucher?",
+   "big_color": "#141414",
+   "big_size": 84,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Ceri *bon cadou*",
+    "și politica de retur scrisă",
+    "2. Online: anunți returul",
+    "în cele 14 zile",
+    "3. Defect? Garanția legală:",
+    "2 ani, oriunde ai cumpărat"
+   ],
+   "size": 60,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "jar",
+   "say": [
+    [
+     "mihai",
+     "Am cerut bonuri cadou pentru tot. 😎"
+    ],
+    [
+     "ana",
+     "Și dacă tot nu plac, banii rămân în familie."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ai returnat vreodată",
+    "un *cadou*?"
+   ],
+   "sub": "Bani sau voucher? Scrie în comentarii 👇",
+   "size": 92,
+   "d": 5
+  }
+ ]
+}

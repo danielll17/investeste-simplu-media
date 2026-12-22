@@ -401,3 +401,22 @@ Concluzii:
 - Distribuția TT a sărit pe tot contul: toate cele 3 postări din 20 dec sunt la 755-915 în sub 24h, față de mediana 302 din 13-19 dec, iar mitul #13 a crescut de la 315 la 1.376 într-o zi. Fiindcă a urcat și om-bățul, efectul nu ține de un singur format. Mediana de 302 e depășită: pragul E9 (2,5x) se recalculează în analiza de duminică.
 - TT-OKX în prima zi: 755, de ~2,9 ori mediana om-băț (260). OKX declarat nu a tăiat distribuția (n=1, într-o zi în care a urcat tot contul).
 - Views de ~3 ori mai multe, dar follow doar +3: conversia views → follow a scăzut. Candidat pentru continuare: mitul #13 (50/30/20 pus pe un salariu real), pe 22 sau 23 dec la 12:00.
+
+## Citire 2026-12-22 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-20 | abonamentele indexate (10:00) | om-băț CU OKX | TT-OKX, H-forte, F-mijloc | TT 756 (4 like) · IG 8 | 0 | 0 | TT +3
+2026-12-20 | mit #14: salteaua | carusel E2 | E2, E6, E5 S-fără, F-final | TT 939 (6 like) | 0 | 0 | TT +3
+2026-12-20 | fondul de urgență | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 11 | 0 | 0 | -
+2026-12-20 | o zi la schi ~1.200 lei (E1) | carusel E1 + IG REEL | E1, E5 S-fără, F-final | TT 861 (4 like) · IG 5 | 2 | 0 | TT +3
+2026-12-21 | TOP 3 deduceri la salariu (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 731 (la ~20h, 6 like) · IG 8 | 0 | 0 | TT +0
+2026-12-21 | mit #15: graficele | carusel E2 | E2, F-final, S-sunet | TT 772 (la ~18h, 6 like) | 0 | 0 | TT +0
+2026-12-21 | colindătorii, 400 lei | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 115 (1 like) | 0 | 0 | -
+2026-12-21 | rata uitată, partea 2 (E9) | bandă desenată Ion & Maria | E9, S-sunet, H-forte, F-final | TT 865 (la ~14h, 7 like) · IG 0 | 0 | 0 | TT +0
+2026-12-19 | mit #13: plăcerile (50/30/20) | carusel E2/E6 | E2, E6, E5 S-sunet | TT 1.383 (5 like) | 0 | 0 | TT +4
+Urmăritori: TikTok 680 (+0 pe 21 dec; 680 → 680). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- 21 dec: 3 postări TT între 731 și 865 views (~2.400 în total), dar 0 urmăritori noi. Views-urile au rămas la nivelul nou (~2,5× mediana veche), conversia în follow a căzut la zero. Problema e acum doar views → follow: de testat un motiv clar de follow (serie cu continuare, „partea 2 mâine”), nu încă un format.
+- TT-OKX cu TOP 3 (731) e la nivelul celorlalte postări din zi (772, 865): OKX declarat nu taie vizibil distribuția (n=2: 756, 731).
+- Instagram: Mihai & Ana cu colindătorii a făcut 115 views, de ~14 ori mediana IG REEL (8). Prima postare IG peste 100. Tema de tradiție/sărbătoare cu bani mici (plicul pentru colindători) e candidat pentru continuare pe IG (E9 pe Instagram).
+- Azi: continuare E9 pentru mitul #13 (1.383): „partea 2”, 50/30/20 pe salariul mediu real (INS).

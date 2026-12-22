@@ -1,0 +1,168 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Ion a dat 1.000 lei pe cabana de Revelion. <span class=\"accent\">Pe chitanță scrie „arvună”.</span>",
+   "narr": "Și acum vrea să renunțe.",
+   "mihai": [
+    "worried",
+    "phone"
+   ],
+   "ana": [
+    "surprised",
+    "hips"
+   ]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    [
+     "l",
+     "Ne-au chemat ai tăi de Revelion. Anulăm cabana și ne dau banii înapoi."
+    ],
+    [
+     "r",
+     "Ai dat avans sau arvună? Nu e același lucru."
+    ]
+   ],
+   "mihai": [
+    "happy",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Cabana: 3.000 lei",
+    "v": "Ai dat 1.000 lei",
+    "rows": [
+     [
+      "Dacă renunți tu",
+      "pierzi 1.000",
+      "bad"
+     ],
+     [
+      "Dacă renunță proprietarul",
+      "îți dă 2.000",
+      "ok"
+     ]
+    ]
+   },
+   "narr": "Arvuna, Codul civil art. 1544. Exemplu ipotetic.",
+   "say": [
+    [
+     "l",
+     "Stai, de ce ar da el dublu?"
+    ]
+   ],
+   "mihai": [
+    "surprised",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Avans sau arvună?",
+    "v": "Diferența",
+    "rows": [
+     [
+      "Avans",
+      "de regulă revine",
+      "ok"
+     ],
+     [
+      "Arvună",
+      "o pierzi dacă renunți",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "La avans, contează și condițiile de anulare din contract. Citește-le.",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Deci 1.000 de lei pentru o cină la mama?"
+    ],
+    [
+     "r",
+     "Sau sunăm proprietarul. Poate găsește alți clienți și ne lasă să mutăm data."
+    ]
+   ],
+   "narr": "Negocierea e gratis. O înțelegere nouă, scrisă, bate orice ceartă.",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "hips"
+   ]
+  },
+  {
+   "title": "Dai bani pe o rezervare?<br><span class=\"accent\">Verifică 3 lucruri.</span>",
+   "opts": "<span class=\"accent\">1.</span> Pe chitanță: „avans” sau „arvună”?<br><span class=\"accent\">2.</span> Condițiile de anulare, în scris.<br><span class=\"accent\">3.</span> Până când poți anula fără să pierzi&nbsp;bani.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Am vorbit cu el. Mutăm cabana pe februarie, fără bani în plus."
+    ],
+    [
+     "r",
+     "Vezi? Și mergem și la mama. 😄"
+    ]
+   ],
+   "mihai": [
+    "excited",
+    "phone"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "title": "Ai pierdut vreodată un avans sau o arvună? <span class=\"accent\">Pe ce?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ]
+}
