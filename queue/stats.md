@@ -420,3 +420,20 @@ Concluzii:
 - TT-OKX cu TOP 3 (731) e la nivelul celorlalte postări din zi (772, 865): OKX declarat nu taie vizibil distribuția (n=2: 756, 731).
 - Instagram: Mihai & Ana cu colindătorii a făcut 115 views, de ~14 ori mediana IG REEL (8). Prima postare IG peste 100. Tema de tradiție/sărbătoare cu bani mici (plicul pentru colindători) e candidat pentru continuare pe IG (E9 pe Instagram).
 - Azi: continuare E9 pentru mitul #13 (1.383): „partea 2”, 50/30/20 pe salariul mediu real (INS).
+
+## Citire 2026-12-23 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-21 | TOP 3 deduceri la salariu (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 735 (6 like) · IG 8 | 0 | 0 | TT +0
+2026-12-21 | mit #15: graficele | carusel E2 | E2, F-final, S-sunet | TT 780 (7 like) | 0 | 0 | TT +0
+2026-12-21 | colindătorii, 400 lei | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 115 (1 like) | 0 | 0 | -
+2026-12-21 | rata uitată, partea 2 (E9) | bandă desenată Ion & Maria | E9, S-sunet, H-forte | TT 886 (7 like) · IG 0 | 0 | 0 | TT +0
+2026-12-22 | TOP 3 unde ții banii (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 778 (la ~22h, 5 like) · IG 1 | 0 | 2 | TT +2
+2026-12-22 | mit #13 partea 2: 50/30/20 pe salariul mediu (E9) | carusel E2 | E9, E2, S-sunet | TT 880 (la ~20h, 8 like) | 1 | 0 | TT +2
+2026-12-22 | returul cadourilor | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 7 | 0 | 0 | -
+2026-12-22 | arvuna la Revelion (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 802 (la ~14h, 2 like) · IG 0 | 0 | 0 | TT +2
+Urmăritori: TikTok 682 (+2 pe 22 dec; 680 → 682). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- 22 dec: toate cele 3 postări TT între 778 și 880 (nivelul nou se ține a 3-a zi), +2 urmăritori. E9 pe mitul #13 (880) a făcut mai puțin decât originalul (1.389) și a adus +2, nu ≥ 4: ținta E9 ratată pentru ziua asta.
+- TT-OKX cu TOP 3: 756, 735, 778 (n=3), la nivelul celorlalte postări din aceeași zi; singurele 2 comentarii ale zilei au venit pe postarea cu OKX. OKX declarat nu taie distribuția.
+- IG: colindătorii (115) a rămas excepția; returul cadourilor 7. Ce a mers pe IG a fost o tradiție de sărbători cu sumă concretă de dat altora; azi Mihai & Ana pe „bani dați unui prieten” (împrumutul).

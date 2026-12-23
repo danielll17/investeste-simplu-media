@@ -1,0 +1,51 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "<div style='font-size:46px;letter-spacing:0;color:#f08a00;margin-bottom:26px'>TOP 3 ȚEPE DE SĂRBĂTORI</div>3 mesaje care îți pot goli <span class=\"accent\">contul</span> de&nbsp;Crăciun.",
+   "sub": "<span style='color:#cfc9bb'>Locul 1 te sună „de la bancă”&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "De ce acum",
+   "text": "Cumperi mai des, aștepți colete, trimiți bani la rude.<br><br>Escrocii știu asta și mizează pe <span class=\"accent\">grabă</span>.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Avertizare DNSC pentru cumpărăturile de Crăciun, 9 dec. 2026 (Agerpres).</small>"
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Premiul sau voucherul „gratuit”",
+   "text": "„Ai câștigat un voucher de 500 lei.” Completezi un formular, iar formularul îți cere <b>datele&nbsp;cardului</b>.<br><br>Un premiu real nu-ți cere cardul și nici o <span class=\"accent\">taxă</span> ca să-l&nbsp;primești."
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Prietenul care îți cere bani",
+   "text": "„Mă ajuți cu 800 de lei până mâine?” Pe chat, de la cineva&nbsp;cunoscut.<br><br>Uneori contul lui a fost spart printr-un link „loghează-te ca să vezi produsul”.<br><br>Îl <span class=\"accent\">suni</span> pe numărul știut, înainte să trimiți&nbsp;ceva.<br><br><small style='font-size:30px;color:#9a958a'>Sumele sunt exemple.</small>"
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "Apelul „de la bancă”",
+   "text": "„Contul tău e atacat. Mută economiile într-un <b>cont sigur</b>.” Sau: „Instalează aplicația asta, te ajutăm noi.”<br><br>Numărul afișat poate fi&nbsp;falsificat.<br><br>Banca nu-ți cere să muți bani sau să-i dai acces la&nbsp;<span class=\"accent\">telefon</span>."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci de&nbsp;azi",
+   "text": "1. Pentru un transfer dai doar <span class=\"accent\">IBAN-ul și numele</span>. Nu cardul, nu&nbsp;codurile.<br>2. Te sună „banca”? Închizi și suni tu la numărul de pe&nbsp;card.<br>3. Ai pățit-o? Blochezi cardul din aplicație, apoi poliția și DNSC la&nbsp;<b>1911</b>."
+  },
+  {
+   "type": "cta",
+   "title": "Și când investești?",
+   "text": "Aceeași regulă: doar platforme autorizate, cu 2FA pornit. Eu pun lunar o sumă mică în Bitcoin pe OKX, licențiat MiCA în UE, cu cumpărare recurentă.<br><br>Abia după fondul de urgență, doar bani de care nu am nevoie. Cine te sună să-ți „dubleze banii” e țeapă.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce zici?",
+   "text": "Ai primit vreodată un mesaj sau un apel ca ăsta? <span class=\"accent\">Ce&nbsp;scria?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-o cuiva din familie înainte de Crăciun. Un follow mă ajută enorm&nbsp;🙂"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Un prieten îi cere lui Mihai 1.000 de lei, „până pe 10 ianuarie”. 💸\nCum împrumuți bani unui prieten fără să rămâi pe minus: dai doar cât îți permiți să nu mai vezi, niciodată din fondul de urgență, și trimiți prin transfer bancar, cu „împrumut, returnare 10 ian.” la detalii (exemplu ipotetic). „Acum nu pot” e și el un răspuns.\nȚi-a dat cineva înapoi banii împrumutați? DA, NU sau „încă aștept”? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#imprumut",
+  "#prieteni",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "phone",
+  "ana": "wow",
+  "big": "1.000 lei „până pe 10”.",
+  "big_size": 76,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Andrei îmi cere 1.000 de lei. „Până pe 10 ianuarie.” 📱"
+    ],
+    [
+     "ana",
+     "Și tu ce-i zici?"
+    ]
+   ],
+   "d": 5.5,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "E prietenul meu. Nu-l pot refuza de sărbători."
+    ],
+    [
+     "ana",
+     "Îl poți ajuta fără să rămâi tu pe minus."
+    ]
+   ],
+   "d": 5.5,
+   "big": "1.000 lei",
+   "big_color": "#141414",
+   "big_size": 84,
+   "big_at": 0.4,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "REGULA 1",
+   "words": [
+    "Împrumuți doar",
+    "cât îți permiți",
+    "să *nu mai vezi*"
+   ],
+   "sub": "Nu din fondul de urgență, nu din banii de chirie",
+   "size": 80,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "REGULA 2",
+   "words": [
+    "*Transfer bancar*,",
+    "nu cash, cu „împrumut”",
+    "scris la detalii"
+   ],
+   "sub": "Rămân suma și data, negru pe alb",
+   "size": 74,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Și dacă pe 10 nu-mi dă banii?"
+    ],
+    [
+     "ana",
+     "Pe 11 îl întrebi direct și calm. Nu ții supărarea în tine."
+    ]
+   ],
+   "d": 6,
+   "big": "Pe 11 întrebi.",
+   "big_color": "#141414",
+   "big_size": 84,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Alegi suma pe care",
+    "o poți *pierde* liniștit",
+    "2. Transfer cu data scrisă:",
+    "„împrumut, returnare 10 ian.”",
+    "3. Nu poți? „Acum nu pot”",
+    "e un răspuns întreg"
+   ],
+   "size": 58,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "jar",
+   "say": [
+    [
+     "mihai",
+     "I-am dat 500 de lei, cu data la transfer. 😎"
+    ],
+    [
+     "ana",
+     "Și prietenia rămâne întreagă."
+    ]
+   ],
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ți-a dat cineva *înapoi*",
+    "banii împrumutați?"
+   ],
+   "sub": "DA, NU sau „încă aștept”? Scrie în comentarii 👇",
+   "size": 84,
+   "d": 5
+  }
+ ]
+}
