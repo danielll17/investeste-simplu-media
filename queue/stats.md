@@ -437,3 +437,18 @@ Concluzii:
 - 22 dec: toate cele 3 postări TT între 778 și 880 (nivelul nou se ține a 3-a zi), +2 urmăritori. E9 pe mitul #13 (880) a făcut mai puțin decât originalul (1.389) și a adus +2, nu ≥ 4: ținta E9 ratată pentru ziua asta.
 - TT-OKX cu TOP 3: 756, 735, 778 (n=3), la nivelul celorlalte postări din aceeași zi; singurele 2 comentarii ale zilei au venit pe postarea cu OKX. OKX declarat nu taie distribuția.
 - IG: colindătorii (115) a rămas excepția; returul cadourilor 7. Ce a mers pe IG a fost o tradiție de sărbători cu sumă concretă de dat altora; azi Mihai & Ana pe „bani dați unui prieten” (împrumutul).
+
+## Citire 2026-12-24 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-22 | TOP 3 unde ții banii (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 781 (5 like) · IG 19 | 0 | 2 | TT +2
+2026-12-22 | mit #13 partea 2 (E9) | carusel E2 | E9, E2, S-sunet | TT 889 (8 like) | 1 | 0 | TT +2
+2026-12-22 | arvuna la Revelion (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 846 (2 like) · IG 3 | 0 | 0 | TT +2
+2026-12-23 | TOP 3 țepe de sărbători (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 721 (la ~20h, 1 like) · IG 0 | 0 | 0 | TT +1
+2026-12-23 | mit #16: rambursarea anticipată | carusel E2 | E2, F-final, S-sunet | TT 992 (la ~20h, 5 like) | 0 | 0 | TT +1
+2026-12-23 | împrumutul la prieten | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 8 | 0 | 0 | -
+2026-12-23 | Revelionul în oraș ~1.260 lei (E1) | carusel E1 + IG REEL | E1, S-sunet, H-forte | TT 807 (la ~14h, 0 like) · IG 1 | 0 | 0 | TT +1
+Urmăritori: TikTok 683 (+1 pe 23 dec; 682 → 683). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- 23 dec: mitul #16 (rambursarea anticipată, 992) e cea mai bună postare a zilei și a doua cea mai bună din ultimele 7 zile, după mitul #13 (1.389). Miturile cu o credință despre banii tăi la bancă (credit, salteaua, „banca dă faliment”) rămân cel mai sigur format. TOP 3 cu OKX: 737, 781, 721 (n=4 cu 756), constant, dar sub mituri; țepele (721) au strâns doar 1 like.
+- Engagementul e aproape zero pe tot contul (0-8 like, 0-2 comentarii la ~800 views): postările sunt văzute până la capăt rar. Azi întrebările de final devin mai personale și mai ușor de răspuns (un cuvânt sau o sumă), iar temele țin de banii din ziua de Crăciun.

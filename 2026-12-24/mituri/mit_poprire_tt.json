@@ -1,0 +1,46 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Dacă ai datorii, executorul îți ia tot&nbsp;<span class=\"accent\">salariul</span>.”",
+   "sub": "<span style='color:#cfc9bb'>MITUL #17 · MIT SAU ADEVĂR?<br>Slide 5: cât îți rămâne din 5.755&nbsp;lei&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "Ce se zice",
+   "text": "Ai o rată restantă, o amendă sau o datorie la ANAF.<br><br>Și ți-e frică: „Dacă vine poprirea, rămân cu <span class=\"accent\">0&nbsp;lei</span>.”<br><br>La final te întreb ceva 👀"
+  },
+  {
+   "type": "text",
+   "title": "Verdict: MIT",
+   "text": "Din salariul net se poate reține cel mult <span class=\"accent\">o&nbsp;treime</span> pentru datorii obișnuite.<br><br>Cel mult <b>jumătate</b> pentru pensia de întreținere sau când sunt mai multe popriri pe același&nbsp;venit.<br><br><small style='font-size:30px;color:#9a958a'>Codul de procedură civilă, art. 729.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Ce nu se poate lua",
+   "text": "<b>Alocația copilului</b>, ajutorul de maternitate, bursele de la stat și diurna nu pot fi&nbsp;poprite.<br><br>Iar la venituri sub salariul minim net, protecția e și mai&nbsp;<span class=\"accent\">mare</span>.<br><br><small style='font-size:30px;color:#9a958a'>Codul de procedură civilă, art. 729.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Pe cifre",
+   "text": "Salariul mediu net: 5.755&nbsp;lei.<br><br>O singură poprire, datorie obișnuită:<br>se pot reține max. <b>~1.918&nbsp;lei</b><br>îți rămân cel puțin <span class=\"accent\">~3.837&nbsp;lei</span><br><br><small style='font-size:30px;color:#9a958a'>Salariul mediu net: INS, oct. 2026. Calcul ipotetic, o singură poprire.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "Datoria nu dispare. Crește cu dobânzi, penalități și cheltuieli de&nbsp;executare.<br><br>Și poprirea poate ajunge și pe <b>contul</b> în care îți intră salariul. Banca trebuie să aplice tot limita&nbsp;<span class=\"accent\">legală</span>."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci dacă ai&nbsp;poprire",
+   "text": "1. Ceri la HR o <span class=\"accent\">adeverință de salariu</span>.<br>2. O duci la bancă și la executor, ca să rețină doar cota&nbsp;legală.<br>3. Suni creditorul și ceri eșalonare, înainte să crească&nbsp;datoria.<br><br>Nu e consultanță juridică."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce zici?",
+   "text": "Știai că poprirea are o limită? <span class=\"accent\">MIT sau ADEVĂR</span>, ce credeai până&nbsp;azi?<br><br>Scrie în comentarii 👇<br><br>Trimite-o cuiva care are nevoie. Un follow mă ajută enorm&nbsp;🙂"
+  }
+ ]
+}

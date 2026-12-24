@@ -1,0 +1,168 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Ion ia 3.000 lei credit rapid pentru cadouri. <span class=\"accent\">Poate da înapoi 6.000.</span>",
+   "narr": "Legal. Și aprobarea vine în 10 minute.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "surprised",
+    "hips"
+   ]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    [
+     "l",
+     "Mai avem cadouri de luat. Iau 3.000 de lei de pe aplicație, fără acte."
+    ],
+    [
+     "r",
+     "Ai văzut cât dai înapoi în total? Nu rata. Totalul."
+    ]
+   ],
+   "mihai": [
+    "happy",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Credit rapid: 3.000 lei",
+    "v": "Ce permite legea",
+    "rows": [
+     [
+      "Cost maxim pe zi",
+      "1% = 30 lei",
+      "bad"
+     ],
+     [
+      "Total maxim",
+      "6.000 lei",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Plafon pentru credite de până la 5.000 lei, Legea 243/2024. Totalul nu poate trece de dublul sumei.",
+   "say": [
+    [
+     "l",
+     "Stai. Dublu?"
+    ]
+   ],
+   "mihai": [
+    "surprised",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Ce cauți în contract",
+    "v": "Înainte să semnezi",
+    "rows": [
+     [
+      "DAE",
+      "costul pe an",
+      ""
+     ],
+     [
+      "Total de plată",
+      "cât dai înapoi",
+      ""
+     ]
+    ]
+   },
+   "narr": "Rata lunară mică poate ascunde un total mare. DAE și totalul sunt obligatorii în contract.",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Dar copiii așteaptă cadouri..."
+    ],
+    [
+     "r",
+     "Așteaptă Crăciunul cu noi, nu un credit. Facem o listă cu ce avem."
+    ]
+   ],
+   "narr": "Un cadou mai mic azi bate o rată de două ori mai mare în ianuarie.",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "hips"
+   ]
+  },
+  {
+   "title": "Ți-e greu înainte de sărbători?<br><span class=\"accent\">Fă asta înainte de IFN.</span>",
+   "opts": "<span class=\"accent\">1.</span> Faci bugetul cadourilor din ce&nbsp;ai.<br><span class=\"accent\">2.</span> Citești DAE și totalul de&nbsp;plată.<br><span class=\"accent\">3.</span> Ai un credit peste plafon? Ceri în scris reducerea&nbsp;costului.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Am șters aplicația. Facem cadouri de 300 de lei, nu de 3.000."
+    ],
+    [
+     "r",
+     "Și în ianuarie nu plătim Crăciunul de două ori. 😄"
+    ]
+   ],
+   "mihai": [
+    "excited",
+    "phone"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "title": "Ai luat vreodată un credit rapid de sărbători? <span class=\"accent\">DA sau NU?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ]
+}

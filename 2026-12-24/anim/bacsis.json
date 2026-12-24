@@ -1,0 +1,156 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Poștașul, curierul, gunoierii, femeia de la scară. Mihai a dat 600 de lei de sărbători fără să-și dea seama. 🎁\nCât dai bacșiș de Crăciun fără să-ți strici bugetul: faci lista oamenilor care te-au ajutat tot anul, alegi o sumă totală înainte și o împarți în plicuri. Exemplu ipotetic: 600 → 300 lei, cu un bilet de mulțumire. Recunoștința nu se măsoară în bancnote.\nTu cui dai ceva de sărbători? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#craciun",
+  "#bacsis",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wallet",
+  "ana": "wow",
+  "big": "600 lei în bacșișuri.",
+  "big_size": 76,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Poștașul, curierul, gunoierii, femeia de la scară... 💸"
+    ],
+    [
+     "ana",
+     "Și cât ai dat în total?"
+    ]
+   ],
+   "d": 5.5,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "Câte 50, câte 100... Nu știu. Cam 600 de lei?"
+    ],
+    [
+     "ana",
+     "Fără listă, banii pleacă pe rând și nu-i mai vezi."
+    ]
+   ],
+   "d": 5.5,
+   "big": "~600 lei",
+   "big_color": "#141414",
+   "big_size": 84,
+   "big_at": 0.4,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "REGULA 1",
+   "words": [
+    "Întâi *suma totală*,",
+    "apoi oamenii"
+   ],
+   "sub": "Decizi o dată cât dai de sărbători, nu la fiecare sonerie",
+   "size": 80,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "REGULA 2",
+   "words": [
+    "O *listă* scurtă:",
+    "cine chiar te-a ajutat",
+    "tot anul"
+   ],
+   "sub": "Plicurile pregătite dinainte, cu un bilet de mulțumire",
+   "size": 74,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Dar dacă dau mai puțin, par zgârcit."
+    ],
+    [
+     "ana",
+     "Un „Mulțumim!” scris de mână contează mai mult decât suma."
+    ]
+   ],
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Alegi suma totală,",
+    "de exemplu *300 de lei*",
+    "2. Faci lista: 4-6 oameni",
+    "3. Plicuri gata pe hol,",
+    "cu un bilet scris de mână"
+   ],
+   "sub": "Sumele sunt un exemplu",
+   "size": 60,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "jar",
+   "say": [
+    [
+     "mihai",
+     "300 de lei, 5 plicuri, 5 bilețele. Gata! 😎"
+    ],
+    [
+     "ana",
+     "Și ceilalți 300 rămân pentru ianuarie."
+    ]
+   ],
+   "d": 5.5,
+   "big": "600 → 300 lei",
+   "big_color": "#141414",
+   "big_size": 80,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu cui dai *ceva*",
+    "de sărbători?"
+   ],
+   "sub": "Poștaș, curier, gunoieri? Scrie în comentarii 👇",
+   "size": 84,
+   "d": 5
+  }
+ ]
+}
