@@ -1,0 +1,156 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Masa de Crăciun a costat 800 de lei. Un sfert ajunge la gunoi. 🎄\nCe faci cu mâncarea rămasă după Crăciun: congelezi azi sarmalele și friptura în porții, cu data pe caserolă, și faci lista de Revelion pornind de la ce ai deja. Exemplu ipotetic: 200 de lei rămân în cont, nu în gunoi.\nCe rămâne mereu nemâncat la voi? Scrie în comentarii 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#craciun",
+  "#risipaalimentara",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "shrug",
+  "ana": "wow",
+  "big": "200 lei, la gunoi.",
+  "big_size": 80,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Au rămas jumătate din sarmale și tot cozonacul."
+    ],
+    [
+     "ana",
+     "Și ce faci cu ele?"
+    ]
+   ],
+   "d": 5.5,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "Le țin în frigider până ne săturăm. Apoi... la gunoi."
+    ],
+    [
+     "ana",
+     "Masa a costat 800 de lei. Un sfert = 200."
+    ]
+   ],
+   "d": 6,
+   "big": "~200 lei",
+   "big_color": "#E23B3B",
+   "big_size": 84,
+   "big_at": 0.45,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "REGULA 1",
+   "words": [
+    "*Congelezi* azi,",
+    "nu peste 4 zile"
+   ],
+   "sub": "Sarmalele și friptura, în porții mici, cu data scrisă pe ele",
+   "size": 82,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "REGULA 2",
+   "words": [
+    "Revelionul se face",
+    "din ce *ai deja*"
+   ],
+   "sub": "Înainte de cumpărături, faci o poză la frigider",
+   "size": 78,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Dar nu vreau să mănânc sarmale o săptămână."
+    ],
+    [
+     "ana",
+     "Nu trebuie. Le scoți în ianuarie."
+    ]
+   ],
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Porții în *congelator*,",
+    "cu data pe caserolă",
+    "2. Poză la frigider",
+    "înainte de cumpărături",
+    "3. Lista de Revelion",
+    "pornește de la resturi"
+   ],
+   "sub": "Sumele din clip sunt un exemplu",
+   "size": 60,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "jar",
+   "say": [
+    [
+     "mihai",
+     "Am pus 6 caserole la congelator! 😎"
+    ],
+    [
+     "ana",
+     "Și 200 de lei rămân în cont, nu în gunoi."
+    ]
+   ],
+   "d": 5.5,
+   "big": "200 lei salvați",
+   "big_color": "#2F9E5B",
+   "big_size": 76,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ce rămâne mereu",
+    "*nemâncat* la voi?"
+   ],
+   "sub": "Sarmale, cozonac, salată de boeuf? Scrie în comentarii 👇",
+   "size": 84,
+   "d": 5
+  }
+ ]
+}

@@ -452,3 +452,19 @@ Urmăritori: TikTok 683 (+1 pe 23 dec; 682 → 683). Instagram: necitit (ultima 
 Concluzii:
 - 23 dec: mitul #16 (rambursarea anticipată, 992) e cea mai bună postare a zilei și a doua cea mai bună din ultimele 7 zile, după mitul #13 (1.389). Miturile cu o credință despre banii tăi la bancă (credit, salteaua, „banca dă faliment”) rămân cel mai sigur format. TOP 3 cu OKX: 737, 781, 721 (n=4 cu 756), constant, dar sub mituri; țepele (721) au strâns doar 1 like.
 - Engagementul e aproape zero pe tot contul (0-8 like, 0-2 comentarii la ~800 views): postările sunt văzute până la capăt rar. Azi întrebările de final devin mai personale și mai ușor de răspuns (un cuvânt sau o sumă), iar temele țin de banii din ziua de Crăciun.
+
+## Citire 2026-12-25 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-23 | TOP 3 țepe de sărbători (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 724 (2 like) · IG 1 | 0 | 0 | TT +1
+2026-12-23 | mit #16: rambursarea anticipată | carusel E2 | E2, F-final, S-sunet | TT 1.012 (7 like) | 0 | 0 | TT +1
+2026-12-23 | împrumutul la prieten | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 9 | 0 | 0 | -
+2026-12-23 | Revelionul în oraș (E1) | carusel E1 + IG REEL | E1, S-sunet, H-forte | TT 826 (1 like) · IG 2 | 0 | 0 | TT +1
+2026-12-24 | TOP 3 greșeli cu banii de Crăciun (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 742 (la ~20h, 4 like) · IG 0 | 0 | 0 | TT +0
+2026-12-24 | mit #17: poprirea | carusel E2 | E2, F-final, S-sunet | TT 955 (la ~18h, 4 like) | 1 | 1 | TT +0
+2026-12-24 | bacșișul de sărbători | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 3 | 0 | 0 | -
+2026-12-24 | creditul rapid IFN (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 768 (la ~12h, 5 like) · IG 0 | 0 | 0 | TT +0
+Urmăritori: TikTok 683 (+0 pe 24 dec; 683 → 683). Instagram: necitit (ultima cifră 2).
+
+Concluzii:
+- Miturile câștigă a patra zi la rând: #16 a ajuns la 1.012 (a doua postare peste 1.000 din decembrie fără știre), #17 la 955 cu singurul comentariu și singura distribuire din 23-24 dec. Ce merge: o frică despre banii tăi pe care o are toată lumea (bancă, credit, executor), demontată cu articolul de lege. Azi mitul #18 pe aceeași linie (ANAF și banii primiți cadou).
+- TOP 3 cu OKX: 756, 735, 781, 724, 742 (n=5, mediana 742), mult peste ținta E7 (300). OKX declarat nu taie distribuția, dar nici nu aduce follow: 24 dec, 0 urmăritori din ~2.500 views. Ajunul e cea mai slabă zi pentru follow, de urmărit dacă 25-26 dec revine la +1/+2.

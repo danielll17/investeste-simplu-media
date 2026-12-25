@@ -1,0 +1,51 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "<div style='font-size:46px;letter-spacing:0;color:#f08a00;margin-bottom:26px'>TOP 3 DIN 1 IANUARIE</div>Din 1 ianuarie, 3&nbsp;schimbări care îți ating <span class=\"accent\">banii</span>.",
+   "sub": "<span style='color:#cfc9bb'>Locul 1 vine de la primăria&nbsp;ta&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "De ce acum",
+   "text": "Unele sunt deja decise. Altele depind de orașul în care&nbsp;stai.<br><br>Toate te prind în primele luni din&nbsp;<span class=\"accent\">2027</span>.<br><br>La final te întreb ceva 👀"
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Pensiile cresc cu&nbsp;7,4%",
+   "text": "Punctul de pensie: 81 → <b>87&nbsp;lei</b>.<br>Pensia minimă: 1.281 → <span class=\"accent\">1.375&nbsp;lei</span> (+94).<br><br>Cu inflația la 6,74%, asta e creșterea părinților tăi pe tot&nbsp;anul.<br><br><small style='font-size:30px;color:#9a958a'>Ordonanța Guvernului din 18 dec. 2026 (money.ro, Face Toți Banii). Inflația: INS, nov.&nbsp;2026.</small>"
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Salariul minim: același net până în&nbsp;iulie",
+   "text": "La 4.325 lei brut, 200 lei rămân neimpozitați până pe 30 iunie. Net: <b>~2.699&nbsp;lei</b>.<br><br>Din 1 iulie, suma scade la <span class=\"accent\">100&nbsp;lei</span>. Creșterea la 4.600 brut e încă doar&nbsp;propunere.<br><br><small style='font-size:30px;color:#9a958a'>Ordonanța din 18 dec. 2026 (money.ro, 19&nbsp;dec.).</small>"
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "Impozitul pe casă și&nbsp;mașină",
+   "text": "Creșterea de 7,3% nu mai e automată. O decide consiliul local, până pe 31&nbsp;decembrie.<br><br>București: rămâne ca în 2026. Și dacă plătești tot până pe 31 martie, ai <span class=\"accent\">10%&nbsp;reducere</span>.<br><br><small style='font-size:30px;color:#9a958a'>OUG 52/2026; Consiliul General, 22 dec. 2026 (Financiarul, Mediafax).</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci de&nbsp;azi",
+   "text": "1. Cauți pe site-ul primăriei tale taxele pentru&nbsp;2027.<br>2. Pui deoparte de acum banii de impozit, ca să plătești <span class=\"accent\">integral până pe 31&nbsp;martie</span>, dacă orașul tău dă&nbsp;reducere.<br>3. Te uiți cu părinții pe cuponul de pensie din&nbsp;ianuarie."
+  },
+  {
+   "type": "cta",
+   "title": "Și ce rămâne după&nbsp;facturi?",
+   "text": "Eu pun lunar o sumă mică în Bitcoin pe OKX, licențiat MiCA în UE, cu cumpărare recurentă. Automat, fără să mă uit la&nbsp;grafice.<br><br>Abia după fondul de urgență și doar bani de care nu am nevoie luna&nbsp;asta.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce zici?",
+   "text": "Primăria ta a mărit impozitul pentru 2027? <span class=\"accent\">Scrie orașul&nbsp;tău.</span><br><br>Scrie în comentarii 👇<br><br>Dacă ți-a fost util, un follow mă ajută enorm&nbsp;🙂"
+  }
+ ]
+}
