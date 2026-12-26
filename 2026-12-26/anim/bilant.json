@@ -1,0 +1,108 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai credea că a dat 1.500 de lei de Crăciun. Extrasul zice 2.700. 🎄\nCât ai cheltuit de Crăciun, de fapt: deschizi azi extrasul, aduni tot din 15 decembrie încoace și împarți suma la 12. Exemplu ipotetic: 2.700 lei = 225 lei pe lună, puși automat într-un cont separat, și Crăciunul viitor e plătit din timp.\nCât crezi că ai dat tu anul ăsta? Scrie o sumă 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": ["#craciun", "#buget", "#educatiefinanciara"],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "shrug",
+  "ana": "wow",
+  "big": "1.500? Nu. 2.700.",
+  "big_size": 76,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "think",
+   "say": [
+    ["mihai", "Anul ăsta am fost cuminte. Vreo 1.500 de lei pe tot Crăciunul."],
+    ["ana", "Hai să vedem extrasul."]
+   ],
+   "d": 5.5,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "phone",
+   "say": [
+    ["ana", "Cadouri, masa, brad, colindători, taxiuri..."],
+    ["mihai", "Cât?!"]
+   ],
+   "d": 5.5,
+   "big": "2.700 lei",
+   "big_color": "#E23B3B",
+   "big_size": 88,
+   "big_at": 0.45,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "DE CE SE ÎNTÂMPLĂ",
+   "words": ["Ții minte", "*cadourile*.", "Uiți restul."],
+   "sub": "Plățile mici, pe card, nu le mai aduni în cap",
+   "size": 82,
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "TRUCUL",
+   "words": ["Împarți la *12*", "și începi din ianuarie"],
+   "sub": "2.700 lei / 12 = 225 lei pe lună, într-un cont separat (exemplu)",
+   "size": 78,
+   "d": 5.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": ["Ți-a fost util?", "Un *follow* și mâine", "vine următorul sfat. 🙂"],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "smirk",
+   "say": [
+    ["mihai", "225 pe lună sună mai ușor decât 2.700 dintr-odată."],
+    ["ana", "Și în decembrie nu mai iei nimic pe card."]
+   ],
+   "d": 6.5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": ["1. Deschizi *extrasul*", "de la 15 decembrie", "2. Aduni tot, nu doar", "cadourile", "3. Împarți la 12, transfer", "automat în ziua de salariu"],
+   "sub": "Sumele din clip sunt un exemplu",
+   "size": 60,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "jar",
+   "say": [
+    ["mihai", "Gata, transfer automat pe 10 ale lunii! 😎"],
+    ["ana", "Crăciunul viitor e plătit din ianuarie."]
+   ],
+   "d": 5.5,
+   "big": "225 lei / lună",
+   "big_color": "#2F9E5B",
+   "big_size": 76,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": ["Cât crezi că ai dat", "*tu* de Crăciun?"],
+   "sub": "Scrie o sumă în comentarii, apoi verifică extrasul 👇",
+   "size": 84,
+   "d": 5
+  }
+ ]
+}

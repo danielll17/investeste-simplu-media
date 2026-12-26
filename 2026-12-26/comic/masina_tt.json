@@ -1,0 +1,78 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria",
+ "cast": ["ion","maria"],
+ "slides": [
+  {
+   "title": "Ion vinde mașina pe&nbsp;2&nbsp;ianuarie. <span class=\"accent\">Plătește impozitul pe tot 2027.</span>",
+   "narr": "Deși n-o mai conduce nicio zi.",
+   "mihai": ["happy","phone"],
+   "ana": ["surprised","hips"]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    ["l","Am găsit cumpărător. Facem actele după Revelion, e mai lejer."],
+    ["r","Ai verificat cine plătește impozitul pe 2027?"]
+   ],
+   "mihai": ["happy","shrug"],
+   "ana": ["think","point"]
+  },
+  {
+   "card": {
+    "t": "Impozitul pe mașină",
+    "v": "Cine îl plătește",
+    "rows": [
+     ["Vinzi 30 dec.","cumpărătorul","good"],
+     ["Vinzi 2 ian.","tu, tot anul","bad"]
+    ]
+   },
+   "narr": "Îl datorează cine e proprietar pe 31 decembrie a anului anterior. Codul fiscal, art. 471.",
+   "say": [["l","Pe tot anul? Pentru 2 zile?"]],
+   "mihai": ["surprised","down"],
+   "ana": ["smirk","point"]
+  },
+  {
+   "card": {
+    "t": "După vânzare",
+    "v": "Termene",
+    "rows": [
+     ["La primărie","30 zile",""],
+     ["La Poliție","90 zile",""]
+    ]
+   },
+   "narr": "Amândoi declară vânzarea la primărie. Cumpărătorul trece mașina pe numele&nbsp;lui.",
+   "mihai": ["think","down"],
+   "ana": ["happy","point"]
+  },
+  {
+   "say": [
+    ["l","Și dacă el nu o trece pe numele lui?"],
+    ["r","Contează contractul și data lui. Păstrezi tot: contract, declarație, dovezi."]
+   ],
+   "narr": "Fără acte, notificările pot veni tot la&nbsp;tine.",
+   "mihai": ["worried","shrug"],
+   "ana": ["think","hips"]
+  },
+  {
+   "title": "Vinzi mașina acum?<br><span class=\"accent\">Fă asta înainte de 31 decembrie.</span>",
+   "opts": "<span class=\"accent\">1.</span> Semnezi contractul cu data reală, înainte de&nbsp;Revelion.<br><span class=\"accent\">2.</span> Declari vânzarea la primărie în 30 de&nbsp;zile.<br><span class=\"accent\">3.</span> Păstrezi contractul și dovada scoaterii din evidența&nbsp;fiscală.",
+   "mihai": ["happy","phone"],
+   "ana": ["happy","point"]
+  },
+  {
+   "say": [
+    ["l","L-am sunat. Semnăm pe 29, nu pe 2."],
+    ["r","Perfect. Impozitul pe 2027 nu mai e al nostru. 😄"]
+   ],
+   "mihai": ["excited","phone"],
+   "ana": ["smirk","hips"]
+  },
+  {
+   "title": "Ai vândut vreodată o mașină și ai plătit impozitul după? <span class=\"accent\">DA sau NU?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": ["think","down"],
+   "ana": ["smirk","down"]
+  }
+ ]
+}
