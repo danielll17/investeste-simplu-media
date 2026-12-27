@@ -1,0 +1,100 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai avea 400 de lei în dulap și nu știa. Erau cadourile pe care nu le folosește. 🎁\nCe faci cu cadourile nefolosite: încerci întâi returul, dacă ai bonul, iar restul le vinzi online în ianuarie, cu poze bune și preț corect. Banii merg direct în contul de economii. Exemplu ipotetic.\nCe cadou primit n-ai folosit niciodată? Scrie-l 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": ["#cadouri", "#economii", "#educatiefinanciara"],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "shrug",
+  "ana": "wow",
+  "big": "400 lei în dulap",
+  "big_size": 76,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "think",
+   "say": [
+    ["mihai", "Încă un parfum, o boxă și o cană. Le pun în dulap."],
+    ["ana", "Sau le transformi în bani."]
+   ],
+   "d": 5.5,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "phone",
+   "say": [
+    ["ana", "Le pui online în ianuarie. Lumea caută lucruri noi la preț mai mic."],
+    ["mihai", "Și cât iau pe ele?"]
+   ],
+   "d": 6,
+   "big": "~400 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 88,
+   "big_at": 0.45,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "DE CE ACUM",
+   "words": ["Un cadou din dulap", "*pierde* din valoare", "în fiecare lună."],
+   "sub": "Cutia se pierde, modelul se învechește",
+   "size": 80,
+   "d": 5
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": ["Ți-a fost util?", "Un *follow* și mâine", "vine următorul sfat. 🙂"],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "smirk",
+   "say": [
+    ["mihai", "Și dacă află mătușa că i-am vândut cana?"],
+    ["ana", "Păstrezi ce ține de suflet. Restul îl folosește altcineva."]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": ["1. Ai bonul? Încerci", "întâi *returul*", "2. Restul: poze la lumina", "zilei, preț corect", "3. Banii merg direct", "în contul de economii"],
+   "sub": "Sumele din clip sunt un exemplu",
+   "size": 60,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "jar",
+   "say": [
+    ["mihai", "Am vândut parfumul și boxa! 😎"],
+    ["ana", "Și banii merg deoparte, nu pe alt cadou."]
+   ],
+   "d": 5.5,
+   "big": "+380 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 84,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": ["Ce cadou primit", "n-ai folosit *niciodată*?"],
+   "sub": "Scrie-l în comentarii 👇",
+   "size": 84,
+   "d": 5
+  }
+ ]
+}

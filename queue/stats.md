@@ -485,3 +485,19 @@ Urmăritori: TikTok 688 (+5 pe 25 dec; 683 → 688), cea mai bună zi din 19 dec
 Concluzii:
 - Mitul #18 (ANAF și banii cadou, 1.111) e a treia postare peste 1.000 din decembrie fără știre și a cincea zi la rând în care mitul e cea mai bună postare. Frica de stat/bancă/executor demontată cu legea e formatul cel mai sigur; azi mitul #19 pe aceeași linie (Pilonul 2 și moștenirea).
 - TOP 3 cu OKX a coborât la 579 pe 1 ianuarie (titlu de presă, temă „taxe/pensii” care stă mereu la ~260-600). Mediana E7 rămâne ~739 (n=6), peste ținta 300. Ziua de Crăciun a adus +5, dar nu se poate separa efectul caruselului de Crăciun de cel al mitului până nu apare caruselul în Metricool.
+
+## Citire 2026-12-27 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-25 | TOP 3 schimbări din 1 ianuarie (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 723 (4 like) · IG 0-4 | 0 | 0 | TT +5
+2026-12-25 | mit #18: ANAF și banii primiți cadou | carusel E2 | E2, F-final, S-sunet | TT 1.147 (7 like) | 1 | 0 | TT +5
+2026-12-25 | telefonul de sub brad (E1) | carusel E1 + IG REEL | E1, S-sunet, H-forte | TT 925 (5 like) · IG 0-4 | 1 | 0 | TT +5
+2026-12-25 | carusel de Crăciun „lucrurile mici” (17:15) | carusel fără bani | share-familie | TT NEPUBLICAT (eroare TikTok: slide-uri PNG, cere JPEG) · IG REEL publicat | - | - | TT +5
+2026-12-26 | TOP 3 greșeli când începi să investești (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 638 (la ~21h, 7 like) · IG 0-3 | 0 | 0 | TT +3
+2026-12-26 | mit #19: Pilonul 2 se moștenește | carusel E2 | E2, F-final, S-sunet | TT NEPUBLICAT (photo_pull_failed în Metricool) | - | - | TT +3
+2026-12-26 | bilanțul de Crăciun | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 0-3 | 0 | 0 | -
+2026-12-26 | vânzarea mașinii (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 542 (la ~13h, 3 like) · IG 0-3 | 0 | 0 | TT +3
+Urmăritori: TikTok 691 (+3 pe 26 dec; 688 → 691). Instagram: necitit (ultima cifră 2). IG REEL pe 24-26 dec: 0-4 views fiecare (Metricool nu dă titlul pe reel).
+
+Concluzii:
+- Mitul #18 a urcat la 1.147 și rămâne cea mai bună postare a săptămânii; „cât costă” cu telefonul a ajuns la 925 (a doua). 26 dec a fost prima zi fără mit pe TikTok (eșec de publicare) și a adus doar +3, cu 638 și 542 views: fără mit, ziua pierde postarea cea mai puternică. Mitul #19 iese azi la 12:00, în locul unui mit nou.
+- Două eșecuri de publicare pe TikTok în 2 zile (PNG pe 25 dec, photo_pull_failed pe 26 dec) și nimeni n-a reprogramat. De acum: doar JPEG pe TikTok și verificare în getScheduledPosts la rularea următoare; ce a eșuat se reia.

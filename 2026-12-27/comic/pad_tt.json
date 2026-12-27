@@ -1,0 +1,79 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria",
+ "cast": ["ion","maria"],
+ "slides": [
+  {
+   "title": "Ion n-a plătit 130 de lei pe an. <span class=\"accent\">La cutremur ar primi 0.</span>",
+   "narr": "Și ~3 din 4 locuințe din România sunt ca a&nbsp;lui.",
+   "mihai": ["happy","phone"],
+   "ana": ["surprised","hips"]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    ["l","Asigurare la apartament? N-a pățit nimeni nimic în blocul nostru."],
+    ["r","Știi că asigurarea locuinței e obligatorie prin lege?"]
+   ],
+   "mihai": ["happy","shrug"],
+   "ana": ["think","point"]
+  },
+  {
+   "card": {
+    "t": "Asigurarea obligatorie (PAD)",
+    "v": "Cât costă pe an",
+    "rows": [
+     ["Tip A (beton, cărămidă)","130 lei",""],
+     ["Tip B (alte materiale)","50 lei",""]
+    ]
+   },
+   "narr": "Acoperă cutremur, inundații și alunecări de teren. Legea&nbsp;260/2008.",
+   "say": [["l","130 de lei? Atât?"]],
+   "mihai": ["surprised","down"],
+   "ana": ["smirk","point"]
+  },
+  {
+   "card": {
+    "t": "Fără PAD",
+    "v": "Ce riști",
+    "rows": [
+     ["Amendă","100-500&nbsp;lei","bad"],
+     ["Bani de la stat","0&nbsp;lei","bad"]
+    ]
+   },
+   "narr": "Fără poliță, nu primești despăgubiri de la stat pentru dezastre&nbsp;naturale.",
+   "mihai": ["worried","down"],
+   "ana": ["think","point"]
+  },
+  {
+   "say": [
+    ["l","Și dacă ia foc sau ne inundă vecinul?"],
+    ["r","Asta nu e în PAD. Pentru incendiu și vecini e asigurarea facultativă."]
+   ],
+   "narr": "PAD plătește doar clădirea: max. 100.000 lei la tip A, 50.000 lei la tip&nbsp;B.",
+   "mihai": ["think","shrug"],
+   "ana": ["happy","hips"]
+  },
+  {
+   "title": "Ai casă sau apartament?<br><span class=\"accent\">Fă asta azi.</span>",
+   "opts": "<span class=\"accent\">1.</span> Cauți polița PAD în e-mail sau o ceri&nbsp;asigurătorului.<br><span class=\"accent\">2.</span> Dacă nu ai, o faci online: 130 lei pe an la tip&nbsp;A.<br><span class=\"accent\">3.</span> Pui reînnoirea în calendar, cu o săptămână înainte să&nbsp;expire.",
+   "mihai": ["happy","phone"],
+   "ana": ["happy","point"]
+  },
+  {
+   "say": [
+    ["l","Am făcut-o online. 130 de lei și 10 minute."],
+    ["r","Și am pus-o în calendar pentru la anul. 😄"]
+   ],
+   "narr": "Polița nouă intră în vigoare din a 5-a zi după&nbsp;plată.",
+   "mihai": ["excited","phone"],
+   "ana": ["smirk","hips"]
+  },
+  {
+   "title": "Tu ai asigurarea obligatorie a locuinței? <span class=\"accent\">DA, NU sau NU ȘTIU?</span>",
+   "narr": "Scrie în comentarii 👇 Dacă ți-a fost util, un follow mă ajută enorm. 🙂",
+   "mihai": ["think","down"],
+   "ana": ["smirk","down"]
+  }
+ ]
+}
