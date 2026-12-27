@@ -501,3 +501,15 @@ Urmăritori: TikTok 691 (+3 pe 26 dec; 688 → 691). Instagram: necitit (ultima 
 Concluzii:
 - Mitul #18 a urcat la 1.147 și rămâne cea mai bună postare a săptămânii; „cât costă” cu telefonul a ajuns la 925 (a doua). 26 dec a fost prima zi fără mit pe TikTok (eșec de publicare) și a adus doar +3, cu 638 și 542 views: fără mit, ziua pierde postarea cea mai puternică. Mitul #19 iese azi la 12:00, în locul unui mit nou.
 - Două eșecuri de publicare pe TikTok în 2 zile (PNG pe 25 dec, photo_pull_failed pe 26 dec) și nimeni n-a reprogramat. De acum: doar JPEG pe TikTok și verificare în getScheduledPosts la rularea următoare; ce a eșuat se reia.
+
+## Rezumat săptămâna 21-27 dec 2026 (analiza de duminică, postările din 21-26 dec, sursa Metricool)
+- Urmăritori TikTok: 680 → 691 (+11). Pe zile: 21 dec 0 · 22 +2 · 23 +1 · 24 0 · 25 +5 · 26 +3. Instagram: 2 → 2 (0). Conversii OKX: fără cifră nouă de la Daniel (ultima: 0, 6 dec).
+- TT: 17 postări, 14.041 views, mediana 791 (13-19 dec: 302), 91 like, 3 comentarii, 4 distribuiri. 1 urmăritor la ~1.280 views (săptămâna trecută ~545). Salvări: neraportate de Metricool.
+- IG REEL: 19 reel-uri, 182 views, mediana 3, 1 like, 0 comentarii, 0 salvări.
+- Mediana TT pe format: mituri 962 (n=5) · cât costă 878 (n=2) · Ion & Maria 830 (n=4) · TOP 3 cu OKX 733 (n=6). Pe oră: 10:00 733 · 12:00 962 · 18:00 850. Mitul = cea mai bună postare a zilei 5/5; TOP 3 = cea mai slabă 6/6.
+- IG pe format: Mihai & Ana 5,5 (n=6, cu vârful colindătorii 115) · TOP 3 3 (n=6) · cât costă 1,5 · Ion & Maria 0 (n=4).
+- Teste: E7 TT-OKX 733 vs 894 fără OKX (82%, peste pragul de 60%), fără ștergeri sau avertismente. E8 Ion & Maria 830 (țintă 350, câștigat). E9 partea 2: 895 și 894, zile cu 0 și +2 urmăritori (țintă ≥ 4, pierdut). Q (un cuvânt / un număr / DA-NU): tot 0-2 comentarii.
+- Top 3 TT: mit #18 ANAF și banii cadou 1.147 (25 dec) · mit #16 rambursarea anticipată 1.038 (23 dec) · mit #17 poprirea 962 (24 dec). Ziua cu cei mai mulți urmăritori: 25 dec (+5), cu mitul #18 și „cât costă” telefonul (925).
+- Eșecuri: mitul #19 (26 dec, photo_pull_failed) și caruselul de Crăciun pe TT (25 dec, PNG) nu au ieșit; mitul #19 reluat pe 27 dec.
+- Metricool best time 28 dec-3 ian: TT 10:00 > 18:00 > 12:00, apoi 16:00-17:00; IG 10-12, apoi 18. Weekend ~40% mai slab.
+- Decizii: TOP 3 scos; 10:00 cu OKX = mit despre investiții (E10); Ion & Maria Ma/J/S/D devine regulă; fără „partea 2”; al 4-lea slot TT la 15:00, „Dilema zilei” (E11); slide „follow cu motiv” pe toate caruselele TT (E12); doar JPEG pe TT și reluare automată a postărilor eșuate. Grafic: queue/urmaritori_2026-12-27.png.
