@@ -513,3 +513,17 @@ Concluzii:
 - Eșecuri: mitul #19 (26 dec, photo_pull_failed) și caruselul de Crăciun pe TT (25 dec, PNG) nu au ieșit; mitul #19 reluat pe 27 dec.
 - Metricool best time 28 dec-3 ian: TT 10:00 > 18:00 > 12:00, apoi 16:00-17:00; IG 10-12, apoi 18. Weekend ~40% mai slab.
 - Decizii: TOP 3 scos; 10:00 cu OKX = mit despre investiții (E10); Ion & Maria Ma/J/S/D devine regulă; fără „partea 2”; al 4-lea slot TT la 15:00, „Dilema zilei” (E11); slide „follow cu motiv” pe toate caruselele TT (E12); doar JPEG pe TT și reluare automată a postărilor eșuate. Grafic: queue/urmaritori_2026-12-27.png.
+
+## Citire 2026-12-28 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-26 | vânzarea mașinii (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 1.149 (6 like) · IG 2-7 | 0 | 0 | TT +3
+2026-12-26 | TOP 3 greșeli când începi să investești (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX | TT 742 (8 like) | 0 | 1 | TT +3
+2026-12-27 | TOP 3 rezoluții 2027 (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX, H-forte, S-sunet | TT 404 (la ~22h, 4 like) · IG 0-3 | 2 | 0 | TT +9
+2026-12-27 | mit #19 Pilonul 2 se moștenește (RELUARE după photo_pull_failed) | carusel E2 | E2, F-final, S-sunet | TT 5.488 (la ~20h, 31 like) | 4 | 3 | TT +9
+2026-12-27 | cadourile nefolosite | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 0-3 | 0 | 0 | -
+2026-12-27 | asigurarea obligatorie PAD (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 392 (la ~14h, 3 like) · IG 0-3 | 0 | 0 | TT +9
+Urmăritori: TikTok 700 (+9 pe 27 dec; 691 → 700), cea mai bună zi din decembrie fără știre. Instagram: necitit (ultima cifră 2; reel-urile din 27 dec: 0, 3, 3 views).
+
+Concluzii:
+- Mitul #19 (Pilonul 2 se moștenește) a rupt: 5.488 views, 31 like, 3 comentarii, 4 distribuiri și ziua cu +9 urmăritori, de ~5× mediana miturilor (962). Pensia privată atinge pe oricine are salariu (~8,5 mil. participanți), iar frica „banii se pierd” e personală. Azi mitul #21 merge pe aceeași zonă cu un unghi nou și actual: regula de plată din Pilonul 2 de la 5 ianuarie 2027 (max. 30% deodată).
+- TOP 3 rezoluții a coborât la 404, cel mai slab TOP 3 din serie (n=7, mediana ~728); confirmă decizia de duminică de a-l scoate. Mitul despre investiții (E10) îl înlocuiește de azi.

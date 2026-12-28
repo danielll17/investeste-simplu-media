@@ -1,0 +1,100 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai a plătit cina din Viena în lei. A dat ~25 de lei în plus fără să știe. 💳\nCând plătești cu cardul în străinătate, POS-ul te întreabă: în lei sau în euro? Alegi moneda locală. Conversia în lei de la POS (DCC) are cursul comerciantului, de obicei mai scump. Exemplu ipotetic.\nȚi-a pus vreodată POS-ul întrebarea asta? Ce ai ales? 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": ["#vacanta", "#cardbancar", "#educatiefinanciara"],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wallet",
+  "ana": "wow",
+  "big": "„În lei sau în euro?”",
+  "big_size": 70,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "think",
+   "say": [
+    ["mihai", "Cina în Viena: 100 de euro. POS-ul mă întreabă: lei sau euro?"],
+    ["ana", "Și ce-ai apăsat?"]
+   ],
+   "d": 6,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "point",
+   "ana": "wow",
+   "say": [
+    ["mihai", "Lei, evident. Să știu cât dau."],
+    ["ana", "Ai ales cursul restaurantului, nu al băncii."]
+   ],
+   "d": 6,
+   "big": "~25 lei în plus",
+   "big_color": "#E23B3B",
+   "big_size": 84,
+   "big_at": 0.5,
+   "narr": "Exemplu ipotetic, la o cină"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "DE CE",
+   "words": ["„În lei” la POS =", "*conversie dinamică*", "(DCC)", "Cursul îl pune comerciantul."],
+   "sub": "De obicei mai scump decât cursul băncii",
+   "size": 74,
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "phone",
+   "say": [
+    ["ana", "Pe ecran scrie adaosul peste cursul BCE."],
+    ["mihai", "Deci aleg euro. Schimbă banca."]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": ["Ți-a fost util?", "Un *follow* și mâine", "vine următorul sfat. 🙂"],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": ["1. La POS și bancomat:", "alegi *moneda locală*", "2. Verifici în aplicație", "comisionul băncii tale", "3. Suma sau cursul lipsesc?", "Anulezi plata"],
+   "sub": "Valabil în orice țară cu altă monedă",
+   "size": 58,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    ["mihai", "Mâine plătesc muzeul în euro! 😎"],
+    ["ana", "Și cu banii rămași, încă o cafea vieneză."]
+   ],
+   "d": 5.5,
+   "big": "+25 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 84,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": ["Tu ce apeși la POS", "în străinătate?", "*Lei* sau *euro*?"],
+   "sub": "Scrie în comentarii 👇",
+   "size": 80,
+   "d": 5
+  }
+ ]
+}

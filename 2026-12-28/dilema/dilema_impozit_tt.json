@@ -1,0 +1,52 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Impozitul pe casă și mașină: 1.000&nbsp;lei. Plătești <span class=\"accent\">tot</span> în martie sau în 2&nbsp;rate?",
+   "sub": "<span style='color:#cfc9bb'>DILEMA ZILEI<br>Răspunsul, cu calculul, pe slide-ul&nbsp;5&nbsp;👇</span>"
+  },
+  {
+   "type": "step",
+   "num": "A",
+   "title": "Tot deodată",
+   "text": "Plătești tot până pe 31 martie, cu reducerea de&nbsp;10%.<br><br>Dai <span class=\"accent\">900&nbsp;lei</span>. Și ai scăpat pe tot&nbsp;anul."
+  },
+  {
+   "type": "step",
+   "num": "B",
+   "title": "În 2 rate",
+   "text": "500 lei pe 31 martie.<br>500 lei pe 30 septembrie.<br><br>Fără reducere. Dai <span class=\"accent\">1.000&nbsp;lei</span>, dar ții 400 de lei la tine încă 6&nbsp;luni."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegi?",
+   "text": "Scrie <span class=\"accent\">A sau B</span> în comentarii înainte să dai mai&nbsp;departe.<br><br>Apoi glisează. 👀"
+  },
+  {
+   "type": "text",
+   "title": "Răspunsul: A",
+   "text": "La B, ții 400 de lei încă 6 luni și plătești 100 de lei în&nbsp;plus.<br><br>E ca un împrumut de 400 de lei cu <span class=\"accent\">25% pe 6&nbsp;luni</span>. Nicio bancă nu-ți dă atât pe&nbsp;economii."
+  },
+  {
+   "type": "text",
+   "title": "Pe cifre",
+   "text": "400 de lei la depozit, ~5% pe an, 6&nbsp;luni: ~<span class=\"accent\">10&nbsp;lei</span>&nbsp;brut.<br>Reducerea: <span class=\"accent\">100&nbsp;lei</span>.<br><br><small style='font-size:30px;color:#9a958a'>Depozite noi ~5,07% (BNR, sept. 2026). Reducerea de 10%: București, HCGMB 22 dec. 2026 (Financiarul). Suma de 1.000 lei e un exemplu.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Depinde de",
+   "text": "Primăria ta nu dă reducere? Atunci B. Reducerea o decide fiecare consiliu&nbsp;local.<br><br>Nu ai 900 de lei fără să golești fondul de urgență sau să plătești cu cardul de credit? <span class=\"accent\">Tot B</span>."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "În fiecare zi, o dilemă de bani pe care o are toată lumea, <span class=\"accent\">cu calculul făcut</span>.<br><br>Follow ca să nu ratezi următoarea. 🙂"
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegeai?",
+   "text": "<span class=\"accent\">A sau B?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-o cuiva care plătește mereu în 2&nbsp;rate."
+  }
+ ]
+}

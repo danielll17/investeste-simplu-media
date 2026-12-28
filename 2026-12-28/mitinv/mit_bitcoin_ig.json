@@ -1,0 +1,53 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Ca să cumperi Bitcoin, îți trebuie un Bitcoin&nbsp;<span class=\"accent\">întreg</span>.”",
+   "sub": "<span style='color:#cfc9bb'>MITUL #20 · MIT SAU ADEVĂR?<br>Slide 4: cât Bitcoin iei cu 100&nbsp;lei&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "Ce se zice",
+   "text": "Un Bitcoin costă ~50.000&nbsp;$. Adică peste <span class=\"accent\">250.000&nbsp;lei</span>.<br><br>Și mulți închid aplicația exact&nbsp;aici: „nu e pentru&nbsp;mine”.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Preț: Observator, 25 dec. 2026. Curs BNR ~5 lei/$.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Verdict: MIT",
+   "text": "Un Bitcoin se împarte în <span class=\"accent\">100 de milioane</span> de bucăți, numite&nbsp;satoshi.<br><br>E ca la benzinărie: nu ceri „un plin”. Spui 100&nbsp;lei. Alegi suma în lei, nu&nbsp;cantitatea."
+  },
+  {
+   "type": "text",
+   "title": "Cât iei cu 100&nbsp;lei",
+   "text": "~<span class=\"accent\">0,0004&nbsp;BTC</span>, adică ~40.000 de&nbsp;satoshi.<br><br>Mic? Da. Dar e Bitcoin real, nu o&nbsp;„fracțiune de reclamă”.<br><br><small style='font-size:30px;color:#9a958a'>Calcul la ~250.000 lei/BTC. Prețul se schimbă în fiecare minut.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "Bitcoin a fost peste 126.000&nbsp;$ și a coborât sub 42.000&nbsp;$ pe 5&nbsp;dec.: <span style=\"color:#E23B3B\">-67%</span>.<br><br>Bucata mică urcă și coboară exact ca&nbsp;întregul.<br><br><small style='font-size:30px;color:#9a958a'>Bloomberg. Crypto e volatil, poți pierde bani.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci de&nbsp;azi",
+   "text": "1. Întâi fondul de urgență (3 luni de&nbsp;cheltuieli).<br>2. Alegi o sumă <span class=\"accent\">mică și fixă</span>, de care nu ai nevoie luna&nbsp;asta.<br>3. Doar pe o platformă autorizată în UE, cu&nbsp;2FA."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "Pe profil sunt deja 19 mituri despre bani, demontate cu&nbsp;surse.<br><br><span class=\"accent\">Follow</span> ca să nu mai crezi&nbsp;niciunul. 🙂"
+  },
+  {
+   "type": "cta",
+   "title": "Cum fac&nbsp;eu",
+   "text": "Eu folosesc OKX, licențiat MiCA în UE pentru crypto: cumpărare recurentă lunară, o sumă mică în Bitcoin, automat.<br><br>Doar bani de care nu am nevoie luna&nbsp;asta.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce zici?",
+   "text": "Cu ce sumă ai începe, dacă ai începe? <span class=\"accent\">Scrie un număr în&nbsp;lei.</span><br><br>Scrie în comentarii 👇"
+  }
+ ]
+}
