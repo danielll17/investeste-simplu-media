@@ -1,0 +1,53 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Crypto e Vestul Sălbatic. Nu-l controlează&nbsp;<span class=\"accent\">nimeni</span>.”",
+   "sub": "<span style='color:#cfc9bb'>MITUL #22 · MIT SAU ADEVĂR?<br>Slide 4: ce verifici înainte să-ți faci&nbsp;cont&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "Ce se zice",
+   "text": "~<span class=\"accent\">600.000 de români</span> au investiții în&nbsp;crypto.<br><br>Mulți cred că orice aplicație e la fel și că nimeni nu răspunde de&nbsp;nimic.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Economica.net, iunie 2026.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Verdict: MIT",
+   "text": "În UE există o lege pentru crypto: regulamentul <span class=\"accent\">MiCA</span>.<br><br>De la 1 iulie 2026, firmele fără licență MiCA nu mai au voie să ofere servicii crypto în&nbsp;UE. În România supraveghează&nbsp;ASF.<br><br><small style='font-size:30px;color:#9a958a'>ESMA, via Economica.net, 2 iun. 2026.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Ce verifici",
+   "text": "Numele firmei din aplicație îl cauți în <span class=\"accent\">registrul MiCA al&nbsp;ESMA</span> (autoritatea europeană a&nbsp;piețelor).<br><br>Nu e acolo? Nu-i dai banii tăi, oricât de mare ar fi&nbsp;bonusul."
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "MiCA verifică <span class=\"accent\">firma</span>, nu&nbsp;prețul.<br><br>Bitcoin a fost peste 126.000&nbsp;$ și a coborât sub 42.000&nbsp;$ pe 5&nbsp;dec.: <span style=\"color:#E23B3B\">-67%</span>. Și garanția de 100.000&nbsp;€ de la bănci nu se aplică la&nbsp;crypto.<br><br><small style='font-size:30px;color:#9a958a'>Bloomberg. Crypto e volatil, poți pierde bani.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci de&nbsp;azi",
+   "text": "1. Întâi fondul de urgență (3 luni de&nbsp;cheltuieli).<br>2. Doar o platformă din registrul MiCA, cu&nbsp;2FA&nbsp;pornit.<br>3. O sumă <span class=\"accent\">mică și fixă</span>, de care nu ai nevoie luna&nbsp;asta."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "Pe profil sunt deja 21 de mituri despre bani, demontate cu&nbsp;surse.<br><br><span class=\"accent\">Follow</span>: unul nou în fiecare zi, cu legea la&nbsp;vedere. 🙂"
+  },
+  {
+   "type": "cta",
+   "title": "Cum fac&nbsp;eu",
+   "text": "Eu folosesc OKX, licențiat MiCA în UE din ianuarie 2025, pentru partea de crypto: cumpărare recurentă lunară, o sumă mică,&nbsp;automat.<br><br>Doar bani de care nu am nevoie luna&nbsp;asta.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce zici?",
+   "text": "Ai verificat vreodată dacă aplicația ta are licență? <span class=\"accent\">DA sau&nbsp;NU?</span><br><br>Scrie în comentarii 👇"
+  }
+ ]
+}

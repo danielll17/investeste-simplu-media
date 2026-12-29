@@ -1,0 +1,147 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Revelion acasă cu prietenii. Mihai a plătit 1.200 de lei. Au trecut 2 săptămâni. 🥂\nCum împarți cheltuielile la o petrecere: stabiliți suma de om înainte de cumpărături, strângeți banii înainte, nu după, și păstrați bonurile într-un grup. Exemplu ipotetic: 1.200 lei la 6 oameni = 200 lei de om.\nȚi-a rămas vreodată cineva dator după o petrecere? 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#revelion",
+  "#bani",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wallet",
+  "ana": "wow",
+  "big": "„Îți dau mâine.”",
+  "big_size": 74,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Revelion la noi, 6 prieteni. Am luat eu tot, să nu ne complicăm."
+    ],
+    [
+     "ana",
+     "Și cât ai dat?"
+    ]
+   ],
+   "d": 6,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "wallet",
+   "ana": "wow",
+   "say": [
+    [
+     "mihai",
+     "1.200 de lei. Toți au zis: îți dau mâine."
+    ],
+    [
+     "ana",
+     "Și asta a fost acum 2 săptămâni."
+    ]
+   ],
+   "d": 6,
+   "big": "-1.000 lei",
+   "big_color": "#E23B3B",
+   "big_size": 84,
+   "big_at": 0.5,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "DE CE SE ÎNTÂMPLĂ",
+   "words": [
+    "După petrecere,",
+    "nimeni nu mai știe",
+    "*cât* și *cui* datorează.",
+    "Și ție îți e jenă să ceri."
+   ],
+   "size": 74,
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "phone",
+   "say": [
+    [
+     "ana",
+     "1.200 la 6 = 200 de lei de om. Ceri în grup, cu bonurile."
+    ],
+    [
+     "mihai",
+     "Data viitoare, banii înainte."
+    ]
+   ],
+   "d": 6
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Stabiliți suma de om",
+    "*înainte* de cumpărături",
+    "2. Strângeți banii înainte,",
+    "nu după",
+    "3. Bonurile, poză",
+    "în grupul petrecerii"
+   ],
+   "sub": "Valabil la orice petrecere, cabană sau vacanță",
+   "size": 58,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Am trimis în grup: 200 de lei de om, cu poza la bonuri. Au plătit 4 din 5!"
+    ],
+    [
+     "ana",
+     "Iar al cincilea ți-a adus un tort. 😄"
+    ]
+   ],
+   "d": 6,
+   "big": "+800 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 84,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ți-a rămas cineva",
+    "*dator* după",
+    "o petrecere?"
+   ],
+   "sub": "Scrie în comentarii 👇",
+   "size": 80,
+   "d": 5
+  }
+ ]
+}

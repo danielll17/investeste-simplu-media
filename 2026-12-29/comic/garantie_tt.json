@@ -1,0 +1,82 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria",
+ "cast": ["ion","maria"],
+ "slides": [
+  {
+   "title": "Ion s-a mutat. Proprietarul i-a oprit <span class=\"accent\">2.000 de lei</span> garanție, „pentru&nbsp;uzură”.",
+   "narr": "Exemplu ipotetic. Dar îl pățesc mulți chiriași la&nbsp;mutare.",
+   "mihai": ["worried","phone"],
+   "ana": ["surprised","hips"]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    ["l","Zice că pereții sunt murdari și canapeaua e roasă."],
+    ["r","Erau așa și când ne-am mutat. Avem poze de atunci?"]
+   ],
+   "mihai": ["worried","shrug"],
+   "ana": ["think","point"]
+  },
+  {
+   "card": {
+    "t": "Din garanție",
+    "v": "Ce poate opri legal",
+    "rows": [
+     ["Chirie neplătită","DA","ok"],
+     ["Facturi neplătite","DA","ok"],
+     ["Stricăciuni reale","DA","ok"],
+     ["Uzura normală","NU","bad"]
+    ]
+   },
+   "narr": "Codul civil, art. 1821: returnezi locuința cum ai primit-o, minus ce s-a uzat din&nbsp;vechime.",
+   "say": [["l","Deci uzura nu se plătește?"]],
+   "mihai": ["surprised","down"],
+   "ana": ["smirk","point"]
+  },
+  {
+   "card": {
+    "t": "Nu e motiv de reținere",
+    "v": "Ce nu ține",
+    "rows": [
+     ["Curățenia de la plecare","NU","bad"],
+     ["„Așa am pățit cu alții”","NU","bad"],
+     ["Urme mici de folosință","NU","bad"]
+    ]
+   },
+   "narr": "Proprietarul trebuie să arate concret ce s-a stricat și cât costă (Capital.ro).",
+   "mihai": ["think","down"],
+   "ana": ["think","point"]
+  },
+  {
+   "say": [
+    ["l","Doar că n-am poze de la mutare..."],
+    ["r","Atunci e cuvântul tău contra lui. Dovada câștigă."]
+   ],
+   "narr": "Procesul-verbal de predare-primire e dovada stării de la&nbsp;început.",
+   "mihai": ["worried","shrug"],
+   "ana": ["happy","hips"]
+  },
+  {
+   "title": "Stai cu chirie?<br><span class=\"accent\">Fă asta azi.</span>",
+   "opts": "<span class=\"accent\">1.</span> Proces-verbal la mutare + poze cu dată, cameră cu&nbsp;cameră.<br><span class=\"accent\">2.</span> La plecare: aceleași poze și indexul de la&nbsp;contoare.<br><span class=\"accent\">3.</span> Ceri garanția în scris, cu lista sumelor&nbsp;reținute.",
+   "mihai": ["happy","phone"],
+   "ana": ["happy","point"]
+  },
+  {
+   "say": [
+    ["l","Am găsit pozele în telefon, din ziua mutării. I le-am trimis în scris."],
+    ["r","Și ne-a dat înapoi 1.800. 200 au fost pe gaz, cu factura. Corect."]
+   ],
+   "narr": "Exemplu ipotetic. Dacă nu se rezolvă, ultima variantă e&nbsp;instanța.",
+   "mihai": ["excited","phone"],
+   "ana": ["smirk","hips"]
+  },
+  {
+   "title": "Ți-a oprit vreodată un proprietar garanția? <span class=\"accent\">DA sau NU?</span>",
+   "narr": "Scrie în comentarii 👇 Follow: un drept de-al tău pe zi, cu legea la&nbsp;vedere. 🙂",
+   "mihai": ["think","down"],
+   "ana": ["smirk","down"]
+  }
+ ]
+}

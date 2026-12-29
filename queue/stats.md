@@ -527,3 +527,20 @@ Urmăritori: TikTok 700 (+9 pe 27 dec; 691 → 700), cea mai bună zi din decemb
 Concluzii:
 - Mitul #19 (Pilonul 2 se moștenește) a rupt: 5.488 views, 31 like, 3 comentarii, 4 distribuiri și ziua cu +9 urmăritori, de ~5× mediana miturilor (962). Pensia privată atinge pe oricine are salariu (~8,5 mil. participanți), iar frica „banii se pierd” e personală. Azi mitul #21 merge pe aceeași zonă cu un unghi nou și actual: regula de plată din Pilonul 2 de la 5 ianuarie 2027 (max. 30% deodată).
 - TOP 3 rezoluții a coborât la 404, cel mai slab TOP 3 din serie (n=7, mediana ~728); confirmă decizia de duminică de a-l scoate. Mitul despre investiții (E10) îl înlocuiește de azi.
+
+## Citire 2026-12-29 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-26 | vânzarea mașinii (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 1.172 (6 like) | 0 | 0 | TT +3
+2026-12-27 | TOP 3 rezoluții 2027 (10:00) | carusel TOP 3 CU OKX | E7, TT-OKX | TT 718 (6 like) | 3 | 0 | TT +9
+2026-12-27 | mit #19 Pilonul 2 se moștenește (RELUARE) | carusel E2 | E2, F-final, S-sunet | TT 5.759 (31 like) | 4 | 3 | TT +9
+2026-12-27 | asigurarea obligatorie PAD (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 944 (6 like) | 0 | 0 | TT +9
+2026-12-28 | mit investiții #20: Bitcoin întreg (10:00) | carusel E10 CU OKX | E10, TT-OKX, E12 | TT 760 (la ~21h, 1 like) · IG 2 | 1 | 1 | TT +6
+2026-12-28 | mit #21: Pilonul 2 la pensie din 2027 | carusel E2 | E2, E12, H-forte, S-sunet | TT 854 (la ~19h, 1 like) | 0 | 1 | TT +6
+2026-12-28 | plata cu cardul în străinătate (DCC) | Mihai & Ana (IG, fără OKX) | F-mijloc, Q-deschisă | IG 20 | 0 | 0 | -
+2026-12-28 | dilema impozit integral vs 2 rate (15:00) | carusel E11 | E11, E12, S-sunet | TT 726 (la ~16h, 0 like) | 0 | 2 | TT +6
+2026-12-28 | cât costă sala (E1) | carusel E1 + IG REEL | E1, E12, S-sunet | TT 505 (la ~13h, 2 like) · IG 0 | 0 | 0 | TT +6
+Urmăritori: TikTok 706 (+6 pe 28 dec; 700 → 706). Instagram: necitit (reel-urile din 28 dec: 2, 20, 0 views).
+
+Concluzii:
+- Prima zi cu 4 postări TT (E11): 2.845 views în primele 13-21 de ore și +6 urmăritori, a doua cea mai bună zi fără știre din decembrie după 27 dec (+9). Dilema a prins 726 views și 2 comentarii în 16 ore, peste ținta de views (700) din prima zi; formatul A/B provoacă comentarii mai ușor decât DA/NU.
+- Mitul de investiții cu OKX (E10, 760) e deja peste TOP 3 (mediana ~728), încă sub ținta 850, dar la ~21h. Mihai & Ana cu DCC (20 views) e cel mai bun reel IG din ultimele 4 zile: subiectele de vacanță/card merg pe IG.

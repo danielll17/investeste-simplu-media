@@ -1,0 +1,52 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "3.000 lei datorie pe card. 3.000 lei puși deoparte. Plătești cardul sau&nbsp;<span class=\"accent\">păstrezi</span>&nbsp;banii?",
+   "sub": "<span style='color:#cfc9bb'>DILEMA ZILEI<br>Răspunsul, cu calculul, pe slide-ul&nbsp;5&nbsp;👇</span>"
+  },
+  {
+   "type": "step",
+   "num": "A",
+   "title": "Plătești cardul",
+   "text": "Dai toți cei 3.000 de lei pe&nbsp;card.<br><br>Datoria e <span class=\"accent\">0</span>. Dar și contul de economii e&nbsp;0."
+  },
+  {
+   "type": "step",
+   "num": "B",
+   "title": "Păstrezi banii",
+   "text": "Economiile rămân la&nbsp;depozit.<br><br>Cardul îl plătești încet, cu suma minimă și ce mai rămâne din&nbsp;salariu. Te simți <span class=\"accent\">mai în siguranță</span>."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegi?",
+   "text": "Scrie <span class=\"accent\">A sau B</span> în comentarii înainte să dai mai&nbsp;departe.<br><br>Apoi glisează. 👀"
+  },
+  {
+   "type": "text",
+   "title": "Răspunsul: A",
+   "text": "Cardul de credit te costă ~<span class=\"accent\">28% pe&nbsp;an</span> (DAE).<br><br>Depozitul îți dă ~5% pe an. Plătești dobândă mare ca să primești dobândă&nbsp;mică."
+  },
+  {
+   "type": "text",
+   "title": "Pe cifre",
+   "text": "3.000 lei pe card, un an: ~<span style=\"color:#E23B3B\">840&nbsp;lei</span>&nbsp;dobândă.<br>3.000 lei la depozit, un an: ~<span style=\"color:#2F9E5B\">150&nbsp;lei</span>&nbsp;brut.<br><br>Diferența: ~<span class=\"accent\">690&nbsp;lei</span> pe an.<br><br><small style='font-size:30px;color:#9a958a'>DAE 28,07% (ING, via Financiarul, aug. 2026). Depozite noi ~5,07% (BNR, sept. 2026). Calcul simplificat, cu datoria constantă. Sumele sunt un exemplu.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Depinde de",
+   "text": "Dacă rămâi cu 0 lei, prima urgență ajunge tot pe card. Plătești cardul, dar păstrezi <span class=\"accent\">o lună de cheltuieli</span>.<br><br>Și dacă plătești tot până la scadență, în perioada de grație (~55 de zile), dobânda e&nbsp;0."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "În fiecare zi, o dilemă de bani pe care o are toată lumea, <span class=\"accent\">cu calculul făcut</span>.<br><br>Follow ca să nu ratezi următoarea. 🙂"
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegeai?",
+   "text": "<span class=\"accent\">A sau B?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-o cuiva care are și card de credit, și&nbsp;economii."
+  }
+ ]
+}
