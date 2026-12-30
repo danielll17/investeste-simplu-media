@@ -1,0 +1,52 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "5.000 lei puși deoparte pe 2&nbsp;ani. Depozit la bancă sau titluri de&nbsp;<span class=\"accent\">stat</span>?",
+   "sub": "<span style='color:#cfc9bb'>DILEMA ZILEI<br>Răspunsul, cu calculul, pe slide-ul&nbsp;5&nbsp;👇</span>"
+  },
+  {
+   "type": "step",
+   "num": "A",
+   "title": "Depozit la bancă",
+   "text": "Îi pui pe 1 an și îl reînnoiești. Totul din&nbsp;aplicație.<br><br>Garantat de stat (FGDB) până la 100.000&nbsp;€. <span class=\"accent\">Simplu</span>."
+  },
+  {
+   "type": "step",
+   "num": "B",
+   "title": "Titluri de stat",
+   "text": "Împrumuți statul prin Fidelis, pe 2&nbsp;ani.<br><br>Dobândă fixă, plătită o dată pe an, <span class=\"accent\">fără impozit</span>."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegi?",
+   "text": "Scrie <span class=\"accent\">A sau B</span> în comentarii înainte să dai mai&nbsp;departe.<br><br>Apoi glisează. 👀"
+  },
+  {
+   "type": "text",
+   "title": "Răspunsul: B",
+   "text": "Dacă sigur nu te atingi de bani 2&nbsp;ani.<br><br>Fidelis din decembrie: <span class=\"accent\">6,75% pe&nbsp;an</span>, neimpozabil.<br>Depozitele noi: ~5,07%, minus 10% impozit = ~4,56%&nbsp;net."
+  },
+  {
+   "type": "text",
+   "title": "Pe cifre",
+   "text": "Depozit, 2 ani: ~<span style=\"color:#2F9E5B\">467&nbsp;lei</span> net.<br>Fidelis, 2 ani: <span style=\"color:#2F9E5B\">675&nbsp;lei</span>.<br><br>Diferența: ~<span class=\"accent\">208&nbsp;lei</span>.<br><br><small style='font-size:30px;color:#9a958a'>Fidelis 15-22 dec. 2026 (Ministerul Finanțelor, via Bugetul.ro). Depozite noi ~5,07% (BNR, sept. 2026). Calcul pe 5.000 lei. Dobânzile pot fi altele la următoarea emisiune.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Depinde de",
+   "text": "Dacă s-ar putea să-ți trebuiască banii mai devreme, alegi <span class=\"accent\">depozitul</span>.<br><br>Titlurile le vinzi înainte doar la Bursă, la prețul pieței, care poate fi mai mic. Iar fondul de urgență nu-l blochezi&nbsp;nicăieri."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "În fiecare zi, o dilemă de bani pe care o are toată lumea, <span class=\"accent\">cu calculul făcut</span>.<br><br>Follow ca să nu ratezi următoarea. 🙂"
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegeai?",
+   "text": "<span class=\"accent\">A sau B?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-o cuiva care ține banii la depozit de ani de&nbsp;zile."
+  }
+ ]
+}

@@ -544,3 +544,23 @@ Urmăritori: TikTok 706 (+6 pe 28 dec; 700 → 706). Instagram: necitit (reel-ur
 Concluzii:
 - Prima zi cu 4 postări TT (E11): 2.845 views în primele 13-21 de ore și +6 urmăritori, a doua cea mai bună zi fără știre din decembrie după 27 dec (+9). Dilema a prins 726 views și 2 comentarii în 16 ore, peste ținta de views (700) din prima zi; formatul A/B provoacă comentarii mai ușor decât DA/NU.
 - Mitul de investiții cu OKX (E10, 760) e deja peste TOP 3 (mediana ~728), încă sub ținta 850, dar la ~21h. Mihai & Ana cu DCC (20 views) e cel mai bun reel IG din ultimele 4 zile: subiectele de vacanță/card merg pe IG.
+
+## Citire 2026-12-30 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-27 | mit #19 Pilonul 2 se moștenește (RELUARE) | carusel E2 | E2, F-final, S-sunet | TT 5.855 (31 like) | 4 | 3 | TT +9
+2026-12-27 | asigurarea obligatorie PAD (E8) | bandă desenată Ion & Maria | E8, S-sunet, H-forte | TT 955 (6 like) · IG 1 | 0 | 0 | TT +9
+2026-12-28 | mit investiții #20: Bitcoin întreg (10:00) | carusel E10 CU OKX | E10, TT-OKX, E12 | TT 772 (1 like) · IG 2 | 1 | 1 | TT +6
+2026-12-28 | mit #21: Pilonul 2 la pensie din 2027 | carusel E2 | E2, E12, H-forte, S-sunet | TT 900 (0 like) | 0 | 1 | TT +6
+2026-12-28 | plata cu cardul în străinătate (DCC) | Mihai & Ana (IG) | F-mijloc, Q-deschisă | IG 22 | 0 | 0 | -
+2026-12-28 | dilema impozit integral vs 2 rate (15:00) | carusel E11 | E11, E12, S-sunet | TT 743 (0 like) | 0 | 2 | TT +6
+2026-12-28 | cât costă sala (E1) | carusel E1 + IG REEL | E1, E12, S-sunet | TT 768 (3 like) · IG 0 | 0 | 0 | TT +6
+2026-12-29 | mit investiții #22: MiCA (10:00) | carusel E10 CU OKX | E10, TT-OKX, E12 | TT 677 (la ~22h, 5 like) · IG 5 | 0 | 0 | TT +4
+2026-12-29 | mit #23: munca de 1 ianuarie | carusel E2 | E2, E12, H-forte, S-sunet | TT 582 (la ~20h, 2 like) | 0 | 0 | TT +4
+2026-12-29 | Revelion acasă, cine plătește | Mihai & Ana (IG) | F-mijloc, Q-deschisă | IG 8 | 0 | 0 | -
+2026-12-29 | dilema card de credit vs economii (15:00) | carusel E11 | E11, E12, S-sunet | TT 817 (la ~17h, 3 like) | 0 | 0 | TT +4
+2026-12-29 | garanția la chirie (E8) | bandă desenată Ion & Maria | E8, E12, S-sunet | TT 795 (la ~14h, 0 like) · IG 0 | 0 | 0 | TT +4
+Urmăritori: TikTok 710 (+4 pe 29 dec; 706 → 710). Instagram: necitit (reel-urile din 29 dec: 5, 8, 0 views).
+
+Concluzii:
+- E10 (mit despre investiții cu OKX): 772 și 677, mediana ~725, sub ținta 850 și la nivelul vechiului TOP 3 (~728). Dacă mai stă sub 700 până duminică, slotul de 10:00 trece pe un mit obișnuit cu OKX la final (regula din strategy.md). Azi testez un mit de investiții cu frică reală și actuală (Bitcoin -62% față de vârf), nu unul explicativ.
+- Dilema (E11) a fost cea mai bună postare din 29 dec (817) și e peste ținta de views din ambele zile (743, 817), dar comentariile au scăzut la 0 (ținta ≥ 3). Mitul #23 (sărbători legale, 582) a fost cel mai slab mit din serie: o regulă pe care n-o simți ca pierdere nu rupe. Azi mitul #25 e despre bani pe care îi pierzi mâine noapte (tichetele de masă care expiră), adică tipul de temă care a dat 5.855 (Pilonul 2).

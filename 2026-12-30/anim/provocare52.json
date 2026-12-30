@@ -1,0 +1,151 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Ai 5 lei? Atunci poți strânge 6.890 de lei în 2027. 🐷\nProvocarea de 52 de săptămâni: pui 5 lei în prima săptămână, 10 în a doua, 15 în a treia și tot așa. La final ai 6.890 de lei. Varianta fixă: 130 de lei pe săptămână = 6.760 de lei. Exemplu, fără dobândă.\nCe ai face cu 6.890 de lei la final de 2027? 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#economii",
+  "#provocare52",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "think",
+  "ana": "smirk",
+  "big": "5 lei → 6.890 lei",
+  "big_size": 70,
+  "big_color": "#F08A00",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "phone",
+   "say": [
+    [
+     "mihai",
+     "Anul ăsta pun bani deoparte. Doar că n-am de unde."
+    ],
+    [
+     "ana",
+     "Ai 5 lei? Ajunge."
+    ]
+   ],
+   "d": 6,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "ana",
+     "Săptămâna 1 pui 5 lei. A doua, 10. A treia, 15. Și tot așa, 52 de săptămâni."
+    ],
+    [
+     "mihai",
+     "Și cât iese?"
+    ]
+   ],
+   "d": 6.5,
+   "big": "6.890 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 84,
+   "big_at": 0.55,
+   "narr": "Exemplu: +5 lei în fiecare săptămână"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "DE CE MERGE",
+   "words": [
+    "Începi atât de mic,",
+    "încât n-ai cum",
+    "să *nu* începi.",
+    "Și suma crește odată cu tine."
+   ],
+   "size": 72,
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "wow",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "În decembrie, 260 de lei pe săptămână? De Crăciun?"
+    ],
+    [
+     "ana",
+     "Atunci fix 130 de lei."
+    ]
+   ],
+   "d": 6.5,
+   "big": "6.760 lei",
+   "big_color": "#F08A00",
+   "big_size": 84,
+   "big_at": 0.55
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Alegi varianta:",
+    "*crescător* sau fix",
+    "2. Transfer automat",
+    "în fiecare luni",
+    "3. Bifezi pe un tabel",
+    "lipit pe frigider"
+   ],
+   "sub": "Banii, într-un cont separat, să nu-i vezi zilnic",
+   "size": 58,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Săptămâna 1, bifată! 5 lei. Mă simt milionar."
+    ],
+    [
+     "ana",
+     "Ne vedem la final. 😄"
+    ]
+   ],
+   "d": 6,
+   "big": "+5 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 84,
+   "big_at": 0.4
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Ce ai face cu",
+    "*6.890 de lei*",
+    "la final de 2027?"
+   ],
+   "sub": "Scrie în comentarii 👇",
+   "size": 80,
+   "d": 5
+  }
+ ]
+}
