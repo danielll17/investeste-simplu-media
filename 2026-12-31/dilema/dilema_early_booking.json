@@ -1,0 +1,52 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Vacanța de vară: 4.000&nbsp;lei. O rezervi acum sau aștepți last&nbsp;<span class=\"accent\">minute</span>?",
+   "sub": "<span style='color:#cfc9bb'>DILEMA ZILEI<br>Răspunsul, cu calculul, pe slide-ul&nbsp;5&nbsp;👇</span>"
+  },
+  {
+   "type": "step",
+   "num": "A",
+   "title": "Rezervi acum",
+   "text": "Early booking, cu reducere și un avans mic&nbsp;acum.<br><br>Alegi hotelul și camera pe care le vrei. <span class=\"accent\">Sigur</span>."
+  },
+  {
+   "type": "step",
+   "num": "B",
+   "title": "Aștepți",
+   "text": "Ții banii la tine până în vară și prinzi o ofertă de ultim&nbsp;moment.<br><br><span class=\"accent\">Flexibil</span>. Dacă mai rămân&nbsp;locuri."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegi?",
+   "text": "Scrie <span class=\"accent\">A sau B</span> în comentarii înainte să dai mai&nbsp;departe.<br><br>Apoi glisează. 👀"
+  },
+  {
+   "type": "text",
+   "title": "Răspunsul: A",
+   "text": "Dacă știi sigur când ai&nbsp;concediu.<br><br>Hotelierii dau acum reduceri de <span class=\"accent\">10, 20 sau chiar&nbsp;50%</span> față de tariful standard, cu avans de 5-10%.<br><br><small style='font-size:30px;color:#9a958a'>Observator, 11 sept. 2026; Wall-Street.ro (TUI, avans 5%).</small>"
+  },
+  {
+   "type": "text",
+   "title": "Pe cifre",
+   "text": "Cu 20% reducere: plătești <span style=\"color:#2F9E5B\">3.200&nbsp;lei</span>. Rămân <span class=\"accent\">800&nbsp;lei</span> la&nbsp;tine.<br><br>Dacă aștepți și ții banii pe depozit 6 luni: ~66 lei&nbsp;net.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu: reducere 20%, avans 10% = 320 lei, depozit ~5,07%/an (BNR, sept. 2026) minus 10% impozit. Last minute poate ieși și mai ieftin, dar nu e garantat.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Depinde de",
+   "text": "Nu știi sigur datele concediului? Citești întâi <span class=\"accent\">condițiile de anulare</span>.<br><br>Dacă pierzi avansul, reducerea nu mai face nimic. Iar fondul de urgență nu-l dai pe&nbsp;vacanță."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "În fiecare zi, o dilemă de bani pe care o are toată lumea, <span class=\"accent\">cu calculul făcut</span>.<br><br>Follow ca să nu ratezi următoarea. 🙂"
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegeai?",
+   "text": "<span class=\"accent\">A sau B?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-o cuiva cu care pleci în vacanță la&nbsp;vară."
+  }
+ ]
+}

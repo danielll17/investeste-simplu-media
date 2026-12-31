@@ -1,0 +1,153 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Mihai a plătit 140 de lei pe o cursă de 20, la 12 și jumătate noaptea. 🚕\nTaxiul de Revelion: după miezul nopții cererea explodează și aplicațiile pun tarif dinamic, de câteva ori mai mare. Stabilești azi cum te întorci, verifici prețul estimat înainte să confirmi și împarți cursa. Exemplu ipotetic.\nTu cum te întorci diseară acasă? 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#revelion",
+  "#taxi",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wow",
+  "ana": "smirk",
+  "big": "20 lei → 140 lei",
+  "big_size": 70,
+  "big_color": "#E23B3B",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Ora 00:30. Comand o mașină acasă. 140 de lei?!"
+    ],
+    [
+     "ana",
+     "Ziua, aceeași cursă e 20."
+    ]
+   ],
+   "d": 6,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "DE CE",
+   "words": [
+    "După miezul nopții,",
+    "toată lumea comandă",
+    "în *același minut*.",
+    "Aplicația crește prețul."
+   ],
+   "sub": "Se numește tarif dinamic",
+   "size": 68,
+   "d": 5.5
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Și ce era să fac? Să dorm pe stradă?"
+    ],
+    [
+     "ana",
+     "Să hotărăști azi, nu la 12 noaptea."
+    ]
+   ],
+   "d": 6,
+   "big": "-120 lei",
+   "big_color": "#E23B3B",
+   "big_size": 84,
+   "big_at": 0.55,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "phone",
+   "say": [
+    [
+     "ana",
+     "Eu mă uit la prețul estimat. Dacă e de 3 ori mai mare, mai stau o oră."
+    ],
+    [
+     "mihai",
+     "Și dacă tot e mare?"
+    ],
+    [
+     "ana",
+     "Mergem 10 minute pe jos, din aglomerație."
+    ]
+   ],
+   "d": 7,
+   "narr": "Prețul se vede înainte să confirmi"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Hotărăști acum",
+    "cum te *întorci*",
+    "2. Vezi prețul estimat",
+    "înainte să confirmi",
+    "3. Pleci cu o oră",
+    "mai târziu sau împarți"
+   ],
+   "sub": "Sau mergi 10 minute pe jos, din zona aglomerată",
+   "size": 58,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Anul ăsta: plecăm la 2, împărțim cursa la 4."
+    ],
+    [
+     "ana",
+     "35 de lei de om. Rămân bani de șampanie. 😄"
+    ]
+   ],
+   "d": 6.5,
+   "big": "+105 lei",
+   "big_color": "#2F9E5B",
+   "big_size": 84,
+   "big_at": 0.45,
+   "narr": "Exemplu ipotetic: 140 lei la 4 oameni"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Tu cum te întorci",
+    "*diseară* acasă?"
+   ],
+   "sub": "Scrie în comentarii 👇",
+   "size": 84,
+   "d": 5
+  }
+ ]
+}

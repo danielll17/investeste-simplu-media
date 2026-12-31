@@ -1,0 +1,178 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Maria și-a făcut bugetul pe 2027 cu tichete de 50 de lei. Aseară, Guvernul a zis: rămân <span class=\"accent\">45</span>.",
+   "narr": "Plus motorina, mai scumpă de mâine. Hai să facem&nbsp;socoteala.",
+   "mihai": [
+    "worried",
+    "phone"
+   ],
+   "ana": [
+    "surprised",
+    "hips"
+   ]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    [
+     "r",
+     "Creșterea la 50 de lei de la 1 ianuarie a picat. Rămâne 45."
+    ],
+    [
+     "l",
+     "Și eu care plănuiam cumpărăturile pe tichete..."
+    ]
+   ],
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Tichetele, pe lună",
+    "v": "Lipsește din plan",
+    "rows": [
+     [
+      "Plănuit: 50 × 20",
+      "1.000 lei",
+      ""
+     ],
+     [
+      "Real: 45 × 20",
+      "900 lei",
+      ""
+     ],
+     [
+      "Pe lună",
+      "-100 lei",
+      "bad"
+     ],
+     [
+      "Pe an",
+      "-1.200 lei",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Exemplu: 20 de zile lucrate. Plafonul rămâne 45 lei (ProTV, 30&nbsp;dec.).",
+   "mihai": [
+    "surprised",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Motorina, 1-15 ianuarie",
+    "v": "Acciza redusă: de la 10% la 5%",
+    "rows": [
+     [
+      "Pe litru",
+      "+17 bani",
+      "bad"
+     ],
+     [
+      "Pe un plin de 50 l",
+      "+8,5 lei",
+      "bad"
+     ],
+     [
+      "4 plinuri pe lună",
+      "+34 lei",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Estimare ProTV, dacă petrolul nu se schimbă. Exemplu: 4&nbsp;plinuri.",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Deci ianuarie începe cu ~134 de lei mai puțin decât credeam."
+    ],
+    [
+     "r",
+     "Pe hârtie. Îi găsim înapoi, dar nu din fondul de urgență."
+    ]
+   ],
+   "narr": "Exemplu ipotetic: 100 lei tichete + 34 lei motorină.",
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "happy",
+    "hips"
+   ]
+  },
+  {
+   "title": "Ți-a stricat și ție bugetul?<br><span class=\"accent\">Fă asta azi.</span>",
+   "opts": "<span class=\"accent\">1.</span> Refaci bugetul pe 45 de lei, nu pe 50.<br><span class=\"accent\">2.</span> Verifici pe fluturaș câte tichete primești: doar pe zilele&nbsp;lucrate.<br><span class=\"accent\">3.</span> Tai un abonament pe care nu-l folosești: cam asta e&nbsp;diferența.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Am oprit streamingul pe care nu-l mai deschideam și o livrare pe săptămână."
+    ],
+    [
+     "r",
+     "Gata, cei 134 de lei sunt înapoi. Fără să ne atingem de economii."
+    ]
+   ],
+   "narr": "Exemplu ipotetic. Pentru alții poate fi altă cheltuială.",
+   "mihai": [
+    "excited",
+    "phone"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "title": "Primești tichete de masă? <span class=\"accent\">DA sau NU?</span>",
+   "narr": "Scrie în comentarii 👇 Follow: o veste de bani pe zi, cu socoteala&nbsp;făcută. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ]
+}

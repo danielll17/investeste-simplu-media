@@ -1,0 +1,48 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Acțiunile Nvidia și Google sunt doar pentru americani&nbsp;<span class=\"accent\">bogați</span>.”",
+   "sub": "<span style='color:#cfc9bb'>MITUL #26 · MIT SAU ADEVĂR?<br>Slide 3: cu cât începi din&nbsp;România&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "Ce se zice",
+   "text": "O acțiune Nvidia: <span class=\"accent\">141,83&nbsp;$</span>, adică ~715&nbsp;lei.<br><br>Mulți cred că trebuie cont în America și mii de&nbsp;dolari.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Închiderea din 24 dec. 2026 (FinanceFeeds). Curs BNR 30 dec.: 5,0431 lei/$. Calcul propriu.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Verdict: MIT",
+   "text": "Din România cumperi acțiuni americane printr-un <span class=\"accent\">broker autorizat</span> (de ASF sau din&nbsp;UE).<br><br>Mulți brokeri vând și fracțiuni: cu 100 de lei iei ~0,14 dintr-o acțiune&nbsp;Nvidia."
+  },
+  {
+   "type": "text",
+   "title": "Nuanța cinstită",
+   "text": "Nvidia a scăzut cu ~<span style=\"color:#E23B3B\">50%</span>, de la vârful de ~240&nbsp;$ la ~120&nbsp;$, apoi a revenit&nbsp;parțial.<br><br>O singură firmă înseamnă risc mare. Un ETF pe S&amp;P&nbsp;500 împarte banii pe <span class=\"accent\">500 de&nbsp;firme</span>.<br><br><small style='font-size:30px;color:#9a958a'>XTB, 28 dec. 2026.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci de&nbsp;azi",
+   "text": "1. Întâi fondul de urgență (3 luni de&nbsp;cheltuieli).<br>2. Verifici brokerul în registrul ASF înainte să depui&nbsp;bani.<br>3. O sumă fixă lunar, de preferat <span class=\"accent\">un ETF</span>, nu o singură&nbsp;acțiune."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "Pe profil sunt deja 25 de mituri despre bani, demontate cu&nbsp;surse.<br><br><span class=\"accent\">Follow</span>: unul nou în fiecare zi, fără promisiuni de&nbsp;câștig. 🙂"
+  },
+  {
+   "type": "cta",
+   "title": "Cum fac&nbsp;eu",
+   "text": "Pentru partea de crypto folosesc OKX, licențiat MiCA în UE: cumpărare recurentă lunară, o sumă mică,&nbsp;automat.<br><br>Doar bani de care nu am nevoie luna&nbsp;asta.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Tu unde ești?",
+   "text": "A) Am deja acțiuni sau&nbsp;ETF<br>B) Am doar depozit la&nbsp;bancă<br>C) Încă n-am nimic&nbsp;investit<br><br>Scrie <span class=\"accent\">A, B sau&nbsp;C</span> în comentarii 👇"
+  }
+ ]
+}

@@ -564,3 +564,21 @@ Urmăritori: TikTok 710 (+4 pe 29 dec; 706 → 710). Instagram: necitit (reel-ur
 Concluzii:
 - E10 (mit despre investiții cu OKX): 772 și 677, mediana ~725, sub ținta 850 și la nivelul vechiului TOP 3 (~728). Dacă mai stă sub 700 până duminică, slotul de 10:00 trece pe un mit obișnuit cu OKX la final (regula din strategy.md). Azi testez un mit de investiții cu frică reală și actuală (Bitcoin -62% față de vârf), nu unul explicativ.
 - Dilema (E11) a fost cea mai bună postare din 29 dec (817) și e peste ținta de views din ambele zile (743, 817), dar comentariile au scăzut la 0 (ținta ≥ 3). Mitul #23 (sărbători legale, 582) a fost cel mai slab mit din serie: o regulă pe care n-o simți ca pierdere nu rupe. Azi mitul #25 e despre bani pe care îi pierzi mâine noapte (tichetele de masă care expiră), adică tipul de temă care a dat 5.855 (Pilonul 2).
+
+## Citire 2026-12-31 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-29 | mit investiții #22: MiCA (10:00) | carusel E10 CU OKX | E10, TT-OKX, E12 | TT 679 (5 like) · IG 5 | 0 | 0 | TT +4
+2026-12-29 | mit #23: munca de 1 ianuarie | carusel E2 | E2, E12, H-forte, S-sunet | TT 585 (2 like) | 0 | 0 | TT +4
+2026-12-29 | Revelion acasă, cine plătește | Mihai & Ana (IG) | F-mijloc, Q-deschisă | IG 13 | 0 | 0 | -
+2026-12-29 | dilema card de credit vs economii (15:00) | carusel E11 | E11, E12, S-sunet | TT 832 (4 like) | 0 | 0 | TT +4
+2026-12-29 | garanția la chirie (E8) | bandă desenată Ion & Maria | E8, E12, S-sunet | TT 819 (0 like) · IG 0 | 0 | 0 | TT +4
+2026-12-30 | mit investiții #24: Bitcoin -62% (10:00) | carusel E10 CU OKX | E10, TT-OKX, E12, Q-A/B/C | TT 767 (la ~21h, 8 like) · IG 0 | 0 | 0 | TT +6
+2026-12-30 | mit #25: tichetele de masă care expiră | carusel E2 | E2, E12, H-forte, S-sunet | TT 793 (la ~19h, 3 like) | 2 | 0 | TT +6
+2026-12-30 | provocarea de 52 de săptămâni | Mihai & Ana (IG) | F-mijloc, Q-deschisă | IG 4 | 0 | 0 | -
+2026-12-30 | dilema depozit vs Fidelis (15:00) | carusel E11 | E11, E12, S-sunet | TT 1.350 (la ~16h, 7 like) | 1 | 1 | TT +6
+2026-12-30 | cât costă permisul auto (E1) | carusel E1 + IG REEL | E1, E12, S-sunet | TT 813 (la ~13h, 3 like) · IG 1 | 0 | 0 | TT +6
+Urmăritori: TikTok 716 (+6 pe 30 dec; 710 → 716). Instagram: necitit (reel-urile din 30 dec: 0, 4, 1 views).
+
+Concluzii:
+- Dilema (E11) e acum cel mai bun format al săptămânii: 745, 832, 1.350 (mediana 832, peste ținta 700), iar Fidelis vs depozit a fost cea mai bună postare fără știre din 28-30 dec. Comentariile rămân sub țintă (2, 0, 1). Alegerile cu sume reale între două produse cunoscute (depozit vs titluri) prind mai bine decât cele de buget.
+- E10 (mit investiții cu OKX): 772, 679, 767, mediana 767, tot sub ținta 850, dar peste pragul de 700; OKX nu taie distribuția, dar tema crypto nu urcă peste miturile de zi cu zi. Azi testez un mit de investiții fără crypto în centru (acțiunile americane), cu OKX doar la final.
