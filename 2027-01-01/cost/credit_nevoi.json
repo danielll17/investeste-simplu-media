@@ -1,0 +1,46 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Un credit de 30.000&nbsp;lei te costă de fapt ~38.200&nbsp;<span class=\"accent\">lei</span>.",
+   "sub": "<span style='color:#cfc9bb'>CÂT COSTĂ DE FAPT<br>Slide 4: cât muncești doar pentru&nbsp;bancă&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "Ce vezi în reclamă",
+   "text": "„Dobândă de la 6,29%.”<br><br>Sună puțin. Dar <span class=\"accent\">dobânda</span> nu e tot ce&nbsp;plătești.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>BCR, cu pachet de beneficii și asigurare (Face Toți Banii, act. 24 nov. 2026).</small>"
+  },
+  {
+   "type": "text",
+   "title": "Ce plătești de fapt",
+   "text": "Contează <span class=\"accent\">DAE</span>: dobânda plus toate costurile. Media la creditele noi de consum în lei: 10,45%.<br><br>30.000 lei pe 5 ani: ~637 lei pe lună, ~38.200 lei în&nbsp;total.<br><br><small style='font-size:30px;color:#9a958a'>BNR, sept. 2026 (via Face Toți Banii). Calcul propriu, rate egale.</small>"
+  },
+  {
+   "type": "text",
+   "title": "În zile de muncă",
+   "text": "<span style=\"color:#E23B3B\">~8.200&nbsp;lei</span> doar costul creditului.<br><br>Cu salariul mediu net de 5.755 lei, e aproape <span class=\"accent\">o lună și jumătate</span> muncită doar pentru&nbsp;bancă.<br><br><small style='font-size:30px;color:#9a958a'>Salariul mediu net: INS, oct. 2026. Calcul propriu.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Și cu oferta bună?",
+   "text": "Exemplul BCR: 30.000 lei, 5 ani, DAE 9,94%: 37.762 lei în&nbsp;total.<br><br>Tot <span class=\"accent\">~7.800&nbsp;lei</span> în plus.<br><br><small style='font-size:30px;color:#9a958a'>Face Toți Banii, act. 24 nov. 2026. Ofertele se schimbă.</small>"
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci de&nbsp;azi",
+   "text": "1. Compari ofertele după DAE și <span class=\"accent\">suma totală</span>, nu după&nbsp;rată.<br>2. Alegi perioada cea mai scurtă pe care o poți&nbsp;duce.<br>3. Ce se poate amâna: strângi 3-6 luni și iei un credit mai&nbsp;mic."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "Costul real al lucrurilor pe care le cumpără toată lumea, <span class=\"accent\">cu calculul făcut</span>.<br><br>Follow pentru următorul. 🙂"
+  },
+  {
+   "type": "text",
+   "title": "Tu ce zici?",
+   "text": "Ai acum un credit de nevoi&nbsp;personale?<br><br>Scrie <span class=\"accent\">DA sau&nbsp;NU</span> în comentarii 👇"
+  }
+ ]
+}

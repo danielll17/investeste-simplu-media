@@ -1,0 +1,52 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "RCA: 2.000&nbsp;lei. Plătești tot acum sau în 12&nbsp;<span class=\"accent\">rate</span>?",
+   "sub": "<span style='color:#cfc9bb'>DILEMA ZILEI<br>Răspunsul, cu calculul, pe slide-ul&nbsp;5&nbsp;👇</span>"
+  },
+  {
+   "type": "step",
+   "num": "A",
+   "title": "Tot acum",
+   "text": "2.000 de lei o singură dată.<br><br>Ai scăpat de RCA pentru un an. <span class=\"accent\">Simplu</span>."
+  },
+  {
+   "type": "step",
+   "num": "B",
+   "title": "În 12 rate",
+   "text": "~192 de lei pe lună.<br><br>Banii rămân la tine până la următoarea rată. <span class=\"accent\">Comod</span>."
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegi?",
+   "text": "Scrie <span class=\"accent\">A sau B</span> în comentarii înainte să dai mai&nbsp;departe.<br><br>Apoi glisează. 👀"
+  },
+  {
+   "type": "text",
+   "title": "Răspunsul: A",
+   "text": "Dacă ai banii fără să golești fondul de&nbsp;urgență.<br><br>Ratele nu sunt gratis: la unele oferte, plata în 12 luni are un <span class=\"accent\">cost fix de 15%</span>.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu: Hellas Direct, 20 nov. 2026 (Financiarul). Fiecare ofertă are costul ei.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Pe cifre",
+   "text": "În 12 rate cu 15%: <span style=\"color:#E23B3B\">2.300&nbsp;lei</span>. Cu 300 de lei mai&nbsp;mult.<br><br>Banii ținuți pe depozit între timp aduc ~50 de lei. Pierzi tot <span class=\"accent\">~250&nbsp;lei</span>.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu: RCA 2.000 lei, depozit ~5,07%/an (BNR, sept. 2026) minus 10% impozit. Calcul propriu.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Depinde de",
+   "text": "N-ai 2.000 de lei deodată? Ratele sunt mai bune decât un credit rapid sau decât să circuli fără RCA: amenda e <span style=\"color:#E23B3B\">1.000-2.000&nbsp;lei</span>.<br><br>Citești costul total înainte să&nbsp;semnezi."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "În fiecare zi, o dilemă de bani pe care o are toată lumea, <span class=\"accent\">cu calculul făcut</span>.<br><br>Follow ca s-o prinzi pe următoarea. 🙂"
+  },
+  {
+   "type": "text",
+   "title": "Tu ce alegeai?",
+   "text": "<span class=\"accent\">A sau B?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-o unui prieten care are&nbsp;mașină."
+  }
+ ]
+}

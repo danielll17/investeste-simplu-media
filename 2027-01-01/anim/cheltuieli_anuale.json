@@ -1,0 +1,154 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Impozitul, revizia, cadourile, vacanța: 7.200 de lei pe an. Mihai le plătește mereu „prin surprindere”. 🧾\nCheltuielile anuale nu sunt surprize: vin în fiecare an. Le aduni, împarți la 12 și pui lunar suma într-un cont separat, cu transfer automat. Exemplu ipotetic: 7.200 / 12 = 600 de lei pe lună.\nCare plată de peste an te prinde mereu nepregătit? 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": [
+  "#buget",
+  "#economii",
+  "#educatiefinanciara"
+ ],
+ "cover": {
+  "type": "story",
+  "narr": "Mihai & Ana",
+  "mihai": "wow",
+  "ana": "smirk",
+  "big": "7.200 lei „surpriză”",
+  "big_size": 70,
+  "big_color": "#E23B3B",
+  "big_at": 0
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "mihai": "phone",
+   "ana": "think",
+   "say": [
+    [
+     "mihai",
+     "Impozitul pe casă, acum și revizia la mașină... De unde bani?!"
+    ],
+    [
+     "ana",
+     "Nu sunt surprize, Mihai. Vin în fiecare an."
+    ]
+   ],
+   "d": 6.5,
+   "enter": true,
+   "narr": "La final te întreb ceva 👀"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O DATĂ PE AN",
+   "words": [
+    "Impozitele: *1.000 lei*",
+    "Revizia + ITP: 1.200",
+    "Cadourile: 1.500",
+    "Vacanța: 3.500"
+   ],
+   "sub": "Exemplu ipotetic. Total: 7.200 de lei pe an",
+   "size": 66,
+   "d": 6
+  },
+  {
+   "type": "story",
+   "mihai": "shrug",
+   "ana": "point",
+   "say": [
+    [
+     "mihai",
+     "Le plătesc din salariul lunii aia. Sau cu cardul."
+    ],
+    [
+     "ana",
+     "De-aia ești pe minus exact în lunile alea."
+    ]
+   ],
+   "d": 6,
+   "big": "-7.200 lei",
+   "big_color": "#E23B3B",
+   "big_size": 84,
+   "big_at": 0.55,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "story",
+   "mihai": "think",
+   "ana": "jar",
+   "say": [
+    [
+     "ana",
+     "Eu le împart la 12. 7.200 / 12 = 600 de lei pe lună."
+    ],
+    [
+     "mihai",
+     "Și-i ții unde?"
+    ],
+    [
+     "ana",
+     "Într-un cont separat. Transfer automat pe 1."
+    ]
+   ],
+   "d": 7,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "O SECUNDĂ",
+   "words": [
+    "Ți-a fost util?",
+    "Un *follow* și mâine",
+    "vine următorul sfat. 🙂"
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "type": "kinetic",
+   "kicker": "CE FACI DE AZI",
+   "words": [
+    "1. Scrii plățile",
+    "de o dată pe *an*",
+    "2. Aduni și",
+    "împarți la 12",
+    "3. Transfer automat",
+    "în cont separat"
+   ],
+   "sub": "Când vine factura, banii sunt deja acolo",
+   "size": 58,
+   "d": 7.5
+  },
+  {
+   "type": "story",
+   "mihai": "arms_up",
+   "ana": "smirk",
+   "say": [
+    [
+     "mihai",
+     "Martie: impozitul, plătit din cont. Salariul, neatins!"
+    ],
+    [
+     "ana",
+     "Și cardul, tot neatins. 😄"
+    ]
+   ],
+   "d": 6.5,
+   "big": "0 lei pe card",
+   "big_color": "#2F9E5B",
+   "big_size": 80,
+   "big_at": 0.45,
+   "narr": "Exemplu ipotetic"
+  },
+  {
+   "type": "kinetic",
+   "kicker": "ÎNTREBAREA ZILEI",
+   "words": [
+    "Care plată de peste an",
+    "te prinde *mereu*",
+    "nepregătit?"
+   ],
+   "sub": "Scrie în comentarii 👇",
+   "size": 80,
+   "d": 5
+  }
+ ]
+}

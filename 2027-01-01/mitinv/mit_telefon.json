@@ -1,0 +1,48 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "„Dacă îmi pierd telefonul, îmi&nbsp;pierd și&nbsp;<span class=\"accent\">Bitcoinul</span>.”",
+   "sub": "<span style='color:#cfc9bb'>MITUL #28 · MIT SAU ADEVĂR?<br>Slide 4: capcana în care cad&nbsp;mulți&nbsp;👇</span>"
+  },
+  {
+   "type": "text",
+   "title": "Ce se zice",
+   "text": "Între 2,8 și 3,8 milioane de Bitcoin sunt pierduți pentru totdeauna. Adică <span style=\"color:#E23B3B\">17-23%</span> din toți.<br><br>La ~48.000&nbsp;$, peste <span class=\"accent\">130 de miliarde&nbsp;$</span>.<br><br>La final te întreb ceva 👀<br><br><small style='font-size:30px;color:#9a958a'>Estimare Chainalysis (via Fortune). Preț din 29 dec. 2026 (Fortune). Calcul propriu.</small>"
+  },
+  {
+   "type": "text",
+   "title": "Verdict: depinde unde&nbsp;îl&nbsp;ții",
+   "text": "Pe o platformă autorizată, contul e legat de email și de identitatea ta.<br><br>Telefon nou: te loghezi, îți verifici identitatea și Bitcoinul e tot&nbsp;<span class=\"accent\">acolo</span>."
+  },
+  {
+   "type": "text",
+   "title": "Capcana",
+   "text": "Într-un portofel propriu, cheia e <span class=\"accent\">fraza de recuperare</span> (12-24&nbsp;cuvinte).<br><br>Fără ea, nimeni nu-ți poate da banii înapoi. De aici vin miliardele&nbsp;<span style=\"color:#E23B3B\">pierdute</span>."
+  },
+  {
+   "type": "step",
+   "num": "✓",
+   "title": "Ce faci de&nbsp;azi",
+   "text": "1. Pui 2FA cu o aplicație de autentificare, nu doar&nbsp;SMS.<br>2. Portofel propriu? Scrii fraza pe hârtie, nu în poze sau&nbsp;cloud.<br>3. Nu dai <span class=\"accent\">nimănui</span> codul sau fraza, nici „suportului”."
+  },
+  {
+   "type": "text",
+   "title": "Un follow?",
+   "text": "Pe profil sunt deja 27 de mituri despre bani, fiecare cu&nbsp;sursa.<br><br><span class=\"accent\">Follow</span>: mâine vine următorul, fără promisiuni de&nbsp;câștig. 🙂"
+  },
+  {
+   "type": "cta",
+   "title": "Cum fac&nbsp;eu",
+   "text": "Folosesc OKX, licențiat MiCA în UE, cu 2FA și cumpărare recurentă lunară: o sumă mică,&nbsp;automat.<br><br>Întâi fondul de urgență. Apoi doar bani de care nu am nevoie luna&nbsp;asta.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."
+  },
+  {
+   "type": "text",
+   "title": "Tu unde ești?",
+   "text": "A) Am crypto pe o&nbsp;platformă<br>B) Am un portofel&nbsp;propriu<br>C) Încă n-am&nbsp;crypto<br><br>Scrie <span class=\"accent\">A, B sau&nbsp;C</span> în comentarii 👇"
+  }
+ ]
+}
