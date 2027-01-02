@@ -600,3 +600,23 @@ Urmăritori: TikTok 718 (+2 pe 31 dec; 716 → 718). Instagram: necitit (reel-ur
 Concluzii:
 - Dilema (E11) rămâne cel mai bun format: Fidelis vs depozit a urcat la 1.528 și e cea mai bună postare fără știre din ultimele 5 zile; dilemele cu produse și sume concrete (Fidelis 1.528, card 832) bat dilemele de buget/vacanță (early booking 688, la 15h). Azi dilema e pe un cost pe care îl are orice șofer: RCA integral sau în rate.
 - E10 (mit investiții cu OKX) stă fix la ~770-790 indiferent de temă (Bitcoin 772, MiCA 679, -62% 769, acțiuni 787): mediana 771, sub ținta 850, peste pragul 700. Tema nu mișcă cifra, deci OKX + investiții au un plafon de ~780 pe TT. 31 dec (Revelion) a adus doar +2, cea mai slabă zi din săptămână, normal pentru sărbători. Mihai & Ana cu o situație din ziua aceea (taxiul, 20) e din nou cel mai bun reel IG.
+
+## Citire 2027-01-02 (ultimele 7 zile, doar ce s-a schimbat / e nou)
+data | postare | format | test | views | shares | comentarii | follow câștigați în ziua aceea
+2026-12-30 | dilema depozit vs Fidelis (15:00) | carusel E11 | E11, E12, S-sunet | TT 1.694 (11 like) | 1 | 2 | TT +6
+2026-12-30 | cât costă permisul auto (E1) | carusel E1 + IG REEL | E1, E12, S-sunet | TT 852 (3 like) · IG 8 | 0 | 2 | TT +6
+2026-12-31 | mit investiții #26: acțiuni americane (10:00) | carusel E10 CU OKX | E10, TT-OKX, E12, Q-A/B/C | TT 814 (5 like) · IG 0 | 0 | 0 | TT +2
+2026-12-31 | mit #27: banii găsiți pe stradă | carusel E2 | E2, E12, H-forte, S-sunet | TT 804 (2 like) | 0 | 0 | TT +2
+2026-12-31 | taxiul de Revelion | Mihai & Ana (IG) | F-mijloc, Q-deschisă | IG 21 | 0 | 0 | -
+2026-12-31 | dilema early booking (15:00) | carusel E11 | E11, E12, S-sunet | TT 755 (0 like) | 0 | 2 | TT +2
+2026-12-31 | Ion & Maria: tichetele rămân 45 lei + motorina (E8) | bandă desenată | E8, E12, S-sunet | TT 785 (0 like) · IG 0 | 0 | 0 | TT +2
+2027-01-01 | mit investiții #28: telefonul pierdut și Bitcoinul (10:00) | carusel E10 CU OKX | E10, TT-OKX, E12, Q-A/B/C | TT 763 (la ~20h, 2 like) · IG 1 | 0 | 0 | TT +6
+2027-01-01 | mit #29: prescripția datoriilor | carusel E2 | E2, E12, H-forte, S-sunet | TT 832 (la ~18h, 3 like) | 0 | 0 | TT +6
+2027-01-01 | cheltuielile anuale | Mihai & Ana (IG) | F-mijloc, Q-deschisă | IG 3 | 0 | 0 | -
+2027-01-01 | dilema RCA integral vs rate (15:00) | carusel E11 | E11, E12, S-sunet | TT 781 (la ~15h, 4 like) | 0 | 0 | TT +6
+2027-01-01 | cât costă creditul de nevoi personale (E1) | carusel E1 + IG REEL | E1, E12, S-sunet | TT 779 (la ~12h, 6 like) · IG 1 | 0 | 0 | TT +6
+Urmăritori: TikTok 724 (+6 pe 1 ian; 718 → 724). Instagram: necitit (reel-urile din 1 ian: 1, 3, 1 views). Salvările TT vin goale din Metricool și pentru postările de după 19 nov. (contul pare personal, nu Business).
+
+Concluzii:
+- Dilema Fidelis vs depozit a urcat la 1.694, cea mai bună postare fără știre a săptămânii; restul dilemelor stau la 750-830. Formatul prinde când alegerea e între două produse cu sume reale; azi dilema e pe un cost fix pe care îl plătește orice șofer (rovinieta pe an vs pe 10 zile), cu pragul calculat.
+- 1 ianuarie a adus +6 urmăritori, la fel ca zilele normale, deci sărbătoarea n-a tăiat distribuția. E10 (mit investiții cu OKX) rămâne blocat la ~760-815 (mediana 787 pe 5 teme, sub ținta 850); azi testez un mit de investiții cu frică fiscală actuală (ANAF primește datele din crypto din 2026), nu cu preț sau tehnologie. Mâine se închid E10-E12 la analiza de duminică.

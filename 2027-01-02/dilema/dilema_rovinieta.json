@@ -1,0 +1,24 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {"type": "cover",
+   "title": "Rovinieta: 292 de lei pe un an sau 35 de lei la fiecare&nbsp;<span class=\"accent\">drum</span>?",
+   "sub": "<span style='color:#cfc9bb'>DILEMA ZILEI<br>Răspunsul, cu calculul, pe slide-ul&nbsp;5&nbsp;👇</span>"},
+  {"type": "step", "num": "A", "title": "Pe 12 luni",
+   "text": "292 de lei o dată.<br><br>Nu te mai gândești tot anul. <span class=\"accent\">Liniște</span>."},
+  {"type": "step", "num": "B", "title": "Pe 10 zile, când pleci",
+   "text": "35 de lei la fiecare drum în afara&nbsp;orașului.<br><br>Plătești doar când chiar&nbsp;<span class=\"accent\">circuli</span>."},
+  {"type": "text", "title": "Tu ce alegi?",
+   "text": "Scrie <span class=\"accent\">A sau B</span> în comentarii înainte să dai mai&nbsp;departe.<br><br>Apoi glisează. 👀"},
+  {"type": "text", "title": "Răspunsul: depinde de un&nbsp;număr",
+   "text": "292 / 35 = ~8,3.<br><br>Ieși din oraș de <span class=\"accent\">9 ori sau mai mult</span> pe an? Rovinieta pe 12 luni e mai&nbsp;ieftină.<br><br><small style='font-size:30px;color:#9a958a'>Tarife autoturism Euro 4-5, din 1 oct. 2026 (Ordinul MTI 888/2026, via Fiscalitatea.ro). Calcul propriu.</small>"},
+  {"type": "text", "title": "Pe cifre",
+   "text": "O dată pe lună la părinți: 12 × 35 = 420 lei. Cu A economisești <span style=\"color:#2F9E5B\">128&nbsp;lei</span>.<br><br>De 6 ori pe an: 6 × 35 = 210 lei. Aici câștigă B, cu <span style=\"color:#2F9E5B\">82&nbsp;lei</span>.<br><br><small style='font-size:30px;color:#9a958a'>Exemple ipotetice. Euro 6: 254 lei pe an, 30 lei pe 10 zile.</small>"},
+  {"type": "text", "title": "Depinde și de",
+   "text": "Cât de des uiți: fără rovinietă, amenda e <span style=\"color:#E23B3B\">500-1.000&nbsp;lei</span> și te prind camerele.<br><br>Și de prețuri: ministerul propune +6,08% (proiect, 23 dec. 2026).<br><br><small style='font-size:30px;color:#9a958a'>Playtech, ian. 2026; Economedia, 1 ian. 2027.</small>"},
+  {"type": "text", "title": "Un follow?",
+   "text": "În fiecare zi, o dilemă de bani pe care o are toată lumea, <span class=\"accent\">cu calculul făcut</span>.<br><br>Follow ca s-o prinzi pe următoarea. 🙂"},
+  {"type": "text", "title": "Tu ce alegeai?",
+   "text": "<span class=\"accent\">A sau B?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-o cuiva care conduce la&nbsp;părinți."}
+ ]
+}

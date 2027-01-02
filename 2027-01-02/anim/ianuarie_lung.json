@@ -1,0 +1,25 @@
+{
+ "account": "investeste-simplu",
+ "okx": false,
+ "caption": "Salariul a intrat pe 19 decembrie. Următorul vine pe 10 februarie. Mihai are 39 de zile de acoperit. 📅\nCum supraviețuiești lunii ianuarie cu salariul dat înainte de Crăciun: scazi facturile, împarți restul la zilele rămase și muți suma pe săptămână pe un card separat. Exemplu ipotetic: 1.950 / 39 = 50 de lei pe zi.\nCât mai ai până la următorul salariu? Scrie numărul de zile 👇\nFollow @investeste.simplu pentru un sfat de bani pe zi 👊",
+ "hashtags": ["#buget", "#salariu", "#educatiefinanciara"],
+ "cover": {"type": "story", "narr": "Mihai & Ana", "mihai": "wow", "ana": "smirk", "big": "39 de zile, un salariu", "big_size": 66, "big_color": "#E23B3B", "big_at": 0},
+ "scenes": [
+  {"type": "story", "mihai": "phone", "ana": "think",
+   "say": [["mihai", "Am 2.850 de lei în cont. Sunt bogat până la salariu!"], ["ana", "Salariul vine pe 10 februarie, Mihai."]],
+   "d": 6.5, "enter": true, "narr": "La final te întreb ceva 👀"},
+  {"type": "kinetic", "kicker": "IANUARIE ARE 39 DE ZILE", "words": ["Salariul: *19 decembrie*", "Următorul: 10 februarie", "De azi: 39 de zile"], "sub": "Exemplu ipotetic, cu salariul dat înainte de Crăciun", "size": 66, "d": 6},
+  {"type": "story", "mihai": "shrug", "ana": "point",
+   "say": [["mihai", "Chiria, curentul, telefonul: încă 900 lei."], ["ana", "Deci de trăit ai 1.950, nu 2.850."]],
+   "d": 6, "big": "-900 lei", "big_color": "#E23B3B", "big_size": 84, "big_at": 0.55, "narr": "Exemplu ipotetic"},
+  {"type": "story", "mihai": "think", "ana": "jar",
+   "say": [["ana", "1.950 împărțit la 39 de zile: 50 de lei pe zi."], ["mihai", "Și dacă într-o zi dau 120?"], ["ana", "Atunci ai 70 de lei mai puțin în altă zi."]],
+   "d": 7.5, "narr": "Exemplu ipotetic"},
+  {"type": "kinetic", "kicker": "O SECUNDĂ", "words": ["Ți-a fost util?", "Un *follow* și mâine", "vine următorul sfat. 🙂"], "size": 84, "d": 3.2},
+  {"type": "kinetic", "kicker": "CE FACI DE AZI", "words": ["1. Scazi facturile", "până la *salariu*", "2. Împarți restul", "la zilele rămase", "3. Muți suma pe săptămână", "pe alt card"], "sub": "Când se termină banii săptămânii, aștepți lunea", "size": 56, "d": 7.5},
+  {"type": "story", "mihai": "arms_up", "ana": "smirk",
+   "say": [["mihai", "9 februarie și încă am 60 de lei. N-am atins cardul de credit!"], ["ana", "Vezi? Ianuarie nu e lung. E doar numărat prost. 😄"]],
+   "d": 6.5, "big": "+60 lei", "big_color": "#2F9E5B", "big_size": 84, "big_at": 0.45, "narr": "Exemplu ipotetic"},
+  {"type": "kinetic", "kicker": "ÎNTREBAREA ZILEI", "words": ["Câte zile mai ai", "până la *salariu*?"], "sub": "Scrie numărul în comentarii 👇", "size": 84, "d": 5}
+ ]
+}

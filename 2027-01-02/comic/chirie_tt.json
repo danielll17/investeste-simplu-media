@@ -1,0 +1,168 @@
+{
+ "handle": "@investeste.simplu",
+ "episode": "Ion & Maria",
+ "cast": [
+  "ion",
+  "maria"
+ ],
+ "slides": [
+  {
+   "title": "Proprietarul i-a scris lui Ion: „Din februarie, chiria crește cu <span class=\"accent\">300 de lei</span>.”",
+   "narr": "Contractul lor mai are 8 luni. Poate face asta?",
+   "mihai": [
+    "worried",
+    "phone"
+   ],
+   "ana": [
+    "surprised",
+    "hips"
+   ]
+  },
+  {
+   "narr": "La final te întreb ceva 👀",
+   "say": [
+    [
+     "l",
+     "300 de lei pe lună... Adică 3.600 pe an!"
+    ],
+    [
+     "r",
+     "Stai. Întâi citim contractul."
+    ]
+   ],
+   "mihai": [
+    "worried",
+    "shrug"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "Codul civil, art. 1270",
+    "v": "Contractul e lege",
+    "rows": [
+     [
+      "Schimbare cu acordul tău",
+      "DA",
+      "ok"
+     ],
+     [
+      "Mărire doar de la el",
+      "NU",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Excepție: contractul are o clauză de indexare (de exemplu, cu inflația).",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "r",
+     "Preț fix pe 12 luni, fără indexare. Deci până în august rămâne cât e."
+    ],
+    [
+     "l",
+     "Și după?"
+    ]
+   ],
+   "narr": "Exemplu ipotetic.",
+   "mihai": [
+    "surprised",
+    "phone"
+   ],
+   "ana": [
+    "think",
+    "point"
+   ]
+  },
+  {
+   "card": {
+    "t": "La reînnoire",
+    "v": "Prețul se negociază din nou",
+    "rows": [
+     [
+      "Cere mai mult",
+      "poate",
+      ""
+     ],
+     [
+      "Negociezi sau pleci",
+      "poți",
+      "ok"
+     ],
+     [
+      "Mărire fără act nou",
+      "NU",
+      "bad"
+     ]
+    ]
+   },
+   "narr": "Pe piața liberă nu există plafon la chirii.",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "happy",
+    "hips"
+   ]
+  },
+  {
+   "title": "Ți-a mărit și ție chiria?<br><span class=\"accent\">Fă asta azi.</span>",
+   "opts": "<span class=\"accent\">1.</span> Cauți în contract durata și clauza de&nbsp;preț.<br><span class=\"accent\">2.</span> Răspunzi în scris, politicos: „Rămânem la prețul din contract până la&nbsp;expirare.”<br><span class=\"accent\">3.</span> La reînnoire, compari 3 anunțuri din zonă și ceri un contract mai&nbsp;lung.",
+   "mihai": [
+    "happy",
+    "phone"
+   ],
+   "ana": [
+    "happy",
+    "point"
+   ]
+  },
+  {
+   "say": [
+    [
+     "l",
+     "Am propus 100 de lei în plus din august, cu contract pe 2 ani."
+    ],
+    [
+     "r",
+     "A zis da. 200 de lei pe lună rămân la noi."
+    ]
+   ],
+   "narr": "Exemplu ipotetic. Negocierea nu iese mereu așa.",
+   "mihai": [
+    "excited",
+    "phone"
+   ],
+   "ana": [
+    "smirk",
+    "hips"
+   ]
+  },
+  {
+   "title": "Stai cu chirie? <span class=\"accent\">DA sau NU?</span>",
+   "narr": "Scrie în comentarii 👇 Follow: o poveste de bani pe zi, cu legea la&nbsp;îndemână. 🙂",
+   "mihai": [
+    "think",
+    "down"
+   ],
+   "ana": [
+    "smirk",
+    "down"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {"type": "cover",
+   "title": "„Dacă am câștigat din crypto, <span class=\"accent\">ANAF</span> nu&nbsp;află.”",
+   "sub": "<span style='color:#cfc9bb'>MITUL #30 · MIT SAU ADEVĂR?<br>Slide 3: ce s-a schimbat din&nbsp;2026&nbsp;👇</span>"},
+  {"type": "text", "title": "Ce se zice",
+   "text": "„Ce am pe platforma crypto rămâne acolo. Nu vede nimeni.”<br><br>Mulți n-au declarat nimic pe 2025. Pe 2026 e altă&nbsp;<span class=\"accent\">poveste</span>.<br><br>La final te întreb ceva 👀"},
+  {"type": "text", "title": "Verdict: MIT",
+   "text": "Din 2026, platformele crypto raportează la ANAF cine ești și cât ai cumpărat și&nbsp;vândut.<br><br>Primul raport, pentru tot 2026: până pe <span class=\"accent\">15 martie 2027</span>.<br><br><small style='font-size:30px;color:#9a958a'>OUG 71/2025, directiva UE DAC8 (via StartupCafe).</small>"},
+  {"type": "text", "title": "Cât plătești",
+   "text": "Pe câștigul din 2026: <span class=\"accent\">16%</span> impozit (era&nbsp;10%).<br><br>Câștig = cât ai primit la vânzare minus cât ai&nbsp;dat.<br><br>Scutit doar dacă fiecare câștig e sub 200 lei și toate, sub 600 lei pe&nbsp;an.<br><br><small style='font-size:30px;color:#9a958a'>Legea 239/2025 (via Financiarul, 15 oct. 2026). Plus CASS, în funcție de venituri.</small>"},
+  {"type": "text", "title": "Pe cifre",
+   "text": "Ai cumpărat cu 2.000 lei. Ai vândut cu 3.000&nbsp;lei.<br><br>Câștig: <span style=\"color:#2F9E5B\">1.000&nbsp;lei</span>. Impozit: <span class=\"accent\">160&nbsp;lei</span>.<br><br>N-ai vândut nimic? N-ai câștig de&nbsp;declarat.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu ipotetic. Calcul propriu.</small>"},
+  {"type": "step", "num": "✓", "title": "Ce faci de&nbsp;azi",
+   "text": "1. Descarci istoricul tranzacțiilor din&nbsp;2026.<br>2. Calculezi câștigul la fiecare&nbsp;vânzare.<br>3. Îl declari în <span class=\"accent\">Declarația unică</span>, până pe 25 mai&nbsp;2027."},
+  {"type": "text", "title": "Un follow?",
+   "text": "Pe profil sunt deja 29 de mituri despre bani, fiecare cu&nbsp;sursa.<br><br><span class=\"accent\">Follow</span>: mâine vine următorul, fără promisiuni de&nbsp;câștig. 🙂"},
+  {"type": "cta", "title": "Cum fac&nbsp;eu",
+   "text": "Folosesc OKX, licențiat MiCA în UE, cu cumpărare recurentă lunară. Istoricul pentru declarație îl descarc din&nbsp;aplicație.<br><br>Întâi fondul de urgență. Apoi doar bani de care nu am nevoie luna&nbsp;asta.",
+   "cta": "OKX: link în bio",
+   "disc": "Colaborare cu OKX. Bonus de până la 400 € pentru conturi noi, se aplică condiții. Crypto e volatil, poți pierde bani. Nu e sfat financiar."},
+  {"type": "text", "title": "Tu unde ești?",
+   "text": "A) Am vândut crypto în 2026, pe&nbsp;câștig<br>B) Am vândut, dar pe&nbsp;pierdere<br>C) N-am vândut / n-am&nbsp;crypto<br><br>Scrie <span class=\"accent\">A, B sau&nbsp;C</span> în comentarii 👇"}
+ ]
+}

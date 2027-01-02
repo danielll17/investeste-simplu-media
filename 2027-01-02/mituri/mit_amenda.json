@@ -1,0 +1,22 @@
+{
+ "handle": "@investeste.simplu",
+ "slides": [
+  {"type": "cover",
+   "title": "„Dacă plătesc amenda în 15 zile, dau <span class=\"accent\">jumătate</span> din&nbsp;ea.”",
+   "sub": "<span style='color:#cfc9bb'>MITUL #31 · MIT SAU ADEVĂR?<br>Slide 4: de ce poți plăti mult mai&nbsp;puțin&nbsp;👇</span>"},
+  {"type": "text", "title": "Ce se zice",
+   "text": "Toată lumea știe de „jumătate în 15&nbsp;zile”.<br><br>Dar jumătate din <span class=\"accent\">ce</span>? Aici greșesc cei mai&nbsp;mulți.<br><br>La final te întreb ceva 👀"},
+  {"type": "text", "title": "Verdict: pe&nbsp;jumătate",
+   "text": "Plătești jumătate din <span class=\"accent\">minimul</span> amenzii scris în lege, nu jumătate din cât ți-a dat&nbsp;agentul.<br><br><small style='font-size:30px;color:#9a958a'>OG 2/2001, art. 28 (via Capital.ro).</small>"},
+  {"type": "text", "title": "Pe cifre",
+   "text": "Legea zice: amendă între 1.000 și 10.000&nbsp;lei.<br><br>Primești <span style=\"color:#E23B3B\">3.600&nbsp;lei</span>.<br><br>În 15 zile plătești <span class=\"accent\">500&nbsp;lei</span>, nu 1.800.<br><br><small style='font-size:30px;color:#9a958a'>Exemplu din Capital.ro și Playtech. Calcul propriu.</small>"},
+  {"type": "text", "title": "Excepția",
+   "text": "Din 27 martie 2026 (OUG 7/2026), la câteva legi, ca ordinea publică, construcțiile sau armele, plătești jumătate din amenda&nbsp;primită.<br><br>Circulație, mediu, muncă: tot jumătate din <span class=\"accent\">minim</span>."},
+  {"type": "step", "num": "✓", "title": "Ce faci dacă iei&nbsp;amendă",
+   "text": "1. Cauți pe procesul-verbal legea și intervalul&nbsp;amenzii.<br>2. Plătești în <span class=\"accent\">15 zile</span> de la primire, online sau la&nbsp;ghișeu.<br>3. Păstrezi dovada plății, măcar un&nbsp;an."},
+  {"type": "text", "title": "Un follow?",
+   "text": "În fiecare zi, un mit despre banii tăi, demontat cu&nbsp;<span class=\"accent\">legea</span>.<br><br>Follow: un mit pe zi, cu&nbsp;sursa. 🙂"},
+  {"type": "text", "title": "Tu ce zici?",
+   "text": "Ai plătit vreodată o amendă „la&nbsp;jumătate”?<br><br><span class=\"accent\">DA sau NU?</span><br><br>Scrie în comentarii 👇<br><br>Trimite-o unui șofer din&nbsp;familie."}
+ ]
+}
